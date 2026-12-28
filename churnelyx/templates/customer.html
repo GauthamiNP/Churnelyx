@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Customer {{ c.CustomerID }}{% endblock %}
+{% block main %}
+<p style="margin:0 0 8px"><a href="{{ url_for('explorer') }}">Customer Explorer</a></p>
+<h1>Customer {{ c.CustomerID }}</h1>
+<p class="sub">This customer {{ "left" if c.Churn else "stayed" }}. The model gave them a {{ ui.pct(c.Risk) }} chance of leaving without having seen them. {{ ui.badge(c.Band) }}</p>
+<section class="card"><h2>Details</h2>
+  <dl>{% for f in features %}<div><dt>{{ labels[f] }}{% if f in personal %} (not used by the model){% endif %}</dt><dd>{% if f == "Complain" %}{{ c.Complained }}{% else %}{{ ui.show(c[f]) }}{% endif %}</dd></div>{% endfor %}</dl>
+  <p style="margin:20px 0 0"><a class="btn" href="{{ url_for('predictor', customer=c.CustomerID) }}">Try changes in the predictor</a></p>
+  <p class="note">The predictor can give a slightly different risk, because its model learned from most of these past customers.</p>
+</section>
+{% endblock %}

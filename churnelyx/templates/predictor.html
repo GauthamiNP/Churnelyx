@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Churn Predictor{% endblock %}
+{% block main %}
+<h1>Churn Predictor</h1>
+<p class="sub">{% if source %}Details of customer {{ source.CustomerID }} are filled in. Change any of them and predict.{% else %}Describe one customer to see their chance of leaving. The form starts with a typical customer.{% endif %} Leave a number blank if you don't know it.</p>
+
+{% if errors %}
+<div class="callout alert" role="alert"><strong>Please fix these fields</strong><ul>{% for e in errors %}<li>{{ e }}</li>{% endfor %}</ul></div>
+{% endif %}
+
+{% if result %}
+<section class="card" id="result" style="margin-bottom:18px">
+  <div class="risk">{{ ui.pct(result.p) }}</div>
+  <div>chance of leaving {{ ui.badge(result.band) }}</div>
+  <p style="margin:10px 0 0">{% if result.contact %}<strong>Worth contacting</strong> with an offer{% else %}<strong>No offer needed</strong>{% endif %}, because the cut-off is {{ ui.pct(threshold) }}. That cut-off uses example costs. <a href="{{ url_for('simulator') }}">Try your own</a>.</p>
+  {% if result.reasons %}
+  <h2 style="margin-top:16px">What sets this customer apart from a typical one</h2>
+  <ul class="plan">{% for r in result.reasons %}<li>{{ r.label }}: <span class="{{ 'up' if r.effect > 0 else 'down' }}">{{ "raises" if r.effect > 0 else "lowers" }} the risk by {{ "%.0f"|format([(r.effect|abs * 100), 1]|max) }} points</span></li>{% endfor %}</ul>
+  {% endif %}
+</section>
+{% endif %}
+
+<form class="card fields" method="post" action="{{ url_for('predictor') }}">
+  {% for f in features %}
+  <label>{{ labels[f] }}
+    {% if f in choices %}
+    <select name="{{ f }}">{% for c in choices[f] %}<option{% if values[f] == c %} selected{% endif %}>{{ c }}</option>{% endfor %}</select>
+    {% elif f == "Complain" %}
+    <select name="{{ f }}"><option value="0">No</option><option value="1"{% if values[f]|float == 1 %} selected{% endif %}>Yes</option></select>
+    {% else %}
+    <input type="number" step="any" name="{{ f }}" min="{{ ranges[f][0] }}" max="{{ ranges[f][1] }}" value="{% if values[f] is number %}{{ '%g'|format(values[f]) }}{% else %}{{ values[f] }}{% endif %}">
+    {% endif %}
+  </label>
+  {% endfor %}
+  <button class="btn">Predict</button>
+</form>
+{% endblock %}

@@ -1,0 +1,639 @@
+{
+  "rows": 5630,
+  "customers": 1466,
+  "test_customers": 293,
+  "churn_rate_records": 0.16838365896980462,
+  "churn_rate": 0.16166439290586632,
+  "deployed": "without_personal",
+  "winner": "XGBoost",
+  "features": [
+    "Tenure",
+    "CityTier",
+    "WarehouseToHome",
+    "HourSpendOnApp",
+    "NumberOfDeviceRegistered",
+    "SatisfactionScore",
+    "NumberOfAddress",
+    "Complain",
+    "OrderAmountHikeFromlastYear",
+    "CouponUsed",
+    "OrderCount",
+    "DaySinceLastOrder",
+    "CashbackAmount",
+    "PreferredLoginDevice",
+    "PreferredPaymentMode",
+    "PreferedOrderCat"
+  ],
+  "personal": {
+    "with_personal": {
+      "winner": "XGBoost",
+      "models": {
+        "Logistic Regression": {
+          "params": {
+            "model__C": 0.1
+          },
+          "cv": {
+            "family": {
+              "roc_auc": 0.8839043747580333,
+              "avg_precision": 0.7001914827658279,
+              "f1": 0.5947712418300654,
+              "precision": 0.7777777777777778,
+              "recall": 0.48148148148148145,
+              "accuracy": 0.8942881500426257,
+              "brier": 0.08156326403458891
+            },
+            "record": {
+              "roc_auc": 0.8783651104222074,
+              "avg_precision": 0.6916059001893956,
+              "f1": 0.588897827835881,
+              "precision": 0.7515400410677618,
+              "recall": 0.48412698412698413,
+              "accuracy": 0.8865452930728241,
+              "brier": 0.08580057954948038
+            }
+          },
+          "test": {
+            "family": {
+              "roc_auc": 0.8909013605442176,
+              "avg_precision": 0.6312570905515088,
+              "f1": 0.5641025641025641,
+              "precision": 0.7333333333333333,
+              "recall": 0.4583333333333333,
+              "accuracy": 0.8839590443686007,
+              "brier": 0.08980954487808876
+            },
+            "record": {
+              "roc_auc": 0.8896212526766596,
+              "avg_precision": 0.6324866871483728,
+              "f1": 0.5523809523809524,
+              "precision": 0.7073170731707317,
+              "recall": 0.453125,
+              "accuracy": 0.8747779751332149,
+              "brier": 0.0917665329858383
+            }
+          }
+        },
+        "Random Forest": {
+          "params": {
+            "model__min_samples_leaf": 3
+          },
+          "cv": {
+            "family": {
+              "roc_auc": 0.8933572073815975,
+              "avg_precision": 0.712195106254984,
+              "f1": 0.5838926174496645,
+              "precision": 0.7981651376146789,
+              "recall": 0.4603174603174603,
+              "accuracy": 0.8942881500426257,
+              "brier": 0.08119578477273456
+            },
+            "record": {
+              "roc_auc": 0.8881922210364046,
+              "avg_precision": 0.7022694342444146,
+              "f1": 0.5650372825186413,
+              "precision": 0.7560975609756098,
+              "recall": 0.45105820105820105,
+              "accuracy": 0.8834369449378331,
+              "brier": 0.08485753094349266
+            }
+          },
+          "test": {
+            "family": {
+              "roc_auc": 0.8674319727891157,
+              "avg_precision": 0.5778216024938958,
+              "f1": 0.4657534246575342,
+              "precision": 0.68,
+              "recall": 0.3541666666666667,
+              "accuracy": 0.8668941979522184,
+              "brier": 0.09358857111028111
+            },
+            "record": {
+              "roc_auc": 0.8622691381156317,
+              "avg_precision": 0.6076716498240013,
+              "f1": 0.47058823529411764,
+              "precision": 0.7010309278350515,
+              "recall": 0.3541666666666667,
+              "accuracy": 0.8641207815275311,
+              "brier": 0.09629993510353889
+            }
+          }
+        },
+        "Gradient Boosting": {
+          "params": {
+            "model__max_depth": 2,
+            "model__n_estimators": 100
+          },
+          "cv": {
+            "family": {
+              "roc_auc": 0.8978900503290747,
+              "avg_precision": 0.7222353804372357,
+              "f1": 0.6116207951070336,
+              "precision": 0.7246376811594203,
+              "recall": 0.5291005291005291,
+              "accuracy": 0.8917306052855924,
+              "brier": 0.07613690905343193
+            },
+            "record": {
+              "roc_auc": 0.8942148334490918,
+              "avg_precision": 0.7126764446133886,
+              "f1": 0.6064318529862175,
+              "precision": 0.72,
+              "recall": 0.5238095238095238,
+              "accuracy": 0.8858792184724689,
+              "brier": 0.08059979403851608
+            }
+          },
+          "test": {
+            "family": {
+              "roc_auc": 0.8856292517006803,
+              "avg_precision": 0.6172785769914451,
+              "f1": 0.55,
+              "precision": 0.6875,
+              "recall": 0.4583333333333333,
+              "accuracy": 0.8771331058020477,
+              "brier": 0.08844112930264199
+            },
+            "record": {
+              "roc_auc": 0.8803812009279086,
+              "avg_precision": 0.6450944140845997,
+              "f1": 0.575,
+              "precision": 0.71875,
+              "recall": 0.4791666666666667,
+              "accuracy": 0.8792184724689165,
+              "brier": 0.08965333173918003
+            }
+          }
+        },
+        "XGBoost": {
+          "params": {
+            "model__max_depth": 2,
+            "model__n_estimators": 100
+          },
+          "cv": {
+            "family": {
+              "roc_auc": 0.9030466296726459,
+              "avg_precision": 0.7321472691088565,
+              "f1": 0.6191950464396285,
+              "precision": 0.746268656716418,
+              "recall": 0.5291005291005291,
+              "accuracy": 0.8951406649616368,
+              "brier": 0.07548517733812332
+            },
+            "record": {
+              "roc_auc": 0.8980666231866873,
+              "avg_precision": 0.719647839095301,
+              "f1": 0.6165644171779141,
+              "precision": 0.7335766423357665,
+              "recall": 0.5317460317460317,
+              "accuracy": 0.88898756660746,
+              "brier": 0.0798063650727272
+            }
+          },
+          "test": {
+            "family": {
+              "roc_auc": 0.8837585034013606,
+              "avg_precision": 0.6100227814406973,
+              "f1": 0.5128205128205128,
+              "precision": 0.6666666666666666,
+              "recall": 0.4166666666666667,
+              "accuracy": 0.8703071672354948,
+              "brier": 0.08976861089468002
+            },
+            "record": {
+              "roc_auc": 0.8821712169878658,
+              "avg_precision": 0.6485874120500434,
+              "f1": 0.5740740740740741,
+              "precision": 0.7045454545454546,
+              "recall": 0.484375,
+              "accuracy": 0.8774422735346359,
+              "brier": 0.09122496843338013
+            }
+          }
+        }
+      },
+      "profiles": {
+        "roc_auc": 0.8847198332835517,
+        "avg_precision": 0.6713746442216646,
+        "f1": 0.5888324873096447,
+        "precision": 0.7388535031847133,
+        "recall": 0.48945147679324896,
+        "accuracy": 0.8894952251023193,
+        "brier": 0.08362769335508347
+      },
+      "groups": [
+        {
+          "group": "Gender",
+          "value": "Female",
+          "customers": 587,
+          "churn_rate": 0.14821124361158433,
+          "contacted": 0.20954003407155025,
+          "leavers_found": 0.7011494252873564,
+          "false_alarms": 0.124
+        },
+        {
+          "group": "Gender",
+          "value": "Male",
+          "customers": 879,
+          "churn_rate": 0.17064846416382254,
+          "contacted": 0.23777019340159272,
+          "leavers_found": 0.76,
+          "false_alarms": 0.13031550068587106
+        },
+        {
+          "group": "Marital status",
+          "value": "Divorced",
+          "customers": 423,
+          "churn_rate": 0.14657210401891252,
+          "contacted": 0.19858156028368795,
+          "leavers_found": 0.6451612903225806,
+          "false_alarms": 0.12188365650969529
+        },
+        {
+          "group": "Marital status",
+          "value": "Married",
+          "customers": 573,
+          "churn_rate": 0.09598603839441536,
+          "contacted": 0.15357766143106458,
+          "leavers_found": 0.6909090909090909,
+          "false_alarms": 0.09652509652509653
+        },
+        {
+          "group": "Marital status",
+          "value": "Single",
+          "customers": 470,
+          "churn_rate": 0.2553191489361702,
+          "contacted": 0.3404255319148936,
+          "leavers_found": 0.8083333333333333,
+          "false_alarms": 0.18
+        }
+      ]
+    },
+    "without_personal": {
+      "winner": "XGBoost",
+      "models": {
+        "Logistic Regression": {
+          "params": {
+            "model__C": 1.0
+          },
+          "cv": {
+            "family": {
+              "roc_auc": 0.879161827332559,
+              "avg_precision": 0.6675390208675954,
+              "f1": 0.5893416927899686,
+              "precision": 0.7230769230769231,
+              "recall": 0.4973544973544973,
+              "accuracy": 0.8883205456095482,
+              "brier": 0.08375552899545155
+            },
+            "record": {
+              "roc_auc": 0.8741596929297035,
+              "avg_precision": 0.6611961644803351,
+              "f1": 0.5925925925925926,
+              "precision": 0.732943469785575,
+              "recall": 0.4973544973544973,
+              "accuracy": 0.8852131438721137,
+              "brier": 0.08807908140684818
+            }
+          },
+          "test": {
+            "family": {
+              "roc_auc": 0.8886904761904761,
+              "avg_precision": 0.5977625645068901,
+              "f1": 0.5185185185185185,
+              "precision": 0.6363636363636364,
+              "recall": 0.4375,
+              "accuracy": 0.8668941979522184,
+              "brier": 0.0940909811686113
+            },
+            "record": {
+              "roc_auc": 0.8848980638829407,
+              "avg_precision": 0.6091420291493416,
+              "f1": 0.511326860841424,
+              "precision": 0.6752136752136753,
+              "recall": 0.4114583333333333,
+              "accuracy": 0.8658969804618117,
+              "brier": 0.09538487068998407
+            }
+          }
+        },
+        "Random Forest": {
+          "params": {
+            "model__min_samples_leaf": 8
+          },
+          "cv": {
+            "family": {
+              "roc_auc": 0.8926743235686324,
+              "avg_precision": 0.7025505505882053,
+              "f1": 0.5655172413793104,
+              "precision": 0.8118811881188119,
+              "recall": 0.43386243386243384,
+              "accuracy": 0.8925831202046036,
+              "brier": 0.08337964853020194
+            },
+            "record": {
+              "roc_auc": 0.8868864099653855,
+              "avg_precision": 0.6894920009013998,
+              "f1": 0.5449871465295629,
+              "precision": 0.7737226277372263,
+              "recall": 0.42063492063492064,
+              "accuracy": 0.8821047957371225,
+              "brier": 0.08714955219004221
+            }
+          },
+          "test": {
+            "family": {
+              "roc_auc": 0.8520408163265307,
+              "avg_precision": 0.5753531429395158,
+              "f1": 0.4788732394366197,
+              "precision": 0.7391304347826086,
+              "recall": 0.3541666666666667,
+              "accuracy": 0.8737201365187713,
+              "brier": 0.095620759488946
+            },
+            "record": {
+              "roc_auc": 0.8480995717344754,
+              "avg_precision": 0.609452332469426,
+              "f1": 0.4965034965034965,
+              "precision": 0.7553191489361702,
+              "recall": 0.3697916666666667,
+              "accuracy": 0.872113676731794,
+              "brier": 0.09823897250344978
+            }
+          }
+        },
+        "Gradient Boosting": {
+          "params": {
+            "model__max_depth": 2,
+            "model__n_estimators": 100
+          },
+          "cv": {
+            "family": {
+              "roc_auc": 0.8947283520454252,
+              "avg_precision": 0.710509521329371,
+              "f1": 0.639751552795031,
+              "precision": 0.7744360902255639,
+              "recall": 0.544973544973545,
+              "accuracy": 0.9011082693947144,
+              "brier": 0.07742221035932666
+            },
+            "record": {
+              "roc_auc": 0.8909111314394133,
+              "avg_precision": 0.6978454423443355,
+              "f1": 0.616793893129771,
+              "precision": 0.7292418772563177,
+              "recall": 0.5343915343915344,
+              "accuracy": 0.8885435168738899,
+              "brier": 0.0822351495787183
+            }
+          },
+          "test": {
+            "family": {
+              "roc_auc": 0.8767006802721088,
+              "avg_precision": 0.5913404627807145,
+              "f1": 0.5476190476190477,
+              "precision": 0.6388888888888888,
+              "recall": 0.4791666666666667,
+              "accuracy": 0.8703071672354948,
+              "brier": 0.09127766620915226
+            },
+            "record": {
+              "roc_auc": 0.8708511777301926,
+              "avg_precision": 0.6153751791714911,
+              "f1": 0.5609756097560976,
+              "precision": 0.6764705882352942,
+              "recall": 0.4791666666666667,
+              "accuracy": 0.872113676731794,
+              "brier": 0.09260008301198609
+            }
+          }
+        },
+        "XGBoost": {
+          "params": {
+            "model__max_depth": 2,
+            "model__n_estimators": 100
+          },
+          "cv": {
+            "family": {
+              "roc_auc": 0.9018045339183551,
+              "avg_precision": 0.7213114439899337,
+              "f1": 0.6273291925465838,
+              "precision": 0.7593984962406015,
+              "recall": 0.5343915343915344,
+              "accuracy": 0.8976982097186701,
+              "brier": 0.0763818770647049
+            },
+            "record": {
+              "roc_auc": 0.8972076112551032,
+              "avg_precision": 0.7092174348699828,
+              "f1": 0.5996908809891809,
+              "precision": 0.7211895910780669,
+              "recall": 0.5132275132275133,
+              "accuracy": 0.8849911190053286,
+              "brier": 0.08087826520204544
+            }
+          },
+          "test": {
+            "family": {
+              "roc_auc": 0.8768707482993198,
+              "avg_precision": 0.5733803250733588,
+              "f1": 0.5432098765432098,
+              "precision": 0.6666666666666666,
+              "recall": 0.4583333333333333,
+              "accuracy": 0.8737201365187713,
+              "brier": 0.09345865994691849
+            },
+            "record": {
+              "roc_auc": 0.8742081548893648,
+              "avg_precision": 0.609462554431993,
+              "f1": 0.5493827160493827,
+              "precision": 0.6742424242424242,
+              "recall": 0.4635416666666667,
+              "accuracy": 0.8703374777975134,
+              "brier": 0.09493942558765411
+            }
+          }
+        }
+      },
+      "profiles": {
+        "roc_auc": 0.8826667765292353,
+        "avg_precision": 0.6448574292903674,
+        "f1": 0.5714285714285714,
+        "precision": 0.7225806451612903,
+        "recall": 0.47257383966244726,
+        "accuracy": 0.8854024556616644,
+        "brier": 0.08543623238801956
+      },
+      "groups": [
+        {
+          "group": "Gender",
+          "value": "Female",
+          "customers": 587,
+          "churn_rate": 0.14821124361158433,
+          "contacted": 0.20783645655877342,
+          "leavers_found": 0.7011494252873564,
+          "false_alarms": 0.122
+        },
+        {
+          "group": "Gender",
+          "value": "Male",
+          "customers": 879,
+          "churn_rate": 0.17064846416382254,
+          "contacted": 0.23435722411831628,
+          "leavers_found": 0.74,
+          "false_alarms": 0.13031550068587106
+        },
+        {
+          "group": "Marital status",
+          "value": "Divorced",
+          "customers": 423,
+          "churn_rate": 0.14657210401891252,
+          "contacted": 0.2222222222222222,
+          "leavers_found": 0.6612903225806451,
+          "false_alarms": 0.14681440443213298
+        },
+        {
+          "group": "Marital status",
+          "value": "Married",
+          "customers": 573,
+          "churn_rate": 0.09598603839441536,
+          "contacted": 0.1762652705061082,
+          "leavers_found": 0.7272727272727273,
+          "false_alarms": 0.11776061776061776
+        },
+        {
+          "group": "Marital status",
+          "value": "Single",
+          "customers": 470,
+          "churn_rate": 0.2553191489361702,
+          "contacted": 0.28297872340425534,
+          "leavers_found": 0.7583333333333333,
+          "false_alarms": 0.12
+        }
+      ]
+    },
+    "gap": 0.026517214931297217,
+    "gap_interval": [
+      0.007899344959364542,
+      0.044145595848730616
+    ]
+  },
+  "leakage": {
+    "Logistic Regression": {
+      "cv_f1": 0.5874951716038672,
+      "cv_roc_auc": 0.8790441216451785,
+      "cv_accuracy": 0.8865523942503251,
+      "leaky_f1": 0.6144826593059655,
+      "leaky_roc_auc": 0.891192459548326,
+      "leaky_accuracy": 0.8932038475767665
+    },
+    "Random Forest": {
+      "cv_f1": 0.5625588609004767,
+      "cv_roc_auc": 0.8891162698641294,
+      "cv_accuracy": 0.883454098798573,
+      "leaky_f1": 0.7946483468875934,
+      "leaky_roc_auc": 0.9804038486697652,
+      "leaky_accuracy": 0.9402742631643852
+    },
+    "Gradient Boosting": {
+      "cv_f1": 0.6055092113885308,
+      "cv_roc_auc": 0.895165034417223,
+      "cv_accuracy": 0.8858818468315658,
+      "leaky_f1": 0.6643063216030098,
+      "leaky_roc_auc": 0.9247191294445807,
+      "leaky_accuracy": 0.9036411394746577
+    },
+    "XGBoost": {
+      "cv_f1": 0.6158062766727783,
+      "cv_roc_auc": 0.8987410738276329,
+      "cv_accuracy": 0.8890003294050551,
+      "leaky_f1": 0.6711549660556013,
+      "leaky_roc_auc": 0.9264943517114256,
+      "leaky_accuracy": 0.9054179306942902
+    },
+    "XGBoost (default settings)": {
+      "cv_f1": 0.6065596254840432,
+      "cv_roc_auc": 0.8743935987238058,
+      "cv_accuracy": 0.8830056818274933,
+      "leaky_f1": 0.9426663402318278,
+      "leaky_roc_auc": 0.9924458997031479,
+      "leaky_accuracy": 0.9811261561228266
+    }
+  },
+  "importance": {
+    "Tenure": 0.2452089053184386,
+    "Complain": 0.10092161548334744,
+    "NumberOfAddress": 0.05536358940432263,
+    "CashbackAmount": 0.024457095511360476,
+    "DaySinceLastOrder": 0.020684942658310498,
+    "PreferedOrderCat": 0.01443302627118798,
+    "CityTier": 0.00631129950069255,
+    "NumberOfDeviceRegistered": 0.002678752920466128,
+    "SatisfactionScore": 0.0018977358181407925,
+    "OrderCount": 0.0012498415054795875,
+    "HourSpendOnApp": 0.0,
+    "CouponUsed": -2.000673423625902e-05,
+    "PreferredLoginDevice": -0.0004668459201748965,
+    "OrderAmountHikeFromlastYear": -0.0014094592217917127,
+    "WarehouseToHome": -0.010025968277414794,
+    "PreferredPaymentMode": -0.015523829568511368
+  },
+  "capture": {
+    "0.1": 0.4641350210970464,
+    "0.2": 0.6877637130801688,
+    "0.3": 0.8312236286919831
+  },
+  "campaign": {
+    "offer_cost": 10.0,
+    "customer_value": 150.0,
+    "success_rate": 0.3,
+    "cutoff": 0.2222222222222222,
+    "customers": 1466,
+    "contacted": 328,
+    "leavers": 237,
+    "leavers_reached": 172,
+    "expected_saved": 51.6,
+    "profit": {
+      "model": 4460.0,
+      "complained": 1555.0,
+      "everyone": -3995.0
+    }
+  },
+  "calibration": [
+    {
+      "band": "0-10%",
+      "customers": 885,
+      "predicted": 0.03838510811328888,
+      "actual": 0.030508474576271188
+    },
+    {
+      "band": "10-20%",
+      "customers": 220,
+      "predicted": 0.14481598138809204,
+      "actual": 0.15
+    },
+    {
+      "band": "20-30%",
+      "customers": 96,
+      "predicted": 0.2414088249206543,
+      "actual": 0.1875
+    },
+    {
+      "band": "30-50%",
+      "customers": 110,
+      "predicted": 0.39596790075302124,
+      "actual": 0.42727272727272725
+    },
+    {
+      "band": "50-70%",
+      "customers": 88,
+      "predicted": 0.59482741355896,
+      "actual": 0.6704545454545454
+    },
+    {
+      "band": "70-100%",
+      "customers": 67,
+      "predicted": 0.8108739256858826,
+      "actual": 0.7910447761194029
+    }
+  ]
+}

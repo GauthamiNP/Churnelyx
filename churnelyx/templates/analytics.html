@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Churn Analytics{% endblock %}
+{% block main %}
+<h1>Churn Analytics</h1>
+<p class="sub">Which groups of customers leave most. Rates are what really happened. The average is {{ ui.pct(average, 1) }}.</p>
+
+<section class="card" style="margin-bottom:18px"><h2>Compare two segments</h2>
+  <form class="filters" method="get" style="margin:14px 0">
+    {% for name, chosen, label in [("row", row, "Rows"), ("column", column, "Columns")] %}
+    <label>{{ label }}<select name="{{ name }}">{% for k, s in segments.items() %}<option value="{{ k }}"{% if k == chosen %} selected{% endif %}>{{ s[0] }}</option>{% endfor %}</select></label>
+    {% endfor %}
+    <button class="btn">Compare</button>
+  </form>
+  <div class="scroll"><table class="heat">
+    <thead><tr><th>{{ segments[row][0] }}</th>{% for c in table.columns %}<th style="text-align:center">{{ segments[column][0] }}: {{ c }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for r in table.rows %}<tr><th>{{ r.label }}</th>{% for x in r.cells %}
+      {% if x.few %}<td style="color:var(--muted)">{{ ui.pct(x.rate) if x.rate is not none else "None" }}<small>{{ x.customers }} customers, too few</small></td>
+      {% else %}{% set a = [x.rate / 0.7, 1]|min %}<td style="background:rgba(13,148,136,{{ '%.2f'|format(0.06 + a * 0.6) }})"><b>{{ ui.pct(x.rate) }}</b><small>{{ x.customers }} customers</small></td>{% endif %}
+    {% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="note">Darker means more customers left. Cells with fewer than {{ few }} customers are not colored, because one or two people would swing them.</p>
+</section>
+
+<div class="grid two">
+  {% for key, items in charts.items() %}<section class="card"><h2>{{ segments[key][0] }}</h2>{{ ui.rates(items) }}</section>{% endfor %}
+</div>
+<p class="note">These are patterns, not causes. Higher satisfaction scores go with more churn here, which is odd, so check how that score was collected before acting on it.</p>
+{% endblock %}

@@ -1,0 +1,31 @@
+{% import "_macros.html" as ui %}
+{% set nav = [
+  ("overview", "Overview", "M3 3h8v8H3zM13 3h8v5h-8zM13 12h8v9h-8zM3 15h8v6H3z"),
+  ("explorer", "Customer Explorer", "M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21a7 7 0 0 1 14 0M16 3.5a4 4 0 0 1 0 7M18 14.5a7 7 0 0 1 4 6.500"),
+  ("analytics", "Churn Analytics", "M4 20V11M10 20V4M16 20v-7M21 20H2"),
+  ("predictor", "Churn Predictor", "M12 3v3M12 18v3M3 12h3M18 12h3M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"),
+  ("simulator", "Retention Simulator", "M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1M15 4v4M9 10v4M17 16v4"),
+  ("insights", "Model Insights", "M4 4v16h16M8 9h10M8 13h6M8 17h8"),
+  ("roadmap", "Roadmap", "M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"),
+] %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{% endblock %} | Churnelyx</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="side">
+  <a class="brand" href="{{ url_for('overview') }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4zM9 20v-6h6v6"/></svg>Churnelyx</a>
+  <nav aria-label="Pages">
+    {% for endpoint, name, icon in nav %}
+    <a href="{{ url_for(endpoint) }}"{% if request.endpoint == endpoint or (endpoint == "explorer" and request.endpoint == "profile") %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ icon }}"/></svg>{{ name }}</a>
+    {% endfor %}
+  </nav>
+</header>
+<main>{% block main %}{% endblock %}</main>
+</body>
+</html>

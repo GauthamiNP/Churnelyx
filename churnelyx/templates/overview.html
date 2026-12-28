@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Overview{% endblock %}
+{% block main %}
+<h1>Overview</h1>
+<p class="sub">How many customers leave, who is at risk, and where to act first.</p>
+
+<div class="grid kpis">
+  <div class="card kpi"><div class="name">Customers</div><div class="value">{{ "{:,}".format(m.customers) }}</div><div class="more">after merging {{ "{:,}".format(m.rows) }} records that contain copies</div></div>
+  <div class="card kpi"><div class="name">Churn rate</div><div class="value">{{ ui.pct(m.churn_rate, 1) }}</div><div class="more">{{ m.campaign.leavers }} customers left</div></div>
+  <div class="card kpi"><div class="name">Retention rate</div><div class="value">{{ ui.pct(1 - m.churn_rate, 1) }}</div><div class="more">{{ "{:,}".format(m.customers - m.campaign.leavers) }} customers stayed</div></div>
+  <div class="card kpi"><div class="name">High risk</div><div class="value">{{ bands[0].customers }}</div><div class="more">customers with a risk of 50% or more</div></div>
+</div>
+
+<div class="callout"><strong>Start with new customers and complaints.</strong>
+  {{ ui.pct(tenure[0].rate) }} of customers in their first two months left. So did {{ ui.pct(complained[0].rate) }} of those who complained, against {{ ui.pct(complained[1].rate) }} of those who didn't.</div>
+
+<div class="grid two">
+  <section class="card"><h2>Risk levels</h2>
+    <div class="bars">
+      {% for b in bands %}
+      <span>{{ ui.badge(b.label) }}</span>
+      <div class="track" title="{{ b.customers }} customers"><div class="fill" style="width:{{ b.share * 100 }}%"></div></div>
+      <span><b>{{ b.customers }}</b> <span class="n">customers, {{ ui.pct(b.left) }} left</span></span>
+      {% endfor %}
+    </div>
+    <p class="note">High is 50% or more, Medium is 20-50%. "Left" is what really happened, so you can see the levels mean something.</p>
+  </section>
+  <section class="card"><h2>Churn rate by months as a customer</h2>{{ ui.rates(tenure) }}</section>
+</div>
+
+<section class="card"><h2>Highest-risk customers</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Customer</th><th>Risk</th><th class="num">Months</th><th>Complained</th><th>Favourite category</th><th>What happened</th></tr></thead>
+    <tbody>{% for c in top %}<tr><td><a href="{{ url_for('profile', customer_id=c.CustomerID) }}">{{ c.CustomerID }}</a></td><td>{{ ui.badge(c.Band) }} {{ ui.pct(c.Risk) }}</td><td class="num">{{ ui.show(c.Tenure) }}</td><td>{{ c.Complained }}</td><td>{{ c.PreferedOrderCat }}</td><td>{{ "Left" if c.Churn else "Stayed" }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="note">The dataset covers past customers and has no dates or revenue, so this page shows no monthly trends or money.</p>
+</section>
+{% endblock %}

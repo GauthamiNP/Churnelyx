@@ -1,0 +1,1467 @@
+CustomerID,Tenure,CityTier,WarehouseToHome,HourSpendOnApp,NumberOfDeviceRegistered,SatisfactionScore,NumberOfAddress,Complain,OrderAmountHikeFromlastYear,CouponUsed,OrderCount,DaySinceLastOrder,CashbackAmount,PreferredLoginDevice,PreferredPaymentMode,Gender,PreferedOrderCat,MaritalStatus,Churn,Risk
+50001,4.0,3,6.0,3.0,3,2,9,1,11.0,1.0,1.0,5.0,159.93,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,1,0.1459
+50002,,1,8.0,3.0,4,3,7,1,15.0,0.0,1.0,0.0,120.9,Mobile Phone,UPI,Male,Mobile Phone,Single,1,0.6271
+50003,,1,30.0,2.0,4,3,6,1,14.0,0.0,1.0,3.0,120.28,Mobile Phone,Debit Card,Male,Mobile Phone,Single,1,0.5367
+50004,0.0,3,15.0,2.0,4,5,8,0,23.0,0.0,1.0,3.0,134.07,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,1,0.5576
+50005,0.0,1,12.0,,3,5,3,0,11.0,1.0,1.0,3.0,129.6,Mobile Phone,Credit Card,Male,Mobile Phone,Single,1,0.2407
+50006,0.0,1,22.0,3.0,5,5,2,1,22.0,4.0,6.0,7.0,139.19,Computer,Debit Card,Female,Mobile Phone,Single,1,0.7788
+50007,,3,11.0,2.0,3,2,4,0,14.0,0.0,1.0,0.0,120.86000000000001,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Divorced,1,0.071
+50008,,1,6.0,3.0,3,2,3,1,16.0,2.0,2.0,0.0,122.93,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,1,0.3848
+50009,13.0,3,9.0,,4,3,2,1,14.0,0.0,1.0,2.0,126.83000000000001,Mobile Phone,E wallet,Male,Mobile Phone,Divorced,1,0.1477
+50010,,1,31.0,2.0,5,3,2,0,12.0,1.0,1.0,1.0,122.93,Mobile Phone,Debit Card,Male,Mobile Phone,Single,1,0.1846
+50011,4.0,1,18.0,2.0,3,3,2,0,,9.0,15.0,8.0,295.45,Mobile Phone,Cash on Delivery,Female,Others,Divorced,1,0.1055
+50012,11.0,1,6.0,3.0,4,3,10,1,13.0,0.0,1.0,0.0,153.81,Mobile Phone,Debit Card,Male,Fashion,Single,1,0.2006
+50013,0.0,1,11.0,2.0,3,3,2,1,13.0,2.0,2.0,2.0,134.41,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Single,1,0.6764
+50014,0.0,1,15.0,3.0,4,3,1,1,17.0,0.0,1.0,0.0,133.88,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,1,0.766
+50015,9.0,3,15.0,3.0,4,2,2,0,16.0,0.0,4.0,7.0,196.19,Mobile Phone,Credit Card,Male,Fashion,Single,1,0.0282
+50016,,2,12.0,3.0,3,5,5,1,22.0,1.0,1.0,2.0,120.72999999999999,Mobile Phone,UPI,Male,Mobile Phone,Married,1,0.4387
+50017,0.0,1,12.0,,4,2,2,1,18.0,1.0,1.0,0.0,129.26,Computer,Debit Card,Female,Mobile Phone,Single,1,0.6961
+50018,0.0,3,11.0,2.0,4,3,2,1,11.0,1.0,1.0,3.0,157.44,Mobile Phone,E wallet,Male,Laptop & Accessory,Single,1,0.4111
+50019,0.0,1,13.0,3.0,5,3,2,1,24.0,1.0,1.0,6.0,160.74,Computer,Debit Card,Male,Laptop & Accessory,Single,1,0.2563
+50020,19.0,1,20.0,3.0,3,4,10,1,18.0,1.0,4.0,3.0,149.63,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,1,0.1551
+50021,0.0,3,12.0,3.0,5,3,5,1,18.0,6.0,7.0,7.0,161.72,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,1,0.8337
+50022,20.0,1,29.0,3.0,3,2,2,0,12.0,11.0,15.0,6.0,203.12,Mobile Phone,Credit Card,Female,Fashion,Divorced,1,0.0803
+50023,,3,28.0,2.0,3,3,2,1,19.0,0.0,1.0,0.0,116.75,Mobile Phone,E wallet,Male,Mobile Phone,Single,1,0.8666
+50024,0.0,3,26.0,3.0,5,3,4,1,11.0,1.0,2.0,2.0,145.59,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,1,0.7748
+50025,14.0,1,14.0,2.0,5,2,3,0,15.0,0.0,1.0,3.0,206.5,Computer,Debit Card,Male,Fashion,Single,1,0.0225
+50026,0.0,1,15.0,2.0,3,5,8,0,22.0,1.0,1.0,4.0,142.0,Mobile Phone,Credit Card,Female,Mobile Phone,Single,1,0.5366
+50027,8.0,3,6.0,3.0,3,4,2,0,13.0,1.0,1.0,6.0,172.95,Mobile Phone,E wallet,Male,Fashion,Divorced,0,0.0495
+50028,,3,12.0,2.0,3,3,3,1,20.0,0.0,4.0,5.0,123.06,Mobile Phone,E wallet,Male,Laptop & Accessory,Divorced,0,0.2689
+50029,18.0,1,,2.0,3,4,9,0,18.0,1.0,1.0,15.0,123.47999999999999,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.103
+50030,5.0,3,14.0,2.0,3,2,2,0,14.0,2.0,3.0,7.0,189.98,Computer,E wallet,Female,Fashion,Single,0,0.0785
+50031,2.0,1,6.0,2.0,3,3,2,0,13.0,0.0,1.0,9.0,143.19,Computer,Cash on Delivery,Male,Laptop & Accessory,Divorced,0,0.0311
+50032,0.0,1,13.0,2.0,4,3,3,0,17.0,1.0,1.0,0.0,161.32,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,0,0.3346
+50033,30.0,1,15.0,3.0,4,4,5,1,20.0,1.0,1.0,0.0,133.46,Mobile Phone,Credit Card,Female,Mobile Phone,Divorced,0,0.0214
+50034,13.0,3,10.0,3.0,4,2,8,0,11.0,2.0,2.0,11.0,208.55,Mobile Phone,E wallet,Male,Fashion,Divorced,0,0.1631
+50035,,3,8.0,3.0,3,3,7,0,18.0,1.0,1.0,2.0,122.31,Computer,E wallet,Female,Mobile Phone,Divorced,0,0.3379
+50036,0.0,1,,3.0,3,2,2,0,24.0,0.0,2.0,2.0,123.22999999999999,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.1508
+50037,,1,15.0,2.0,3,4,7,0,18.0,0.0,2.0,2.0,120.24000000000001,Computer,Credit Card,Male,Mobile Phone,Married,0,0.3293
+50038,1.0,1,27.0,,3,2,2,0,11.0,0.0,1.0,2.0,127.13,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.2261
+50039,30.0,1,30.0,2.0,2,2,4,1,16.0,1.0,1.0,4.0,194.39,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.0243
+50040,0.0,1,,3.0,4,3,2,1,15.0,0.0,1.0,1.0,125.66,Computer,Credit Card,Male,Mobile Phone,Married,0,0.7805
+50041,23.0,1,17.0,2.0,3,4,4,0,,2.0,4.0,4.0,299.26,Mobile Phone,Debit Card,Female,Others,Single,0,0.0043
+50042,14.0,1,,2.0,3,3,5,0,12.0,1.0,1.0,8.0,124.50999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0227
+50043,3.0,3,11.0,2.0,3,2,3,0,12.0,2.0,7.0,4.0,194.19,Mobile Phone,Debit Card,Female,Fashion,Divorced,0,0.077
+50044,11.0,3,6.0,2.0,4,2,5,0,22.0,1.0,1.0,1.0,186.86,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.0451
+50045,5.0,1,12.0,,3,3,4,0,20.0,0.0,1.0,4.0,130.38,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.0368
+50046,0.0,1,23.0,,3,4,1,1,16.0,1.0,1.0,1.0,130.58,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Divorced,0,0.8781
+50047,0.0,3,,3.0,5,5,1,0,21.0,1.0,1.0,0.0,123.25,Computer,Cash on Delivery,Female,Mobile Phone,Single,1,0.7448
+50048,,1,9.0,1.0,3,4,5,0,12.0,4.0,7.0,2.0,120.88,Computer,Credit Card,Male,Mobile Phone,Single,0,0.1903
+50049,3.0,1,15.0,,3,5,2,0,11.0,0.0,6.0,10.0,130.72,Computer,Credit Card,Male,Laptop & Accessory,Married,0,0.0311
+50050,18.0,3,10.0,1.0,3,5,5,1,11.0,0.0,1.0,3.0,150.06,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0491
+50051,29.0,1,14.0,3.0,3,5,5,1,18.0,1.0,2.0,2.0,142.57,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.028
+50052,6.0,1,,2.0,3,2,1,0,14.0,0.0,1.0,2.0,125.0,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.0383
+50053,0.0,1,8.0,2.0,4,2,2,0,22.0,0.0,1.0,0.0,111.02000000000001,Mobile Phone,Debit Card,Male,Mobile Phone,Single,1,0.2785
+50054,19.0,3,6.0,3.0,3,5,2,0,25.0,4.0,15.0,7.0,204.53,Mobile Phone,E wallet,Female,Fashion,Married,0,0.0929
+50055,,1,15.0,3.0,3,2,2,0,12.0,1.0,2.0,1.0,122.88,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.1188
+50056,4.0,1,18.0,3.0,3,2,9,1,23.0,1.0,1.0,2.0,139.29,Mobile Phone,Credit Card,Female,Mobile Phone,Divorced,0,0.1584
+50057,,1,33.0,3.0,3,4,3,0,15.0,1.0,1.0,2.0,123.11000000000001,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.0853
+50058,4.0,3,26.0,,3,4,2,1,22.0,0.0,1.0,2.0,131.4,Mobile Phone,E wallet,Female,Mobile Phone,Single,1,0.1837
+50059,23.0,1,6.0,2.0,4,3,3,0,15.0,0.0,1.0,2.0,136.9,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.0069
+50060,26.0,1,19.0,2.0,2,5,2,0,11.0,1.0,1.0,3.0,144.5,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.0018
+50061,6.0,1,20.0,,3,4,2,0,13.0,0.0,1.0,6.0,127.56,Mobile Phone,Credit Card,Female,Mobile Phone,Divorced,0,0.0283
+50062,13.0,1,10.0,2.0,3,3,2,0,14.0,,9.0,9.0,290.33,Mobile Phone,Credit Card,Female,Others,Divorced,0,0.0345
+50063,28.0,1,20.0,3.0,2,4,9,0,11.0,,2.0,15.0,287.22,Mobile Phone,Credit Card,Male,Others,Single,0,0.0028
+50064,7.0,1,8.0,2.0,4,3,2,0,17.0,0.0,1.0,9.0,195.47,Computer,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0149
+50065,24.0,1,9.0,3.0,3,4,4,0,18.0,0.0,,0.0,237.33999999999997,Mobile Phone,Credit Card,Female,Grocery,Single,0,0.0072
+50066,25.0,1,6.0,3.0,4,3,1,0,,1.0,11.0,9.0,299.99,Mobile Phone,Debit Card,Male,Others,Divorced,0,0.0064
+50067,,1,15.0,2.0,3,4,2,0,16.0,1.0,1.0,3.0,122.78999999999999,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.1006
+50068,0.0,1,29.0,2.0,4,3,4,1,13.0,1.0,1.0,1.0,159.16,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,1,0.7838
+50069,,1,13.0,2.0,2,2,5,0,14.0,0.0,2.0,2.0,120.88999999999999,Computer,Credit Card,Male,Mobile Phone,Married,0,0.0316
+50070,18.0,1,8.0,3.0,4,2,10,0,23.0,,11.0,8.0,267.92,Computer,Credit Card,Male,Grocery,Divorced,0,0.0667
+50071,10.0,1,27.0,3.0,2,5,2,1,12.0,0.0,1.0,7.0,135.64,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.1284
+50072,8.0,1,8.0,2.0,3,4,6,0,11.0,1.0,1.0,2.0,144.25,Computer,Credit Card,Female,Laptop & Accessory,Single,0,0.036
+50073,15.0,1,27.0,2.0,3,3,3,0,16.0,0.0,1.0,2.0,152.65,Computer,Credit Card,Female,Laptop & Accessory,Married,0,0.0212
+50074,11.0,1,8.0,2.0,3,3,10,0,14.0,0.0,1.0,0.0,165.53,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0746
+50075,11.0,1,35.0,2.0,3,2,4,0,18.0,0.0,1.0,7.0,162.61,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Divorced,0,0.0253
+50076,0.0,1,6.0,2.0,4,5,6,0,19.0,0.0,2.0,0.0,142.98,Computer,Cash on Delivery,Male,Laptop & Accessory,Divorced,0,0.876
+50077,22.0,1,24.0,3.0,3,2,2,1,15.0,0.0,1.0,7.0,168.04,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0043
+50078,7.0,1,16.0,2.0,3,3,2,1,17.0,2.0,2.0,0.0,138.15,Computer,Credit Card,Male,Mobile Phone,Married,0,0.3117
+50079,13.0,1,25.0,,3,2,9,1,15.0,1.0,3.0,7.0,127.41,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,0,0.0779
+50080,1.0,1,35.0,3.0,3,5,8,1,19.0,0.0,1.0,0.0,166.73,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,1,0.9303
+50081,0.0,3,33.0,2.0,3,2,2,0,22.0,1.0,1.0,9.0,176.39,Mobile Phone,E wallet,Female,Fashion,Divorced,1,0.4222
+50082,0.0,1,,2.0,2,4,2,1,16.0,0.0,2.0,2.0,123.28,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.414
+50083,,1,24.0,3.0,3,2,2,0,13.0,1.0,1.0,7.0,121.53,Computer,Credit Card,Female,Mobile Phone,Single,0,0.0594
+50084,13.0,1,15.0,3.0,4,2,10,0,14.0,1.0,1.0,2.0,148.76,Computer,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0233
+50085,19.0,1,6.0,3.0,3,5,8,0,16.0,0.0,1.0,3.0,193.96,Mobile Phone,Credit Card,Male,Fashion,Married,0,0.0542
+50086,0.0,3,10.0,2.0,5,2,2,0,11.0,7.0,9.0,8.0,204.0,Mobile Phone,Credit Card,Male,Fashion,Divorced,1,0.4942
+50087,3.0,1,6.0,2.0,4,3,2,0,22.0,2.0,5.0,8.0,184.74,Computer,Debit Card,Male,Fashion,Single,0,0.0312
+50088,0.0,3,26.0,2.0,3,3,2,0,14.0,1.0,1.0,7.0,199.81,Computer,Debit Card,Female,Laptop & Accessory,Single,0,0.2354
+50089,24.0,1,14.0,2.0,4,4,6,0,16.0,1.0,4.0,,224.89999999999998,Mobile Phone,Debit Card,Male,Fashion,Divorced,0,0.0131
+50090,0.0,1,,2.0,3,5,6,1,11.0,1.0,1.0,4.0,126.57,Mobile Phone,Cash on Delivery,Female,Mobile Phone,Single,1,0.8614
+50091,14.0,3,12.0,3.0,3,2,4,1,18.0,0.0,,0.0,235.91000000000003,Mobile Phone,Debit Card,Female,Fashion,Single,0,0.1689
+50092,0.0,3,32.0,2.0,4,5,6,0,15.0,0.0,1.0,1.0,166.96,Computer,E wallet,Female,Laptop & Accessory,Single,1,0.8698
+50093,,1,6.0,2.0,3,3,1,0,14.0,0.0,1.0,5.0,120.58000000000001,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Single,1,0.0943
+50094,18.0,3,12.0,2.0,4,2,7,0,12.0,12.0,12.0,8.0,188.65,Computer,Credit Card,Female,Fashion,Single,0,0.1385
+50095,27.0,3,9.0,2.0,3,5,3,0,14.0,1.0,1.0,5.0,159.4,Mobile Phone,E wallet,Female,Laptop & Accessory,Divorced,0,0.0035
+50096,9.0,1,11.0,3.0,3,4,9,0,16.0,0.0,3.0,7.0,159.14,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0495
+50097,6.0,1,,2.0,4,4,7,0,21.0,0.0,1.0,1.0,126.22,Mobile Phone,Credit Card,Female,Mobile Phone,Divorced,0,0.0763
+50098,10.0,1,17.0,2.0,3,2,2,1,14.0,0.0,1.0,,221.85000000000002,Computer,UPI,Male,Fashion,Married,0,0.062
+50099,11.0,3,9.0,3.0,3,3,1,0,12.0,1.0,5.0,13.0,206.08999999999997,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.0674
+50100,4.0,1,6.0,2.0,5,3,1,0,12.0,1.0,1.0,4.0,143.45,Computer,Credit Card,Male,Laptop & Accessory,Divorced,0,0.023
+50101,,1,9.0,3.0,4,2,4,0,17.0,0.0,1.0,0.0,121.77000000000001,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.1444
+50102,10.0,3,10.0,2.0,3,2,5,0,17.0,1.0,5.0,8.0,0.0,Computer,E wallet,Male,Mobile Phone,Married,0,0.1357
+50103,2.0,3,6.0,2.0,3,2,2,0,14.0,4.0,4.0,1.0,179.18,Computer,Credit Card,Female,Fashion,Divorced,0,0.0988
+50104,8.0,3,6.0,3.0,3,3,2,0,14.0,1.0,1.0,8.0,187.89,Computer,E wallet,Female,Fashion,Single,0,0.0699
+50105,0.0,1,,2.0,4,2,2,1,13.0,0.0,1.0,1.0,123.88999999999999,Mobile Phone,Credit Card,Male,Mobile Phone,Single,1,0.7179
+50106,25.0,1,8.0,2.0,4,2,8,0,15.0,0.0,2.0,2.0,132.12,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.0079
+50107,15.0,1,10.0,2.0,3,2,2,0,,0.0,11.0,15.0,292.32,Mobile Phone,Cash on Delivery,Male,Others,Divorced,0,0.0367
+50108,,2,12.0,2.0,3,3,9,0,17.0,2.0,2.0,2.0,122.66999999999999,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.197
+50109,23.0,3,6.0,3.0,3,2,4,0,,1.0,1.0,6.0,295.17,Mobile Phone,Credit Card,Female,Others,Married,0,0.0037
+50110,0.0,1,,2.0,3,2,6,1,13.0,0.0,1.0,4.0,124.36000000000001,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,1,0.7107
+50111,16.0,3,22.0,3.0,3,2,6,1,22.0,0.0,,9.0,260.64,Mobile Phone,E wallet,Female,Grocery,Divorced,0,0.13
+50112,0.0,1,8.0,,3,5,8,0,20.0,1.0,1.0,7.0,127.07,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,1,0.5751
+50113,25.0,3,8.0,3.0,4,3,2,1,18.0,,15.0,12.0,290.68,Computer,Debit Card,Male,Others,Single,0,0.0237
+50114,5.0,3,10.0,2.0,3,4,3,0,11.0,1.0,1.0,2.0,139.31,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,0,0.0417
+50115,0.0,1,6.0,3.0,4,3,1,1,14.0,1.0,1.0,2.0,137.3,Mobile Phone,Debit Card,Male,Mobile Phone,Single,1,0.5315
+50116,,1,6.0,3.0,3,3,8,0,14.0,0.0,1.0,2.0,122.32,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.1042
+50117,5.0,3,32.0,3.0,3,2,1,0,18.0,1.0,2.0,2.0,144.65,Computer,E wallet,Male,Laptop & Accessory,Divorced,0,0.034
+50118,14.0,1,25.0,,3,5,3,0,16.0,1.0,1.0,0.0,130.72,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.034
+50119,13.0,1,30.0,3.0,3,2,2,0,17.0,2.0,4.0,7.0,133.19,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Married,0,0.0118
+50120,18.0,1,6.0,3.0,2,2,1,0,,1.0,1.0,7.0,292.02,Mobile Phone,UPI,Male,Others,Divorced,0,0.0076
+50121,4.0,1,9.0,3.0,3,3,10,0,12.0,1.0,,2.0,236.75,Computer,Credit Card,Male,Fashion,Married,0,0.0821
+50122,6.0,1,11.0,,4,2,2,0,13.0,0.0,1.0,2.0,129.11,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,0,0.0166
+50123,7.0,1,8.0,2.0,4,5,7,0,13.0,0.0,5.0,9.0,159.57,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0473
+50124,10.0,1,6.0,2.0,4,5,3,0,14.0,1.0,1.0,2.0,139.2,Mobile Phone,Credit Card,Female,Mobile Phone,Divorced,0,0.0352
+50125,18.0,1,13.0,3.0,2,3,5,0,17.0,0.0,1.0,2.0,164.34,Computer,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0198
+50126,0.0,1,16.0,3.0,3,3,7,0,11.0,1.0,1.0,0.0,200.48,Computer,Credit Card,Male,Fashion,Married,1,0.5911
+50127,12.0,1,8.0,3.0,3,3,1,0,25.0,10.0,11.0,,209.38,Computer,Cash on Delivery,Female,Fashion,Single,0,0.0903
+50128,2.0,1,,2.0,3,2,2,0,19.0,0.0,1.0,5.0,123.4,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.0616
+50129,15.0,1,23.0,2.0,2,5,4,1,13.0,0.0,1.0,2.0,165.45,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.0357
+50130,2.0,3,26.0,2.0,3,2,3,0,14.0,1.0,1.0,2.0,169.31,Mobile Phone,E wallet,Male,Laptop & Accessory,Married,0,0.0408
+50131,0.0,1,6.0,3.0,3,3,1,0,12.0,1.0,1.0,2.0,148.98,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.1134
+50132,15.0,1,,2.0,4,5,1,1,11.0,4.0,7.0,8.0,125.93,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.1198
+50133,13.0,1,8.0,2.0,3,3,1,0,,0.0,3.0,9.0,294.36,Mobile Phone,Credit Card,Male,Others,Married,0,0.0153
+50134,24.0,1,6.0,,3,2,2,0,11.0,1.0,1.0,0.0,127.22999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.0022
+50135,0.0,1,35.0,3.0,4,4,1,0,11.0,1.0,1.0,4.0,134.79,Computer,Credit Card,Male,Mobile Phone,Single,1,0.2729
+50136,5.0,1,13.0,,2,4,2,0,20.0,0.0,1.0,3.0,127.94,Computer,Debit Card,Male,Mobile Phone,Divorced,0,0.0216
+50137,11.0,3,8.0,2.0,4,2,4,0,18.0,6.0,7.0,5.0,152.49,Computer,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0213
+50138,,1,8.0,2.0,4,5,5,0,13.0,0.0,1.0,4.0,121.75999999999999,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Single,0,0.125
+50139,19.0,3,8.0,3.0,5,4,4,1,12.0,,7.0,7.0,268.72,Mobile Phone,Cash on Delivery,Female,Grocery,Divorced,0,0.1578
+50140,0.0,1,8.0,3.0,3,3,3,0,11.0,1.0,1.0,0.0,134.85,Mobile Phone,Debit Card,Male,Mobile Phone,Single,1,0.4138
+50141,2.0,3,8.0,3.0,4,4,3,0,19.0,0.0,1.0,0.0,166.44,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,0,0.0853
+50142,4.0,1,29.0,3.0,4,2,1,0,21.0,1.0,7.0,8.0,155.82,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,0,0.0287
+50143,0.0,1,11.0,2.0,2,5,2,0,12.0,1.0,1.0,5.0,140.0,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.1203
+50144,18.0,1,26.0,3.0,3,2,1,1,14.0,0.0,,10.0,234.95999999999998,Mobile Phone,Credit Card,Male,Grocery,Divorced,0,0.0453
+50145,9.0,1,12.0,2.0,3,2,1,0,11.0,4.0,10.0,11.0,132.1,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.0374
+50146,28.0,1,6.0,2.0,3,5,1,1,14.0,,4.0,13.0,290.45,Mobile Phone,Credit Card,Male,Others,Single,0,0.0094
+50147,10.0,1,35.0,2.0,3,4,2,1,12.0,5.0,9.0,,218.49,Computer,Debit Card,Male,Fashion,Divorced,1,0.196
+50148,,1,15.0,3.0,3,2,2,0,23.0,1.0,1.0,4.0,120.69999999999999,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.0475
+50149,10.0,3,12.0,3.0,3,2,5,0,14.0,0.0,1.0,1.0,165.02,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,0,0.0487
+50150,0.0,1,9.0,3.0,4,3,2,0,17.0,1.0,1.0,0.0,132.3,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.3578
+50151,10.0,1,6.0,0.0,3,2,3,1,18.0,0.0,,2.0,236.02999999999997,Computer,Credit Card,Female,Fashion,Married,0,0.0366
+50152,2.0,1,28.0,3.0,2,4,8,0,18.0,5.0,6.0,,219.95999999999998,Mobile Phone,Debit Card,Female,Fashion,Married,0,0.1974
+50153,11.0,3,13.0,2.0,2,5,2,1,24.0,0.0,7.0,7.0,156.05,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.0697
+50154,0.0,1,6.0,2.0,3,4,2,0,20.0,0.0,1.0,4.0,163.97,Computer,Debit Card,Female,Laptop & Accessory,Married,0,0.1287
+50155,23.0,1,10.0,3.0,3,4,4,0,14.0,,1.0,6.0,291.44,Mobile Phone,Debit Card,Male,Others,Married,0,0.0052
+50156,26.0,1,9.0,2.0,3,3,4,1,16.0,,1.0,3.0,275.84,Mobile Phone,Credit Card,Male,Grocery,Divorced,0,0.0119
+50157,15.0,3,6.0,2.0,3,3,2,0,25.0,4.0,11.0,6.0,149.07,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0274
+50158,2.0,3,8.0,2.0,3,2,2,0,18.0,0.0,1.0,9.0,145.54,Computer,Debit Card,Male,Laptop & Accessory,Single,0,0.0247
+50159,28.0,1,26.0,2.0,3,2,4,1,19.0,1.0,1.0,8.0,154.15,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Divorced,0,0.0111
+50160,0.0,1,17.0,2.0,3,5,2,1,13.0,2.0,3.0,3.0,147.41,Computer,Credit Card,Male,Laptop & Accessory,Divorced,0,0.5559
+50161,,1,6.0,2.0,3,2,2,0,12.0,1.0,5.0,7.0,121.15,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.094
+50162,7.0,1,30.0,,3,3,4,1,22.0,0.0,1.0,0.0,131.61,Computer,Debit Card,Male,Mobile Phone,Married,1,0.4402
+50163,11.0,1,29.0,2.0,3,2,10,0,14.0,0.0,1.0,2.0,157.45,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0347
+50164,0.0,1,,2.0,3,4,3,1,13.0,1.0,1.0,2.0,123.72999999999999,Mobile Phone,Credit Card,Male,Mobile Phone,Married,1,0.6643
+50165,1.0,1,14.0,3.0,3,2,2,0,21.0,0.0,1.0,2.0,133.1,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.151
+50166,22.0,1,16.0,2.0,3,5,10,1,11.0,,1.0,2.0,286.65,Computer,Debit Card,Female,Others,Single,0,0.066
+50167,9.0,1,9.0,1.0,3,4,5,0,12.0,6.0,7.0,7.0,144.85,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Single,0,0.0574
+50168,4.0,3,11.0,,3,4,2,0,11.0,0.0,2.0,2.0,127.88999999999999,Computer,E wallet,Female,Mobile Phone,Married,0,0.0499
+50169,0.0,3,10.0,2.0,4,2,2,1,12.0,7.0,7.0,4.0,158.28,Mobile Phone,E wallet,Male,Laptop & Accessory,Single,1,0.5761
+50170,10.0,1,,2.0,3,2,2,1,12.0,0.0,1.0,2.0,123.25999999999999,Computer,Credit Card,Male,Mobile Phone,Divorced,0,0.1654
+50171,15.0,3,32.0,3.0,3,4,6,0,14.0,2.0,,8.0,235.25,Computer,E wallet,Female,Grocery,Divorced,0,0.1789
+50172,,1,9.0,2.0,3,3,2,0,13.0,0.0,1.0,0.0,114.19999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Single,1,0.2265
+50173,8.0,3,22.0,3.0,3,4,1,0,15.0,3.0,6.0,9.0,180.2,Mobile Phone,E wallet,Male,Fashion,Divorced,0,0.1403
+50174,9.0,1,24.0,2.0,2,2,5,0,18.0,0.0,1.0,0.0,136.88,Computer,Debit Card,Male,Mobile Phone,Divorced,0,0.0869
+50175,24.0,1,8.0,2.0,5,4,6,0,18.0,0.0,1.0,2.0,154.82,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0069
+50176,14.0,3,8.0,2.0,3,4,2,0,19.0,1.0,,4.0,260.15,Mobile Phone,Debit Card,Male,Grocery,Single,0,0.0379
+50177,0.0,3,16.0,3.0,4,3,2,0,12.0,1.0,1.0,0.0,112.0,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.6199
+50178,1.0,1,22.0,3.0,2,5,1,0,19.0,0.0,1.0,7.0,156.61,Mobile Phone,Credit Card,Male,Laptop & Accessory,Single,0,0.0798
+50179,4.0,3,13.0,3.0,2,2,5,0,11.0,3.0,7.0,7.0,169.29,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Divorced,0,0.0992
+50180,12.0,1,6.0,2.0,2,2,1,0,17.0,3.0,3.0,7.0,196.13,Mobile Phone,Credit Card,Male,Fashion,Married,0,0.0134
+50181,9.0,1,30.0,2.0,3,4,8,0,15.0,0.0,1.0,8.0,156.74,Computer,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0751
+50182,5.0,3,13.0,3.0,4,3,2,0,14.0,1.0,4.0,8.0,154.84,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0293
+50183,11.0,1,31.0,2.0,4,4,4,0,17.0,1.0,1.0,,220.61,Mobile Phone,Debit Card,Female,Fashion,Divorced,0,0.0454
+50184,30.0,1,6.0,2.0,5,3,3,1,13.0,1.0,1.0,2.0,156.6,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0125
+50185,4.0,1,11.0,2.0,3,2,1,1,12.0,0.0,1.0,3.0,148.21,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Divorced,0,0.0635
+50186,4.0,2,8.0,3.0,4,5,4,0,12.0,0.0,1.0,0.0,164.1,Mobile Phone,UPI,Male,Laptop & Accessory,Divorced,0,0.044
+50187,18.0,1,13.0,3.0,3,5,2,0,18.0,5.0,9.0,11.0,152.1,Computer,Debit Card,Male,Fashion,Married,0,0.0536
+50188,4.0,1,8.0,,3,2,1,1,18.0,1.0,2.0,2.0,126.94999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.1071
+50189,6.0,1,11.0,3.0,3,4,7,0,11.0,2.0,8.0,,218.77999999999997,Computer,Debit Card,Female,Fashion,Divorced,0,0.0822
+50190,12.0,1,16.0,2.0,3,5,2,1,14.0,,11.0,10.0,270.68,Mobile Phone,Credit Card,Male,Grocery,Divorced,0,0.096
+50191,16.0,1,,2.0,3,2,1,0,19.0,0.0,1.0,7.0,124.55000000000001,Computer,Debit Card,Female,Mobile Phone,Single,0,0.0417
+50192,22.0,1,6.0,2.0,4,3,8,1,12.0,1.0,,7.0,239.64,Mobile Phone,Cash on Delivery,Female,Grocery,Single,0,0.0468
+50193,15.0,1,14.0,2.0,4,4,3,0,15.0,7.0,7.0,7.0,149.41,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,1,0.0147
+50194,0.0,1,,2.0,3,4,2,1,12.0,0.0,1.0,2.0,124.78,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.6404
+50195,5.0,3,14.0,3.0,4,4,2,1,11.0,6.0,11.0,9.0,152.28,Mobile Phone,Cash on Delivery,Female,Laptop & Accessory,Divorced,0,0.1476
+50196,0.0,3,8.0,3.0,3,3,2,1,11.0,1.0,1.0,4.0,144.78,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.3947
+50197,4.0,3,13.0,3.0,3,2,5,0,12.0,0.0,1.0,7.0,175.47,Mobile Phone,E wallet,Male,Laptop & Accessory,Married,0,0.044
+50198,5.0,1,8.0,3.0,2,2,8,0,16.0,1.0,1.0,7.0,150.55,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.012
+50199,0.0,1,8.0,2.0,5,2,6,1,13.0,2.0,2.0,2.0,134.64,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,1,0.6915
+50200,3.0,1,34.0,3.0,3,2,2,0,13.0,0.0,1.0,9.0,157.75,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.014
+50201,4.0,1,13.0,2.0,4,3,2,0,24.0,3.0,8.0,9.0,189.43,Computer,Debit Card,Female,Fashion,Divorced,0,0.0585
+50202,12.0,1,5.0,2.0,4,2,2,0,,9.0,13.0,3.0,292.72,Computer,Credit Card,Male,Others,Divorced,0,0.0429
+50203,2.0,3,9.0,2.0,3,3,5,1,18.0,1.0,1.0,0.0,152.38,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,1,0.1414
+50204,6.0,3,16.0,2.0,4,2,4,0,14.0,1.0,1.0,1.0,146.82,Computer,E wallet,Male,Laptop & Accessory,Single,0,0.0943
+50205,20.0,1,11.0,2.0,3,3,5,0,11.0,,1.0,1.0,283.0,Mobile Phone,Debit Card,Male,Others,Divorced,0,0.0304
+50206,16.0,1,16.0,2.0,4,3,2,0,11.0,0.0,1.0,0.0,152.57,Computer,Debit Card,Female,Laptop & Accessory,Married,0,0.0347
+50207,0.0,3,6.0,3.0,3,4,1,1,13.0,0.0,1.0,4.0,163.49,Computer,E wallet,Male,Laptop & Accessory,Divorced,0,0.5237
+50208,27.0,1,26.0,2.0,3,3,4,0,12.0,1.0,1.0,3.0,148.69,Computer,Debit Card,Female,Laptop & Accessory,Single,0,0.0073
+50209,16.0,1,13.0,2.0,3,5,9,0,16.0,1.0,1.0,0.0,199.85,Mobile Phone,Debit Card,Female,Fashion,Divorced,0,0.0958
+50210,18.0,1,14.0,3.0,3,2,10,0,14.0,7.0,9.0,8.0,136.97,Mobile Phone,UPI,Male,Laptop & Accessory,Divorced,0,0.1727
+50211,13.0,3,6.0,2.0,5,2,3,1,22.0,1.0,1.0,2.0,174.57,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,0,0.0486
+50212,,1,14.0,3.0,5,5,2,1,11.0,1.0,1.0,7.0,121.19,Mobile Phone,UPI,Male,Mobile Phone,Divorced,1,0.3138
+50213,2.0,1,15.0,1.0,4,2,1,0,17.0,2.0,2.0,2.0,139.83,Mobile Phone,UPI,Male,Mobile Phone,Single,0,0.0246
+50214,3.0,3,11.0,1.0,4,3,2,0,13.0,0.0,1.0,2.0,161.18,Mobile Phone,E wallet,Female,Laptop & Accessory,Married,0,0.0257
+50215,0.0,3,14.0,2.0,3,4,2,0,18.0,0.0,1.0,7.0,162.14,Mobile Phone,E wallet,Female,Laptop & Accessory,Divorced,0,0.2206
+50216,10.0,1,11.0,3.0,3,2,8,0,16.0,0.0,1.0,4.0,163.47,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0231
+50217,11.0,1,21.0,3.0,4,2,1,1,14.0,1.0,2.0,,215.10000000000002,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.0621
+50218,4.0,1,13.0,2.0,3,2,2,1,14.0,2.0,4.0,10.0,171.43,Mobile Phone,Credit Card,Female,Fashion,Single,0,0.0767
+50219,2.0,3,16.0,2.0,4,4,2,1,14.0,0.0,1.0,7.0,182.68,Mobile Phone,E wallet,Female,Laptop & Accessory,Married,0,0.0954
+50220,8.0,1,11.0,3.0,3,4,1,0,13.0,0.0,1.0,13.0,180.95,Mobile Phone,Cash on Delivery,Male,Fashion,Single,0,0.0475
+50221,0.0,1,32.0,,3,2,2,0,12.0,1.0,1.0,2.0,129.04,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.1703
+50222,14.0,1,12.0,3.0,4,4,7,1,15.0,1.0,1.0,2.0,160.32,Mobile Phone,Credit Card,Male,Laptop & Accessory,Single,0,0.0752
+50223,20.0,3,10.0,,3,3,4,0,19.0,0.0,1.0,0.0,129.76,Computer,Credit Card,Male,Laptop & Accessory,Single,0,0.0532
+50224,15.0,1,29.0,2.0,3,2,3,0,14.0,0.0,,0.0,259.92,Mobile Phone,Debit Card,Female,Grocery,Single,0,0.0133
+50225,2.0,3,8.0,3.0,3,3,2,0,14.0,1.0,1.0,2.0,146.49,Computer,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0311
+50226,15.0,2,8.0,,3,3,1,1,11.0,1.0,1.0,0.0,126.96000000000001,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Married,0,0.3524
+50227,5.0,1,,3.0,3,4,2,0,13.0,0.0,1.0,7.0,123.69999999999999,Mobile Phone,Credit Card,Female,Mobile Phone,Divorced,0,0.102
+50228,21.0,3,35.0,3.0,3,3,4,0,21.0,0.0,1.0,,225.04000000000002,Mobile Phone,Credit Card,Female,Fashion,Divorced,0,0.0302
+50229,10.0,1,12.0,2.0,2,5,5,1,13.0,2.0,6.0,7.0,159.74,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0263
+50230,3.0,3,31.0,2.0,3,3,8,1,12.0,1.0,2.0,2.0,147.36,Computer,Cash on Delivery,Female,Laptop & Accessory,Divorced,0,0.3307
+50231,0.0,3,6.0,2.0,3,3,2,0,17.0,2.0,7.0,7.0,152.96,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.2256
+50232,15.0,1,8.0,3.0,4,2,4,0,23.0,0.0,1.0,0.0,167.81,Mobile Phone,UPI,Male,Laptop & Accessory,Single,0,0.0058
+50233,,3,6.0,2.0,4,4,2,1,11.0,1.0,1.0,2.0,121.74000000000001,Computer,Cash on Delivery,Female,Mobile Phone,Single,1,0.4804
+50234,9.0,3,6.0,2.0,3,2,5,0,15.0,1.0,1.0,0.0,166.53,Computer,Credit Card,Female,Laptop & Accessory,Single,0,0.0547
+50235,9.0,3,9.0,2.0,4,2,5,0,11.0,0.0,1.0,12.0,196.99,Computer,Credit Card,Male,Fashion,Divorced,0,0.0587
+50236,30.0,1,6.0,2.0,3,3,3,0,11.0,1.0,1.0,2.0,167.55,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,0,0.0025
+50237,,1,16.0,2.0,2,3,4,1,13.0,0.0,1.0,7.0,122.13,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,0,0.174
+50238,0.0,3,,2.0,3,2,2,0,24.0,0.0,2.0,2.0,126.1,Computer,Credit Card,Male,Mobile Phone,Single,0,0.2888
+50239,0.0,3,11.0,,3,3,2,1,13.0,1.0,1.0,0.0,128.51,Mobile Phone,E wallet,Female,Mobile Phone,Single,1,0.8477
+50240,10.0,1,16.0,3.0,3,5,7,0,20.0,1.0,1.0,3.0,134.52,Mobile Phone,Credit Card,Female,Mobile Phone,Divorced,0,0.0377
+50241,19.0,1,13.0,1.0,3,3,3,0,14.0,0.0,1.0,0.0,152.58,Computer,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0313
+50242,4.0,3,10.0,2.0,3,4,2,0,18.0,7.0,7.0,7.0,193.55,Computer,E wallet,Male,Laptop & Accessory,Single,1,0.0565
+50243,23.0,1,16.0,3.0,4,2,7,0,15.0,0.0,1.0,3.0,204.96,Mobile Phone,Cash on Delivery,Male,Fashion,Single,0,0.0165
+50244,3.0,3,28.0,3.0,4,3,3,1,12.0,1.0,1.0,0.0,163.8,Mobile Phone,E wallet,Male,Laptop & Accessory,Divorced,1,0.2215
+50245,4.0,1,,2.0,4,4,1,1,16.0,1.0,2.0,2.0,126.57,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.1112
+50246,0.0,3,18.0,,2,4,2,0,15.0,0.0,1.0,0.0,127.16,Mobile Phone,Debit Card,Female,Mobile Phone,Single,1,0.4186
+50247,,1,29.0,2.0,3,2,10,0,16.0,1.0,1.0,2.0,122.00999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.199
+50248,8.0,1,15.0,3.0,4,4,10,0,19.0,1.0,1.0,0.0,165.4,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0842
+50249,0.0,1,6.0,2.0,3,4,2,0,11.0,0.0,1.0,4.0,138.16,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.2502
+50250,1.0,3,15.0,3.0,3,2,2,0,16.0,1.0,1.0,7.0,152.53,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.1069
+50251,22.0,1,13.0,2.0,4,3,9,0,24.0,1.0,1.0,0.0,145.0,Mobile Phone,UPI,Male,Fashion,Single,0,0.0115
+50252,24.0,3,20.0,2.0,3,2,5,0,11.0,0.0,1.0,7.0,149.36,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0068
+50253,9.0,1,,3.0,3,3,5,0,13.0,1.0,2.0,2.0,125.43,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,0,0.0324
+50254,0.0,3,25.0,3.0,2,2,9,1,13.0,1.0,1.0,4.0,153.04,Computer,E wallet,Male,Laptop & Accessory,Single,1,0.7989
+50255,28.0,1,8.0,3.0,3,2,3,1,13.0,,1.0,2.0,266.59,Mobile Phone,Debit Card,Female,Grocery,Single,0,0.0094
+50256,0.0,3,16.0,3.0,3,3,2,1,12.0,0.0,1.0,3.0,142.6,Mobile Phone,E wallet,Female,Laptop & Accessory,Married,0,0.529
+50257,3.0,3,,3.0,3,4,2,0,18.0,1.0,1.0,0.0,124.75999999999999,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Divorced,0,0.2947
+50258,0.0,1,9.0,,3,5,1,0,22.0,0.0,1.0,4.0,131.02,Computer,Cash on Delivery,Male,Mobile Phone,Single,1,0.2464
+50259,,1,17.0,2.0,3,4,2,0,13.0,1.0,1.0,2.0,122.44,Mobile Phone,Credit Card,Female,Mobile Phone,Divorced,0,0.1056
+50260,9.0,3,8.0,3.0,4,3,2,0,13.0,9.0,9.0,0.0,175.96,Mobile Phone,Credit Card,Male,Fashion,Divorced,0,0.1565
+50261,,1,10.0,2.0,3,2,19,1,23.0,1.0,1.0,0.0,122.85,Computer,Cash on Delivery,Male,Mobile Phone,Single,1,0.6827
+50262,10.0,1,20.0,,3,5,2,0,12.0,3.0,12.0,17.0,130.34,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.0317
+50263,13.0,3,8.0,2.0,3,4,8,0,12.0,0.0,1.0,3.0,157.15,Mobile Phone,E wallet,Female,Laptop & Accessory,Married,0,0.0696
+50264,15.0,1,,3.0,3,5,4,0,16.0,1.0,1.0,2.0,125.75999999999999,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.0404
+50265,10.0,1,16.0,2.0,3,4,3,1,12.0,0.0,1.0,1.0,141.97,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0898
+50266,16.0,1,18.0,2.0,4,4,2,0,11.0,0.0,,9.0,243.36,Mobile Phone,Debit Card,Male,Grocery,Married,0,0.0355
+50267,13.0,1,8.0,3.0,4,3,7,0,22.0,1.0,1.0,0.0,134.48,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0301
+50268,27.0,1,11.0,2.0,3,5,5,0,,1.0,1.0,2.0,294.06,Mobile Phone,Credit Card,Male,Others,Divorced,0,0.0076
+50269,7.0,3,10.0,3.0,3,3,10,0,15.0,1.0,1.0,2.0,165.38,Computer,E wallet,Female,Laptop & Accessory,Divorced,0,0.0772
+50270,4.0,1,13.0,2.0,3,5,2,0,12.0,3.0,3.0,12.0,143.06,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0168
+50271,,1,27.0,3.0,3,2,8,0,20.0,0.0,1.0,2.0,122.58000000000001,Computer,Credit Card,Male,Mobile Phone,Divorced,0,0.1414
+50272,16.0,1,14.0,3.0,3,3,5,1,14.0,0.0,1.0,2.0,145.22,Mobile Phone,UPI,Female,Laptop & Accessory,Married,0,0.0586
+50273,0.0,3,10.0,2.0,4,2,2,1,11.0,0.0,1.0,3.0,144.87,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.2216
+50274,10.0,1,31.0,3.0,3,3,4,1,15.0,3.0,10.0,7.0,144.49,Computer,Credit Card,Female,Laptop & Accessory,Divorced,0,0.1225
+50275,,1,6.0,3.0,4,5,2,0,12.0,0.0,3.0,2.0,122.18,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.1048
+50276,12.0,1,6.0,2.0,3,3,2,1,14.0,0.0,1.0,6.0,291.97,Computer,Debit Card,Male,Others,Married,0,0.1152
+50277,29.0,3,12.0,2.0,2,5,10,0,11.0,2.0,,7.0,232.12,Computer,Debit Card,Female,Grocery,Divorced,0,0.0126
+50278,3.0,3,18.0,2.0,3,3,1,0,11.0,3.0,4.0,4.0,165.77,Mobile Phone,Cash on Delivery,Female,Laptop & Accessory,Single,0,0.0342
+50279,14.0,3,6.0,2.0,2,5,2,0,16.0,1.0,1.0,7.0,183.92,Mobile Phone,E wallet,Male,Fashion,Divorced,0,0.0424
+50280,1.0,1,23.0,3.0,3,5,2,0,12.0,0.0,1.0,8.0,145.58,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.1844
+50281,0.0,1,9.0,3.0,3,5,6,0,13.0,1.0,1.0,2.0,140.31,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,1,0.4926
+50282,25.0,1,9.0,2.0,4,3,3,1,14.0,0.0,1.0,4.0,179.69,Mobile Phone,Credit Card,Male,Fashion,Divorced,0,0.0157
+50283,18.0,1,,3.0,3,2,4,0,21.0,1.0,1.0,2.0,126.53999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.0249
+50284,25.0,1,10.0,1.0,3,2,3,0,13.0,,1.0,4.0,265.55,Mobile Phone,Debit Card,Female,Grocery,Divorced,0,0.004
+50285,15.0,1,35.0,3.0,3,3,3,0,11.0,1.0,1.0,2.0,145.56,Computer,Debit Card,Female,Laptop & Accessory,Married,0,0.0358
+50286,3.0,1,8.0,2.0,5,2,3,0,20.0,0.0,1.0,2.0,160.91,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.0128
+50287,30.0,1,13.0,2.0,3,5,6,0,,0.0,11.0,10.0,295.66,Mobile Phone,Debit Card,Female,Others,Divorced,0,0.0113
+50288,19.0,1,24.0,2.0,3,3,3,0,14.0,0.0,1.0,8.0,148.1,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.0217
+50289,15.0,1,34.0,2.0,4,2,1,0,11.0,0.0,1.0,4.0,145.23,Computer,Cash on Delivery,Female,Laptop & Accessory,Divorced,0,0.0279
+50290,0.0,3,6.0,3.0,3,4,2,1,16.0,1.0,1.0,4.0,132.02,Mobile Phone,Cash on Delivery,Female,Mobile Phone,Single,1,0.5726
+50291,0.0,3,,2.0,5,3,1,0,16.0,1.0,1.0,0.0,123.50999999999999,Computer,E wallet,Female,Mobile Phone,Married,1,0.84
+50292,,1,8.0,2.0,3,2,2,1,23.0,1.0,1.0,0.0,117.02000000000001,Computer,Debit Card,Male,Mobile Phone,Divorced,0,0.6116
+50293,13.0,3,8.0,3.0,3,3,1,0,14.0,,1.0,12.0,280.41,Mobile Phone,Debit Card,Female,Others,Divorced,0,0.0321
+50294,0.0,1,29.0,,3,2,2,0,22.0,1.0,1.0,2.0,128.86,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.1936
+50295,,1,9.0,2.0,3,2,5,0,15.0,0.0,1.0,4.0,120.97,Computer,Debit Card,Male,Mobile Phone,Divorced,0,0.1104
+50296,2.0,1,9.0,3.0,4,3,2,0,18.0,1.0,1.0,,219.35000000000002,Mobile Phone,Credit Card,Male,Fashion,Divorced,0,0.0362
+50297,0.0,1,,3.0,4,4,6,0,16.0,0.0,1.0,1.0,125.46000000000001,Mobile Phone,Cash on Delivery,Female,Mobile Phone,Divorced,1,0.7415
+50298,0.0,2,,2.0,4,2,2,0,12.0,1.0,1.0,0.0,125.63999999999999,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Single,1,0.4135
+50299,3.0,3,28.0,3.0,3,5,1,0,11.0,2.0,7.0,8.0,184.12,Computer,UPI,Female,Fashion,Divorced,0,0.1329
+50300,30.0,3,35.0,2.0,4,2,4,0,12.0,0.0,,0.0,241.18,Mobile Phone,E wallet,Male,Grocery,Married,0,0.0167
+50301,23.0,1,35.0,2.0,4,3,1,0,15.0,,15.0,7.0,270.46,Mobile Phone,Debit Card,Male,Grocery,Divorced,0,0.0079
+50302,3.0,1,,2.0,3,2,1,0,14.0,5.0,6.0,7.0,125.63999999999999,Computer,Credit Card,Female,Mobile Phone,Single,0,0.0575
+50303,30.0,3,34.0,3.0,4,5,5,0,19.0,13.0,13.0,11.0,202.66,Computer,E wallet,Female,Fashion,Divorced,0,0.0288
+50304,20.0,1,8.0,3.0,3,2,6,0,13.0,0.0,1.0,4.0,150.7,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.0287
+50305,19.0,1,8.0,2.0,3,3,7,0,13.0,,1.0,1.0,278.61,Mobile Phone,Debit Card,Male,Grocery,Divorced,0,0.0303
+50306,8.0,1,28.0,2.0,5,3,1,0,15.0,2.0,4.0,3.0,142.3,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.0503
+50307,27.0,1,14.0,2.0,3,3,8,0,11.0,1.0,1.0,0.0,137.8,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.0152
+50308,7.0,1,8.0,,4,3,4,0,12.0,5.0,5.0,7.0,127.68,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0439
+50309,19.0,3,16.0,3.0,4,2,3,1,19.0,1.0,1.0,2.0,190.71,Mobile Phone,E wallet,Female,Fashion,Divorced,0,0.1599
+50310,4.0,1,15.0,2.0,3,4,2,0,25.0,1.0,1.0,8.0,206.48000000000002,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.0477
+50311,0.0,1,21.0,2.0,3,3,8,1,12.0,0.0,,7.0,236.10000000000002,Mobile Phone,Credit Card,Male,Fashion,Divorced,1,0.8559
+50312,0.0,1,16.0,2.0,5,2,8,0,13.0,0.0,1.0,3.0,134.08,Mobile Phone,Credit Card,Male,Mobile Phone,Married,1,0.5386
+50313,3.0,3,13.0,,3,4,1,0,14.0,1.0,1.0,2.0,129.83,Mobile Phone,E wallet,Male,Mobile Phone,Single,0,0.0437
+50314,8.0,1,22.0,3.0,3,3,5,1,12.0,0.0,1.0,0.0,176.32,Mobile Phone,Debit Card,Male,Fashion,Divorced,0,0.2306
+50315,0.0,1,26.0,3.0,3,3,4,0,12.0,1.0,1.0,0.0,198.24,Computer,Debit Card,Male,Fashion,Divorced,1,0.632
+50316,0.0,2,29.0,2.0,3,5,10,1,15.0,1.0,1.0,2.0,199.5,Computer,UPI,Female,Fashion,Married,1,0.9691
+50317,,1,11.0,3.0,3,3,5,0,17.0,2.0,2.0,0.0,120.93,Computer,UPI,Male,Mobile Phone,Divorced,0,0.2254
+50318,9.0,3,16.0,2.0,3,2,2,0,14.0,1.0,9.0,7.0,199.8,Computer,Credit Card,Male,Fashion,Single,0,0.0658
+50319,0.0,1,10.0,2.0,4,3,6,0,16.0,1.0,1.0,2.0,138.94,Computer,Cash on Delivery,Male,Mobile Phone,Single,1,0.6017
+50320,21.0,3,8.0,2.0,3,2,3,0,14.0,4.0,6.0,7.0,140.51,Mobile Phone,E wallet,Female,Laptop & Accessory,Divorced,0,0.0218
+50321,28.0,3,24.0,2.0,3,4,4,0,23.0,,7.0,7.0,268.35,Mobile Phone,Debit Card,Female,Grocery,Single,0,0.007
+50322,14.0,3,16.0,2.0,3,2,8,0,14.0,0.0,1.0,10.0,162.3,Computer,Debit Card,Male,Laptop & Accessory,Single,0,0.0289
+50323,8.0,3,6.0,2.0,3,3,10,0,11.0,3.0,6.0,9.0,147.17,Mobile Phone,E wallet,Male,Laptop & Accessory,Divorced,0,0.0891
+50324,13.0,1,12.0,3.0,3,3,8,0,15.0,4.0,,13.0,232.37,Mobile Phone,Debit Card,Female,Grocery,Single,0,0.0592
+50325,12.0,1,14.0,2.0,3,3,2,0,11.0,0.0,1.0,7.0,137.55,Computer,Debit Card,Female,Mobile Phone,Divorced,0,0.0248
+50326,4.0,3,8.0,3.0,3,2,5,1,13.0,1.0,1.0,5.0,165.82,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0829
+50327,15.0,1,30.0,2.0,3,5,2,1,21.0,4.0,5.0,8.0,174.06,Mobile Phone,Credit Card,Male,Fashion,Divorced,0,0.1277
+50328,18.0,3,8.0,3.0,3,4,1,0,19.0,3.0,3.0,7.0,148.05,Mobile Phone,UPI,Male,Laptop & Accessory,Divorced,0,0.0181
+50329,0.0,2,23.0,,3,3,1,1,11.0,0.0,1.0,0.0,127.41,Computer,Debit Card,Female,Mobile Phone,Married,1,0.8702
+50330,2.0,1,25.0,2.0,3,2,5,0,12.0,0.0,1.0,2.0,142.62,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Married,0,0.0491
+50331,6.0,1,6.0,3.0,2,3,5,0,19.0,,1.0,5.0,261.84,Mobile Phone,Credit Card,Female,Grocery,Married,0,0.0139
+50332,0.0,3,13.0,2.0,4,2,10,0,21.0,1.0,1.0,,215.57,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.6553
+50333,,3,11.0,3.0,3,4,2,1,14.0,1.0,1.0,0.0,118.78,Computer,E wallet,Male,Mobile Phone,Single,1,0.8463
+50334,13.0,3,34.0,2.0,5,5,4,0,15.0,1.0,1.0,,209.32,Computer,UPI,Male,Fashion,Married,0,0.1595
+50335,14.0,1,8.0,3.0,4,3,3,1,17.0,0.0,1.0,7.0,168.11,Computer,UPI,Female,Laptop & Accessory,Single,0,0.0611
+50336,0.0,3,35.0,2.0,3,3,6,0,12.0,1.0,1.0,0.0,143.06,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.7776
+50337,8.0,3,6.0,3.0,3,3,2,0,16.0,0.0,1.0,3.0,148.59,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.0247
+50338,7.0,3,27.0,3.0,2,2,2,0,12.0,5.0,5.0,7.0,153.37,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0262
+50339,0.0,1,,3.0,5,2,2,1,18.0,1.0,1.0,0.0,123.4,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Single,1,0.6805
+50340,10.0,1,6.0,2.0,3,2,5,0,17.0,1.0,1.0,2.0,174.91,Mobile Phone,Cash on Delivery,Female,Fashion,Single,0,0.0365
+50341,19.0,1,24.0,2.0,3,3,6,0,11.0,1.0,1.0,2.0,205.27,Computer,Credit Card,Female,Fashion,Divorced,0,0.0607
+50342,14.0,3,8.0,3.0,3,5,8,0,16.0,,11.0,8.0,265.95,Mobile Phone,Debit Card,Female,Grocery,Divorced,0,0.1048
+50343,10.0,3,15.0,3.0,3,4,2,0,13.0,6.0,7.0,7.0,188.34,Computer,Credit Card,Male,Fashion,Married,0,0.1317
+50344,25.0,1,12.0,3.0,3,5,4,1,12.0,2.0,6.0,9.0,155.77,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Married,0,0.0138
+50345,0.0,3,17.0,2.0,2,3,9,0,12.0,1.0,1.0,2.0,147.07,Computer,UPI,Male,Laptop & Accessory,Divorced,1,0.5766
+50346,0.0,3,,2.0,3,2,1,0,13.0,0.0,2.0,1.0,124.0,Computer,Credit Card,Male,Mobile Phone,Divorced,0,0.4598
+50347,11.0,1,16.0,3.0,3,3,4,0,19.0,1.0,1.0,0.0,198.24,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0381
+50348,10.0,1,6.0,3.0,3,4,7,0,12.0,3.0,4.0,3.0,164.47,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0328
+50349,22.0,1,24.0,2.0,4,3,2,1,,0.0,1.0,9.0,295.02,Mobile Phone,Debit Card,Male,Others,Married,0,0.0163
+50350,0.0,1,29.0,,2,2,2,1,11.0,0.0,1.0,4.0,127.25,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.2715
+50351,0.0,3,34.0,3.0,3,4,2,0,20.0,1.0,1.0,4.0,162.72,Mobile Phone,E wallet,Male,Laptop & Accessory,Divorced,0,0.3348
+50352,,1,23.0,3.0,4,4,2,0,21.0,1.0,1.0,0.0,121.27000000000001,Mobile Phone,UPI,Male,Mobile Phone,Divorced,0,0.3316
+50353,23.0,2,9.0,2.0,3,4,2,0,11.0,,10.0,7.0,282.0,Computer,Credit Card,Male,Others,Divorced,0,0.0068
+50354,,3,19.0,2.0,3,3,2,0,11.0,1.0,1.0,6.0,120.96000000000001,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.1326
+50355,0.0,1,13.0,,3,3,2,1,16.0,0.0,1.0,2.0,128.86,Computer,Debit Card,Female,Mobile Phone,Divorced,1,0.6019
+50356,,3,18.0,3.0,4,5,2,0,18.0,1.0,1.0,0.0,120.33000000000001,Computer,Debit Card,Male,Mobile Phone,Divorced,1,0.3883
+50357,7.0,1,6.0,2.0,4,2,2,1,13.0,0.0,1.0,3.0,136.22,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.0895
+50358,0.0,3,19.0,2.0,3,5,3,0,17.0,0.0,1.0,2.0,142.33,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,1,0.2007
+50359,8.0,1,31.0,2.0,4,2,5,0,14.0,0.0,1.0,2.0,136.81,Mobile Phone,UPI,Male,Laptop & Accessory,Single,0,0.0174
+50360,4.0,3,12.0,3.0,2,2,5,0,22.0,3.0,5.0,7.0,154.6,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0277
+50361,,1,12.0,3.0,4,3,1,0,12.0,1.0,1.0,3.0,121.87,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.0716
+50362,10.0,3,8.0,3.0,3,3,5,1,11.0,0.0,1.0,0.0,196.02,Mobile Phone,E wallet,Male,Laptop & Accessory,Divorced,0,0.1339
+50363,0.0,1,6.0,,4,4,2,0,13.0,1.0,1.0,0.0,128.36,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.4321
+50364,15.0,1,8.0,2.0,3,2,2,0,13.0,2.0,2.0,2.0,140.89,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.005
+50365,16.0,1,12.0,2.0,4,2,5,1,14.0,,1.0,0.0,266.27,Mobile Phone,UPI,Male,Grocery,Married,0,0.086
+50366,11.0,1,,2.0,3,5,4,0,17.0,1.0,1.0,0.0,126.19,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.0837
+50367,16.0,1,15.0,3.0,3,3,4,1,13.0,2.0,4.0,7.0,156.79,Computer,Credit Card,Male,Laptop & Accessory,Married,0,0.0642
+50368,21.0,1,6.0,2.0,4,5,8,0,11.0,0.0,,2.0,254.01999999999998,Mobile Phone,Debit Card,Female,Grocery,Divorced,0,0.0637
+50369,17.0,2,6.0,2.0,4,3,5,0,11.0,1.0,1.0,2.0,159.85,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.0206
+50370,7.0,3,,2.0,3,3,2,1,18.0,1.0,1.0,6.0,125.78999999999999,Mobile Phone,Cash on Delivery,Female,Mobile Phone,Married,0,0.2378
+50371,0.0,3,8.0,,3,5,1,0,11.0,0.0,1.0,2.0,130.41,Mobile Phone,E wallet,Male,Mobile Phone,Married,1,0.4118
+50372,0.0,3,28.0,2.0,3,3,2,0,11.0,1.0,1.0,2.0,134.47,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Single,0,0.6191
+50373,17.0,1,9.0,2.0,3,2,5,1,,1.0,1.0,1.0,295.13,Mobile Phone,UPI,Male,Others,Divorced,0,0.1182
+50374,0.0,1,12.0,,3,3,1,0,20.0,2.0,2.0,2.0,127.72999999999999,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.1504
+50375,6.0,3,14.0,2.0,3,3,1,0,12.0,1.0,1.0,2.0,171.04,Mobile Phone,E wallet,Male,Laptop & Accessory,Married,0,0.037
+50376,5.0,1,15.0,3.0,3,2,2,1,12.0,1.0,1.0,5.0,163.22,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0337
+50377,,1,9.0,3.0,3,3,2,0,20.0,1.0,1.0,0.0,120.83000000000001,Computer,Credit Card,Female,Mobile Phone,Married,0,0.1895
+50378,26.0,3,6.0,2.0,3,5,8,0,20.0,6.0,8.0,10.0,183.81,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.0091
+50379,7.0,1,6.0,,3,2,2,0,12.0,6.0,8.0,8.0,126.91,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.0474
+50380,8.0,3,32.0,3.0,3,5,3,0,14.0,0.0,1.0,0.0,142.86,Computer,Debit Card,Female,Laptop & Accessory,Divorced,1,0.063
+50381,0.0,1,12.0,3.0,3,2,2,1,13.0,0.0,1.0,2.0,126.59,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,0,0.4747
+50382,10.0,1,9.0,2.0,3,3,2,0,15.0,6.0,7.0,8.0,194.34,Mobile Phone,UPI,Male,Fashion,Divorced,0,0.0353
+50383,2.0,3,9.0,3.0,3,3,2,0,14.0,0.0,1.0,2.0,155.61,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0229
+50384,8.0,1,12.0,2.0,5,2,2,0,13.0,11.0,11.0,8.0,166.46,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0261
+50385,6.0,1,12.0,1.0,3,2,4,0,23.0,4.0,4.0,7.0,177.25,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0162
+50386,27.0,2,25.0,2.0,3,4,3,0,15.0,3.0,7.0,1.0,207.25,Mobile Phone,Credit Card,Male,Fashion,Divorced,0,0.0152
+50387,9.0,1,15.0,2.0,4,4,3,1,11.0,1.0,1.0,2.0,188.47,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0409
+50388,,1,9.0,2.0,4,2,1,0,13.0,0.0,1.0,1.0,120.44999999999999,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.118
+50389,0.0,1,16.0,2.0,3,3,2,1,11.0,0.0,1.0,1.0,110.09,Mobile Phone,Credit Card,Male,Mobile Phone,Single,1,0.7749
+50390,0.0,1,9.0,3.0,3,5,2,1,11.0,9.0,9.0,7.0,133.48,Computer,Debit Card,Male,Mobile Phone,Single,1,0.8192
+50391,,1,9.0,2.0,4,3,2,0,18.0,1.0,1.0,0.0,112.81,Computer,Debit Card,Male,Mobile Phone,Divorced,0,0.3448
+50392,0.0,1,10.0,,2,5,3,0,16.0,0.0,1.0,2.0,128.19,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.1636
+50393,0.0,3,14.0,2.0,2,4,1,0,22.0,0.0,1.0,2.0,148.51,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.1536
+50394,11.0,3,13.0,2.0,4,2,1,0,20.0,1.0,1.0,5.0,140.28,Mobile Phone,E wallet,Female,Laptop & Accessory,Single,0,0.0113
+50395,2.0,1,6.0,,5,2,2,0,18.0,2.0,2.0,8.0,127.19999999999999,Computer,Debit Card,Male,Mobile Phone,Married,0,0.0438
+50396,21.0,3,8.0,2.0,2,4,4,0,12.0,2.0,2.0,2.0,181.2,Mobile Phone,E wallet,Male,Laptop & Accessory,Divorced,0,0.0108
+50397,0.0,3,9.0,3.0,2,2,2,1,20.0,1.0,1.0,4.0,146.47,Computer,Credit Card,Female,Laptop & Accessory,Married,0,0.2275
+50398,10.0,1,16.0,3.0,2,2,4,0,17.0,1.0,1.0,0.0,146.8,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.0378
+50399,23.0,1,34.0,3.0,2,3,2,1,11.0,3.0,3.0,8.0,132.21,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.0219
+50400,7.0,1,15.0,2.0,4,4,2,0,14.0,4.0,7.0,7.0,186.21,Mobile Phone,Credit Card,Female,Fashion,Single,0,0.068
+50401,0.0,3,9.0,3.0,3,3,10,0,14.0,1.0,2.0,0.0,145.77,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,1,0.7337
+50402,12.0,1,8.0,3.0,4,3,2,0,11.0,2.0,11.0,10.0,145.53,Mobile Phone,Cash on Delivery,Female,Laptop & Accessory,Single,0,0.0299
+50403,5.0,3,16.0,2.0,3,2,2,0,12.0,0.0,1.0,8.0,153.96,Mobile Phone,E wallet,Male,Laptop & Accessory,Single,0,0.0294
+50404,13.0,3,14.0,2.0,3,3,4,1,14.0,1.0,1.0,3.0,167.96,Computer,Cash on Delivery,Male,Laptop & Accessory,Divorced,1,0.0522
+50405,11.0,1,6.0,2.0,2,2,1,0,13.0,1.0,1.0,8.0,176.25,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.0055
+50406,0.0,1,6.0,3.0,3,5,2,0,11.0,1.0,1.0,7.0,174.12,Mobile Phone,Debit Card,Female,Fashion,Divorced,0,0.3381
+50407,5.0,1,9.0,2.0,3,2,4,0,15.0,3.0,7.0,,211.58999999999997,Mobile Phone,Debit Card,Female,Fashion,Single,0,0.0579
+50408,20.0,3,20.0,2.0,3,5,3,0,12.0,0.0,1.0,7.0,149.6,Mobile Phone,E wallet,Male,Laptop & Accessory,Single,0,0.0209
+50409,13.0,3,11.0,2.0,4,5,6,1,21.0,0.0,1.0,12.0,204.75,Computer,Debit Card,Male,Fashion,Divorced,0,0.2831
+50410,26.0,1,13.0,2.0,2,3,4,0,19.0,0.0,,3.0,248.14,Mobile Phone,Debit Card,Male,Grocery,Divorced,0,0.0033
+50411,14.0,2,16.0,3.0,4,2,4,0,15.0,,12.0,6.0,291.41,Mobile Phone,UPI,Male,Others,Married,0,0.0232
+50412,30.0,3,22.0,2.0,3,5,9,0,14.0,1.0,2.0,2.0,154.05,Mobile Phone,E wallet,Male,Laptop & Accessory,Single,0,0.0071
+50413,0.0,1,16.0,2.0,3,5,2,0,21.0,1.0,1.0,7.0,187.93,Computer,Debit Card,Male,Fashion,Married,0,0.4787
+50414,14.0,2,6.0,2.0,4,3,2,0,12.0,,2.0,10.0,291.89,Mobile Phone,UPI,Male,Others,Divorced,0,0.0198
+50415,23.0,3,14.0,2.0,3,4,8,0,15.0,1.0,2.0,2.0,138.75,Mobile Phone,E wallet,Male,Mobile Phone,Divorced,0,0.0085
+50416,,1,6.0,3.0,5,4,8,1,13.0,1.0,3.0,7.0,122.16,Mobile Phone,Debit Card,Female,Mobile Phone,Single,1,0.571
+50417,9.0,1,14.0,3.0,2,5,10,0,14.0,0.0,1.0,,217.13,Computer,Debit Card,Female,Fashion,Divorced,0,0.0685
+50418,11.0,1,6.0,2.0,3,3,5,1,14.0,0.0,1.0,0.0,178.61,Mobile Phone,Debit Card,Female,Fashion,Single,0,0.1455
+50419,17.0,1,30.0,2.0,5,3,3,0,14.0,0.0,1.0,4.0,137.08,Computer,Credit Card,Male,Mobile Phone,Single,0,0.0481
+50420,20.0,3,9.0,2.0,3,3,10,1,12.0,7.0,,13.0,237.7,Computer,Credit Card,Female,Grocery,Married,0,0.2095
+50421,3.0,3,33.0,2.0,3,2,8,0,23.0,4.0,7.0,7.0,153.04,Mobile Phone,E wallet,Male,Laptop & Accessory,Married,0,0.1878
+50422,2.0,3,,2.0,3,3,2,0,11.0,0.0,1.0,0.0,126.41999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.1717
+50423,5.0,1,25.0,,2,3,7,1,12.0,2.0,2.0,2.0,127.59,Computer,Credit Card,Male,Mobile Phone,Married,1,0.1479
+50424,16.0,3,21.0,2.0,4,2,4,0,18.0,0.0,2.0,2.0,168.04,Computer,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0157
+50425,7.0,1,14.0,3.0,3,3,4,0,11.0,1.0,4.0,3.0,161.42,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.0228
+50426,0.0,1,,2.0,3,5,2,0,14.0,0.0,1.0,2.0,125.0,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.3066
+50427,12.0,2,9.0,2.0,2,4,10,0,15.0,3.0,3.0,6.0,163.89,Mobile Phone,UPI,Female,Laptop & Accessory,Divorced,0,0.0531
+50428,29.0,1,15.0,2.0,3,2,8,0,11.0,0.0,1.0,,211.02999999999997,Mobile Phone,Credit Card,Male,Grocery,Divorced,0,0.0065
+50429,13.0,1,,2.0,4,2,1,1,20.0,2.0,2.0,3.0,123.41999999999999,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.0867
+50430,0.0,1,13.0,2.0,4,5,9,0,19.0,1.0,1.0,7.0,168.11,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.4734
+50431,,3,16.0,2.0,3,4,2,0,14.0,0.0,2.0,2.0,122.97,Mobile Phone,E wallet,Male,Mobile Phone,Married,0,0.1682
+50432,26.0,1,,2.0,3,2,3,0,17.0,1.0,2.0,2.0,124.5,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0064
+50433,8.0,1,8.0,3.0,3,5,3,0,11.0,0.0,1.0,0.0,150.93,Computer,Debit Card,Female,Laptop & Accessory,Married,0,0.0398
+50434,5.0,1,30.0,3.0,3,2,2,0,15.0,2.0,4.0,7.0,153.09,Computer,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0162
+50435,11.0,1,8.0,,3,3,7,1,13.0,0.0,1.0,1.0,130.57,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.2574
+50436,7.0,1,14.0,2.0,3,5,4,0,14.0,1.0,1.0,0.0,151.21,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0445
+50437,25.0,3,9.0,2.0,4,5,2,0,11.0,,1.0,16.0,268.56,Mobile Phone,E wallet,Male,Grocery,Divorced,0,0.0045
+50438,0.0,1,6.0,,3,2,2,1,13.0,5.0,7.0,8.0,126.86000000000001,Mobile Phone,UPI,Male,Mobile Phone,Single,1,0.6228
+50439,0.0,3,32.0,2.0,3,2,2,0,23.0,0.0,1.0,4.0,161.8,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.2118
+50440,18.0,3,8.0,2.0,5,3,1,0,13.0,0.0,3.0,1.0,166.32,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Single,0,0.0364
+50441,0.0,1,16.0,3.0,2,3,2,0,18.0,1.0,1.0,2.0,135.05,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.0803
+50442,10.0,3,33.0,3.0,1,3,5,1,12.0,1.0,1.0,3.0,163.97,Computer,Debit Card,Female,Laptop & Accessory,Single,1,0.1037
+50443,7.0,3,8.0,2.0,3,2,2,0,22.0,0.0,1.0,4.0,162.74,Mobile Phone,UPI,Male,Laptop & Accessory,Single,0,0.0164
+50444,18.0,1,8.0,3.0,3,5,6,1,,1.0,1.0,4.0,298.59,Mobile Phone,Credit Card,Male,Others,Divorced,1,0.0518
+50445,9.0,3,14.0,3.0,4,5,2,0,15.0,0.0,1.0,9.0,175.87,Computer,Debit Card,Male,Fashion,Single,0,0.076
+50446,25.0,1,25.0,2.0,3,2,1,0,18.0,1.0,1.0,2.0,142.58,Computer,Credit Card,Male,Mobile Phone,Divorced,0,0.0045
+50447,0.0,1,6.0,3.0,5,2,4,0,14.0,2.0,2.0,0.0,143.64,Computer,Debit Card,Female,Mobile Phone,Married,0,0.5036
+50448,2.0,1,33.0,3.0,3,3,5,0,12.0,1.0,1.0,1.0,143.35,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0669
+50449,0.0,3,14.0,2.0,4,5,7,0,17.0,1.0,1.0,2.0,153.26,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Single,1,0.5955
+50450,7.0,1,6.0,3.0,1,2,3,0,16.0,0.0,1.0,3.0,132.8,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.0107
+50451,27.0,1,25.0,3.0,3,5,10,1,11.0,0.0,1.0,4.0,154.85,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.0306
+50452,2.0,3,5.0,2.0,3,2,1,0,19.0,0.0,1.0,1.0,143.42,Computer,E wallet,Male,Laptop & Accessory,Divorced,0,0.0355
+50453,10.0,1,16.0,,3,5,1,1,13.0,3.0,4.0,3.0,127.82,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.1653
+50454,11.0,1,8.0,3.0,1,5,7,1,12.0,4.0,4.0,12.0,159.8,Computer,Debit Card,Female,Laptop & Accessory,Single,0,0.0603
+50455,7.0,1,8.0,2.0,4,5,2,0,11.0,1.0,1.0,3.0,143.81,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.048
+50456,8.0,3,,3.0,3,2,2,0,16.0,0.0,1.0,2.0,125.72,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,0,0.02
+50457,3.0,1,6.0,2.0,5,3,4,0,21.0,1.0,1.0,2.0,138.33,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.0438
+50458,13.0,1,8.0,2.0,1,4,2,0,24.0,0.0,3.0,7.0,142.44,Computer,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0107
+50459,7.0,3,14.0,3.0,3,5,6,0,17.0,1.0,1.0,2.0,165.0,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0563
+50460,15.0,1,14.0,3.0,3,2,2,0,13.0,,14.0,9.0,284.3,Computer,Debit Card,Male,Others,Married,0,0.068
+50461,,1,12.0,3.0,1,5,2,1,21.0,1.0,1.0,0.0,116.00999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,1,0.5333
+50462,0.0,1,15.0,,4,4,2,0,11.0,1.0,1.0,0.0,126.94,Computer,Debit Card,Male,Mobile Phone,Married,0,0.5296
+50463,25.0,1,17.0,,3,3,9,0,20.0,1.0,1.0,4.0,131.49,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0103
+50464,23.0,1,8.0,3.0,3,3,6,0,16.0,,1.0,3.0,276.39,Mobile Phone,Credit Card,Male,Grocery,Divorced,0,0.0064
+50465,0.0,1,,2.0,4,5,2,1,11.0,0.0,1.0,0.0,123.19,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,1,0.881
+50466,6.0,1,13.0,2.0,3,3,1,0,11.0,0.0,3.0,,216.91000000000003,Mobile Phone,Credit Card,Male,Fashion,Divorced,0,0.0336
+50467,0.0,3,22.0,3.0,3,5,6,0,15.0,1.0,1.0,2.0,153.24,Mobile Phone,E wallet,Female,Laptop & Accessory,Single,1,0.5362
+50468,20.0,1,8.0,2.0,3,2,2,1,11.0,,3.0,0.0,267.52,Mobile Phone,UPI,Female,Grocery,Divorced,0,0.0302
+50469,9.0,1,6.0,2.0,3,4,1,0,15.0,0.0,1.0,5.0,152.28,Mobile Phone,UPI,Female,Laptop & Accessory,Divorced,0,0.0138
+50470,2.0,1,29.0,,1,3,2,0,24.0,1.0,1.0,7.0,127.0,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.0418
+50471,20.0,1,8.0,2.0,3,4,8,1,,5.0,13.0,8.0,292.46,Mobile Phone,Debit Card,Male,Others,Single,1,0.1248
+50472,8.0,1,,2.0,1,3,4,0,13.0,0.0,2.0,2.0,125.06,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.0286
+50473,15.0,1,6.0,2.0,4,2,10,1,13.0,0.0,1.0,2.0,160.62,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.1115
+50474,0.0,1,8.0,2.0,3,3,7,0,17.0,0.0,2.0,1.0,143.82,Mobile Phone,Credit Card,Male,Mobile Phone,Single,1,0.6863
+50475,,2,19.0,2.0,3,4,4,0,13.0,1.0,1.0,4.0,121.43,Mobile Phone,UPI,Male,Mobile Phone,Divorced,0,0.1838
+50476,5.0,1,10.0,3.0,4,3,2,0,12.0,1.0,6.0,8.0,161.62,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0157
+50477,13.0,1,22.0,2.0,4,3,7,0,14.0,1.0,1.0,0.0,150.94,Computer,Credit Card,Male,Laptop & Accessory,Single,0,0.0529
+50478,3.0,1,8.0,2.0,4,2,6,1,24.0,1.0,1.0,0.0,168.77,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.1828
+50479,,1,8.0,3.0,4,3,2,0,14.0,1.0,1.0,0.0,122.74000000000001,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.2213
+50480,15.0,1,35.0,3.0,3,4,2,0,13.0,2.0,7.0,8.0,144.34,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0239
+50481,11.0,1,18.0,2.0,4,5,3,0,15.0,1.0,1.0,2.0,162.88,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0285
+50482,7.0,1,,3.0,4,2,2,0,16.0,1.0,1.0,3.0,125.53,Computer,Debit Card,Female,Mobile Phone,Single,0,0.0334
+50483,12.0,3,17.0,2.0,3,2,2,0,18.0,0.0,7.0,7.0,176.54,Mobile Phone,E wallet,Female,Fashion,Divorced,1,0.0608
+50484,18.0,3,8.0,2.0,3,2,5,0,16.0,0.0,7.0,3.0,151.6,Mobile Phone,Credit Card,Male,Laptop & Accessory,Single,1,0.0148
+50485,16.0,1,20.0,3.0,3,5,7,0,24.0,,1.0,0.0,271.59,Mobile Phone,Debit Card,Male,Grocery,Divorced,0,0.044
+50486,0.0,1,11.0,2.0,4,2,2,1,16.0,0.0,1.0,,228.07999999999998,Mobile Phone,Cash on Delivery,Male,Fashion,Married,0,0.4439
+50487,8.0,1,13.0,2.0,3,3,4,0,21.0,0.0,1.0,6.0,202.21,Mobile Phone,UPI,Male,Fashion,Single,0,0.0258
+50488,1.0,3,8.0,2.0,3,4,2,1,20.0,7.0,7.0,5.0,147.79,Mobile Phone,E wallet,Female,Laptop & Accessory,Divorced,0,0.7381
+50489,7.0,2,9.0,2.0,3,2,1,0,19.0,1.0,1.0,2.0,137.37,Mobile Phone,UPI,Male,Mobile Phone,Divorced,0,0.0238
+50490,0.0,1,,2.0,4,3,2,1,14.0,0.0,1.0,7.0,123.66,Computer,Credit Card,Female,Mobile Phone,Divorced,1,0.5442
+50491,,1,9.0,2.0,3,2,2,0,11.0,1.0,1.0,0.0,117.06,Computer,Credit Card,Male,Mobile Phone,Divorced,0,0.141
+50492,24.0,3,32.0,3.0,3,3,3,0,14.0,,4.0,17.0,263.07,Mobile Phone,E wallet,Female,Grocery,Divorced,0,0.0132
+50493,17.0,1,10.0,2.0,3,4,10,0,12.0,1.0,2.0,3.0,159.33,Mobile Phone,Credit Card,Male,Laptop & Accessory,Single,0,0.0229
+50494,0.0,1,8.0,3.0,1,5,8,0,13.0,1.0,1.0,1.0,134.24,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.4221
+50495,6.0,3,6.0,2.0,1,5,2,0,22.0,0.0,1.0,8.0,140.37,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0179
+50496,8.0,1,,2.0,4,5,2,0,11.0,1.0,1.0,1.0,125.59,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.052
+50497,9.0,3,6.0,2.0,3,2,2,1,14.0,2.0,4.0,11.0,162.01,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.035
+50498,5.0,3,19.0,3.0,3,2,3,0,11.0,0.0,1.0,3.0,144.03,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0238
+50499,3.0,1,11.0,3.0,4,2,10,0,12.0,0.0,1.0,3.0,137.61,Computer,Debit Card,Male,Mobile Phone,Married,0,0.0896
+50500,26.0,3,13.0,3.0,4,2,8,1,18.0,0.0,1.0,,209.33999999999997,Mobile Phone,E wallet,Female,Fashion,Divorced,0,0.0248
+50501,18.0,3,15.0,3.0,3,5,5,1,12.0,1.0,1.0,2.0,207.61,Mobile Phone,E wallet,Male,Fashion,Married,0,0.2215
+50502,5.0,1,14.0,3.0,1,3,6,0,12.0,1.0,1.0,3.0,151.75,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0359
+50503,25.0,1,31.0,2.0,4,2,4,0,22.0,0.0,,0.0,238.26,Computer,Credit Card,Female,Grocery,Divorced,0,0.0082
+50504,10.0,3,22.0,3.0,4,3,5,0,19.0,1.0,1.0,0.0,163.34,Mobile Phone,E wallet,Male,Laptop & Accessory,Married,0,0.1048
+50505,1.0,2,14.0,3.0,4,2,2,0,13.0,0.0,1.0,4.0,149.36,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.21
+50506,0.0,1,6.0,2.0,4,2,7,0,22.0,2.0,2.0,2.0,147.75,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.4212
+50507,17.0,1,14.0,,1,2,3,1,24.0,1.0,1.0,2.0,128.18,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.0525
+50508,15.0,1,,2.0,3,2,6,1,14.0,0.0,2.0,2.0,125.15,Computer,Credit Card,Male,Mobile Phone,Single,0,0.1887
+50509,9.0,2,,3.0,4,5,1,0,21.0,1.0,1.0,3.0,123.41999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.1157
+50510,0.0,3,9.0,3.0,3,5,2,1,18.0,1.0,1.0,3.0,141.94,Mobile Phone,UPI,Male,Laptop & Accessory,Divorced,0,0.5819
+50511,8.0,1,15.0,3.0,4,3,2,1,20.0,2.0,5.0,15.0,206.85000000000002,Mobile Phone,Debit Card,Female,Fashion,Divorced,0,0.0843
+50512,,1,31.0,3.0,3,4,2,1,19.0,0.0,7.0,8.0,120.22,Computer,Debit Card,Female,Mobile Phone,Married,1,0.6174
+50513,5.0,1,6.0,3.0,3,2,1,0,12.0,0.0,1.0,2.0,123.13999999999999,Computer,Debit Card,Male,Mobile Phone,Married,0,0.0331
+50514,0.0,3,10.0,2.0,4,5,2,0,12.0,1.0,1.0,3.0,142.56,Mobile Phone,E wallet,Male,Laptop & Accessory,Divorced,0,0.2904
+50515,22.0,1,6.0,2.0,3,5,3,0,16.0,1.0,1.0,2.0,135.8,Mobile Phone,Cash on Delivery,Female,Mobile Phone,Divorced,0,0.0073
+50516,0.0,1,10.0,,4,2,1,0,17.0,0.0,3.0,4.0,131.62,Computer,Debit Card,Male,Mobile Phone,Divorced,0,0.1858
+50517,5.0,3,11.0,2.0,3,4,2,0,14.0,2.0,5.0,3.0,165.24,Computer,Debit Card,Male,Laptop & Accessory,Divorced,0,0.029
+50518,11.0,3,15.0,,4,4,1,0,19.0,0.0,1.0,2.0,128.99,Mobile Phone,E wallet,Male,Mobile Phone,Divorced,0,0.0624
+50519,15.0,1,9.0,3.0,1,2,3,1,13.0,0.0,1.0,3.0,152.31,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0117
+50520,4.0,1,,2.0,3,2,4,1,19.0,1.0,1.0,2.0,123.56,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.2411
+50521,0.0,3,6.0,,4,3,7,1,19.0,0.0,1.0,2.0,128.0,Mobile Phone,Credit Card,Female,Mobile Phone,Married,1,0.9164
+50522,26.0,3,14.0,3.0,3,2,6,0,14.0,0.0,2.0,,218.36,Mobile Phone,E wallet,Male,Grocery,Divorced,0,0.007
+50523,8.0,1,31.0,3.0,4,4,4,0,16.0,3.0,4.0,8.0,209.02999999999997,Mobile Phone,Cash on Delivery,Male,Fashion,Divorced,0,0.0518
+50524,10.0,3,27.0,,3,2,6,0,15.0,1.0,1.0,0.0,129.73,Computer,Credit Card,Female,Mobile Phone,Divorced,0,0.1416
+50525,26.0,1,29.0,3.0,3,2,7,0,18.0,2.0,,8.0,242.75,Mobile Phone,Debit Card,Female,Grocery,Single,0,0.0043
+50526,16.0,1,6.0,2.0,3,2,5,0,13.0,1.0,2.0,2.0,155.62,Computer,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0206
+50527,20.0,3,8.0,2.0,3,2,1,1,22.0,5.0,7.0,7.0,145.37,Mobile Phone,E wallet,Female,Laptop & Accessory,Divorced,0,0.051
+50528,10.0,3,25.0,2.0,3,4,2,1,13.0,0.0,1.0,9.0,176.42,Computer,Credit Card,Male,Fashion,Single,0,0.2547
+50529,23.0,1,8.0,3.0,3,5,2,0,11.0,,14.0,7.0,279.24,Computer,Debit Card,Male,Grocery,Married,0,0.01
+50530,12.0,2,8.0,2.0,4,2,9,0,11.0,0.0,1.0,4.0,152.04,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0409
+50531,,2,9.0,2.0,3,4,4,1,11.0,0.0,1.0,3.0,122.77000000000001,Mobile Phone,UPI,Male,Mobile Phone,Married,0,0.3504
+50532,0.0,1,31.0,,3,2,2,1,24.0,1.0,1.0,1.0,127.94999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Single,1,0.7716
+50533,2.0,1,,3.0,4,2,7,0,14.0,1.0,1.0,3.0,125.32,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.0444
+50534,17.0,1,,3.0,3,5,2,1,13.0,2.0,7.0,1.0,125.59,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.0875
+50535,1.0,3,11.0,3.0,3,2,2,0,14.0,1.0,1.0,2.0,149.08,Mobile Phone,Credit Card,Male,Laptop & Accessory,Single,0,0.1519
+50536,20.0,1,,2.0,4,2,10,1,14.0,0.0,1.0,0.0,123.80000000000001,Computer,Debit Card,Male,Mobile Phone,Married,1,0.134
+50537,16.0,1,14.0,2.0,3,4,5,0,21.0,1.0,1.0,0.0,147.65,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0165
+50538,,3,8.0,2.0,4,3,2,0,13.0,0.0,1.0,2.0,120.44,Mobile Phone,Credit Card,Female,Mobile Phone,Single,1,0.1133
+50539,0.0,1,24.0,,3,2,2,0,19.0,1.0,1.0,0.0,126.93,Mobile Phone,UPI,Female,Mobile Phone,Single,1,0.2809
+50540,9.0,1,20.0,3.0,3,2,1,1,17.0,4.0,4.0,11.0,165.86,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0293
+50541,20.0,3,8.0,3.0,4,2,2,1,18.0,1.0,1.0,2.0,132.94,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.0631
+50542,0.0,1,9.0,2.0,3,3,1,1,19.0,1.0,1.0,2.0,141.71,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,1,0.3186
+50543,4.0,1,8.0,,5,2,5,1,13.0,0.0,1.0,0.0,127.78,Mobile Phone,Debit Card,Female,Mobile Phone,Married,1,0.2084
+50544,1.0,1,,3.0,3,3,6,0,18.0,2.0,2.0,2.0,123.77000000000001,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.52
+50545,2.0,1,,3.0,3,5,8,1,21.0,1.0,2.0,2.0,124.03999999999999,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,1,0.3325
+50546,0.0,1,,3.0,3,3,2,0,19.0,1.0,1.0,0.0,123.18,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.4547
+50547,,1,16.0,2.0,3,4,2,0,14.0,1.0,1.0,0.0,120.08000000000001,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.4612
+50548,15.0,3,20.0,3.0,4,3,8,0,17.0,0.0,1.0,3.0,162.44,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.0571
+50549,6.0,1,6.0,,4,5,4,1,11.0,0.0,1.0,2.0,127.99000000000001,Mobile Phone,UPI,Male,Mobile Phone,Single,0,0.2262
+50550,30.0,1,11.0,2.0,4,4,3,1,13.0,1.0,1.0,4.0,205.52,Mobile Phone,Cash on Delivery,Female,Fashion,Married,0,0.0157
+50551,4.0,3,,2.0,4,3,4,0,15.0,3.0,5.0,2.0,123.28999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.0861
+50552,8.0,1,27.0,2.0,3,2,2,1,25.0,0.0,1.0,7.0,140.14,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0449
+50553,22.0,1,14.0,2.0,3,4,5,0,11.0,0.0,1.0,7.0,174.03,Mobile Phone,UPI,Female,Fashion,Divorced,0,0.0083
+50554,,1,26.0,2.0,3,3,5,0,17.0,0.0,1.0,0.0,122.59,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.2691
+50555,4.0,3,26.0,2.0,3,3,2,0,13.0,1.0,1.0,0.0,169.32,Computer,E wallet,Female,Laptop & Accessory,Divorced,0,0.0884
+50556,9.0,1,13.0,3.0,3,2,3,0,18.0,0.0,1.0,1.0,146.78,Mobile Phone,UPI,Male,Mobile Phone,Single,0,0.0217
+50557,11.0,1,6.0,3.0,3,5,2,0,13.0,3.0,,11.0,235.82,Mobile Phone,Cash on Delivery,Female,Fashion,Divorced,0,0.0335
+50558,5.0,1,,3.0,4,4,7,0,20.0,1.0,1.0,2.0,123.32,Computer,Debit Card,Female,Mobile Phone,Divorced,0,0.1135
+50559,0.0,3,,2.0,4,4,2,1,18.0,0.0,1.0,0.0,124.13,Mobile Phone,E wallet,Male,Mobile Phone,Divorced,1,0.8971
+50560,13.0,3,16.0,3.0,4,4,3,0,12.0,1.0,1.0,0.0,197.05,Mobile Phone,E wallet,Male,Fashion,Married,0,0.1264
+50561,0.0,3,6.0,2.0,4,5,2,0,12.0,1.0,1.0,7.0,142.94,Computer,Credit Card,Male,Laptop & Accessory,Single,0,0.2241
+50562,14.0,1,12.0,2.0,3,5,3,1,13.0,1.0,2.0,17.0,147.21,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.0684
+50563,9.0,1,,3.0,3,3,5,0,21.0,2.0,3.0,9.0,125.19,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.0337
+50564,,3,27.0,2.0,4,4,2,1,13.0,0.0,1.0,0.0,121.21000000000001,Mobile Phone,UPI,Male,Mobile Phone,Single,1,0.6892
+50565,0.0,1,10.0,,3,5,2,0,19.0,1.0,1.0,0.0,129.73,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Single,1,0.4094
+50566,4.0,1,18.0,2.0,3,2,1,1,11.0,0.0,8.0,5.0,158.55,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0849
+50567,13.0,1,15.0,2.0,3,4,9,1,14.0,0.0,1.0,0.0,136.17,Computer,Credit Card,Male,Mobile Phone,Married,0,0.397
+50568,5.0,1,9.0,3.0,3,5,2,0,12.0,6.0,6.0,3.0,167.25,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0336
+50569,0.0,3,9.0,2.0,4,2,2,1,11.0,3.0,3.0,7.0,203.25,Mobile Phone,Debit Card,Male,Fashion,Divorced,1,0.5521
+50570,6.0,1,6.0,2.0,4,2,1,0,14.0,0.0,1.0,4.0,169.49,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.0118
+50571,0.0,3,6.0,2.0,4,3,6,0,11.0,1.0,11.0,7.0,206.08999999999997,Mobile Phone,Debit Card,Male,Fashion,Divorced,1,0.6817
+50572,18.0,1,10.0,2.0,3,4,2,0,12.0,1.0,1.0,8.0,144.47,Computer,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0107
+50573,,3,26.0,2.0,3,2,2,0,15.0,0.0,1.0,2.0,121.57,Computer,Cash on Delivery,Female,Mobile Phone,Divorced,0,0.1093
+50574,8.0,3,24.0,2.0,3,3,2,0,16.0,1.0,1.0,0.0,146.01,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0669
+50575,25.0,1,6.0,3.0,3,2,3,0,15.0,,7.0,8.0,270.99,Mobile Phone,Debit Card,Male,Grocery,Divorced,0,0.0048
+50576,20.0,1,,2.0,3,3,5,0,24.0,1.0,1.0,0.0,124.78999999999999,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Single,1,0.0324
+50577,26.0,3,8.0,2.0,3,3,7,0,13.0,2.0,,2.0,248.51999999999998,Mobile Phone,Credit Card,Male,Grocery,Married,0,0.0064
+50578,3.0,3,14.0,3.0,3,3,6,0,11.0,4.0,7.0,7.0,172.64,Mobile Phone,UPI,Male,Fashion,Married,0,0.1305
+50579,11.0,3,16.0,2.0,3,2,2,1,13.0,0.0,1.0,3.0,156.66,Computer,Cash on Delivery,Female,Laptop & Accessory,Single,0,0.0435
+50580,8.0,3,9.0,3.0,3,2,7,0,13.0,0.0,1.0,8.0,178.23,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.0947
+50581,12.0,3,8.0,2.0,1,3,1,0,18.0,1.0,1.0,7.0,178.8,Mobile Phone,Debit Card,Male,Fashion,Single,0,0.0324
+50582,3.0,3,30.0,3.0,1,4,5,1,16.0,1.0,,0.0,231.94,Computer,Debit Card,Female,Grocery,Single,1,0.586
+50583,20.0,1,22.0,3.0,1,3,2,1,19.0,0.0,2.0,7.0,150.67,Computer,Credit Card,Male,Laptop & Accessory,Married,0,0.0355
+50584,9.0,3,14.0,2.0,3,2,5,0,13.0,1.0,1.0,7.0,150.79,Computer,Cash on Delivery,Male,Laptop & Accessory,Married,0,0.0563
+50585,0.0,1,,2.0,4,5,1,1,22.0,1.0,1.0,2.0,123.21000000000001,Computer,Credit Card,Male,Mobile Phone,Single,1,0.6583
+50586,6.0,3,23.0,2.0,3,3,2,0,11.0,,6.0,0.0,274.44,Computer,Debit Card,Male,Grocery,Single,0,0.1173
+50587,0.0,1,,3.0,4,5,7,1,20.0,1.0,1.0,0.0,124.03999999999999,Mobile Phone,Debit Card,Female,Mobile Phone,Single,1,0.9612
+50588,6.0,1,19.0,2.0,3,2,4,0,18.0,1.0,1.0,2.0,134.52,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.0371
+50590,23.0,1,6.0,3.0,3,2,10,0,22.0,,1.0,3.0,273.99,Mobile Phone,Credit Card,Male,Grocery,Married,0,0.0062
+50591,6.0,1,6.0,2.0,1,4,2,1,13.0,0.0,1.0,2.0,154.88,Computer,UPI,Female,Laptop & Accessory,Divorced,0,0.0357
+50592,14.0,1,15.0,3.0,3,3,3,0,,1.0,1.0,11.0,294.19,Computer,Credit Card,Male,Others,Married,0,0.0192
+50593,0.0,1,22.0,,3,4,10,0,14.0,2.0,2.0,2.0,128.11,Mobile Phone,Cash on Delivery,Female,Mobile Phone,Divorced,0,0.7057
+50594,18.0,1,29.0,2.0,3,5,2,1,15.0,1.0,1.0,8.0,136.33,Computer,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0587
+50595,20.0,3,10.0,2.0,3,2,2,1,17.0,1.0,1.0,7.0,141.63,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.0223
+50596,,1,28.0,2.0,3,3,5,1,11.0,0.0,1.0,1.0,121.32,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,1,0.6476
+50597,23.0,1,30.0,3.0,3,3,4,1,18.0,0.0,,5.0,239.73000000000002,Mobile Phone,Debit Card,Male,Grocery,Divorced,0,0.0196
+50598,11.0,1,16.0,,3,3,1,0,17.0,0.0,1.0,2.0,126.84,Computer,Credit Card,Male,Mobile Phone,Divorced,0,0.03
+50599,19.0,1,13.0,3.0,3,3,7,0,13.0,0.0,1.0,7.0,208.45,Mobile Phone,Credit Card,Male,Fashion,Married,0,0.0495
+50600,0.0,1,23.0,2.0,4,3,2,0,15.0,2.0,3.0,2.0,143.77,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.1883
+50601,0.0,1,20.0,2.0,4,4,2,1,24.0,1.0,1.0,2.0,137.43,Mobile Phone,UPI,Male,Mobile Phone,Married,1,0.5519
+50602,4.0,1,6.0,3.0,3,5,2,0,12.0,1.0,1.0,3.0,141.48,Computer,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0273
+50603,0.0,1,11.0,3.0,3,2,2,0,15.0,1.0,1.0,0.0,110.50999999999999,Computer,Debit Card,Male,Mobile Phone,Single,0,0.3856
+50604,27.0,1,23.0,2.0,3,3,9,0,11.0,1.0,1.0,8.0,207.39,Mobile Phone,Cash on Delivery,Female,Fashion,Divorced,0,0.0162
+50605,8.0,1,31.0,2.0,3,3,2,1,11.0,2.0,10.0,1.0,203.88,Mobile Phone,Credit Card,Female,Fashion,Married,0,0.2314
+50606,3.0,1,14.0,3.0,1,5,1,1,12.0,0.0,1.0,,214.16000000000003,Mobile Phone,Debit Card,Female,Fashion,Divorced,0,0.1604
+50607,0.0,1,,3.0,4,5,2,1,15.0,0.0,1.0,0.0,126.0,Mobile Phone,Credit Card,Female,Mobile Phone,Single,1,0.8379
+50608,0.0,1,,2.0,3,4,1,0,17.0,0.0,1.0,2.0,124.22,Computer,Credit Card,Female,Mobile Phone,Single,1,0.1682
+50609,0.0,1,8.0,2.0,1,2,2,0,12.0,1.0,1.0,3.0,154.72,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,0,0.0548
+50610,0.0,1,,3.0,5,5,2,0,15.0,1.0,1.0,1.0,124.50999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.5285
+50611,21.0,1,12.0,3.0,4,3,3,0,13.0,0.0,2.0,2.0,142.4,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0201
+50612,21.0,1,10.0,3.0,4,3,8,0,14.0,1.0,4.0,,209.99,Mobile Phone,Debit Card,Male,Fashion,Single,0,0.0701
+50613,14.0,1,13.0,2.0,3,3,7,0,14.0,1.0,2.0,1.0,150.03,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.0245
+50614,12.0,1,6.0,3.0,4,2,2,0,16.0,0.0,11.0,,227.42000000000002,Mobile Phone,Debit Card,Female,Grocery,Divorced,0,0.0296
+50615,0.0,1,8.0,2.0,3,2,1,0,18.0,0.0,2.0,2.0,142.27,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.084
+50616,8.0,1,16.0,2.0,3,2,2,0,20.0,1.0,1.0,2.0,139.17,Mobile Phone,UPI,Male,Mobile Phone,Married,0,0.0191
+50617,15.0,3,11.0,2.0,3,3,7,0,13.0,,1.0,0.0,283.03,Mobile Phone,E wallet,Male,Others,Divorced,0,0.0904
+50618,23.0,1,,3.0,3,2,5,0,18.0,1.0,1.0,0.0,123.80000000000001,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.0367
+50619,30.0,1,8.0,3.0,4,2,4,1,13.0,0.0,,3.0,237.26,Mobile Phone,Debit Card,Female,Grocery,Single,0,0.0083
+50620,0.0,1,17.0,3.0,5,4,6,0,15.0,1.0,1.0,0.0,147.77,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,1,0.4564
+50621,28.0,1,24.0,3.0,3,4,4,1,14.0,6.0,6.0,7.0,163.85,Computer,Credit Card,Male,Laptop & Accessory,Divorced,0,0.0161
+50622,14.0,1,13.0,2.0,5,3,2,0,,1.0,5.0,10.0,299.73,Computer,Debit Card,Female,Others,Married,0,0.0391
+50623,11.0,3,9.0,2.0,3,2,9,1,12.0,1.0,1.0,0.0,168.61,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.2605
+50624,0.0,3,35.0,3.0,5,5,9,0,18.0,0.0,2.0,2.0,149.69,Computer,Credit Card,Male,Laptop & Accessory,Single,1,0.7036
+50625,15.0,3,8.0,2.0,5,2,2,0,,5.0,6.0,9.0,298.45,Mobile Phone,E wallet,Female,Others,Divorced,1,0.038
+50626,17.0,3,34.0,2.0,1,2,4,1,18.0,1.0,,11.0,233.2,Mobile Phone,Credit Card,Female,Grocery,Divorced,0,0.033
+50627,23.0,3,6.0,3.0,3,3,1,0,12.0,1.0,1.0,13.0,163.47,Computer,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0034
+50628,0.0,1,22.0,,1,5,2,0,16.0,15.0,15.0,14.0,127.43,Mobile Phone,Debit Card,Female,Mobile Phone,Single,1,0.5832
+50629,12.0,1,28.0,2.0,3,5,2,1,13.0,1.0,2.0,8.0,208.8,Computer,Credit Card,Female,Fashion,Single,0,0.1445
+50630,6.0,3,,2.0,4,2,1,0,19.0,2.0,2.0,2.0,123.41999999999999,Computer,Debit Card,Female,Mobile Phone,Single,0,0.0959
+50631,18.0,3,17.0,2.0,3,2,4,0,13.0,,1.0,1.0,276.5,Mobile Phone,Debit Card,Female,Grocery,Divorced,0,0.0586
+50632,5.0,1,35.0,3.0,3,3,10,0,12.0,5.0,7.0,7.0,140.25,Computer,Credit Card,Female,Mobile Phone,Single,0,0.1388
+50633,7.0,3,6.0,3.0,1,2,1,0,11.0,1.0,1.0,9.0,197.25,Mobile Phone,E wallet,Male,Laptop & Accessory,Married,0,0.0141
+50634,30.0,3,6.0,3.0,3,2,4,1,14.0,0.0,1.0,,219.04000000000002,Mobile Phone,Cash on Delivery,Male,Fashion,Divorced,0,0.0118
+50635,,2,30.0,2.0,3,4,2,0,16.0,0.0,1.0,4.0,121.77000000000001,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.2055
+50636,26.0,3,8.0,2.0,4,4,3,0,12.0,0.0,6.0,12.0,175.25,Computer,E wallet,Female,Fashion,Divorced,0,0.0103
+50637,0.0,1,21.0,2.0,3,3,8,0,14.0,0.0,1.0,0.0,148.34,Mobile Phone,UPI,Male,Laptop & Accessory,Married,1,0.6163
+50638,,1,8.0,2.0,3,5,7,1,14.0,1.0,1.0,2.0,120.41999999999999,Computer,Debit Card,Male,Mobile Phone,Divorced,1,0.6562
+50639,,3,16.0,2.0,3,3,2,1,19.0,0.0,1.0,0.0,122.19999999999999,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,0,0.656
+50640,1.0,3,16.0,3.0,3,4,2,0,22.0,1.0,1.0,0.0,110.52000000000001,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.4907
+50641,11.0,1,9.0,,3,3,4,0,16.0,2.0,2.0,2.0,128.21,Computer,UPI,Male,Mobile Phone,Divorced,0,0.0252
+50642,23.0,1,8.0,3.0,3,3,3,1,,7.0,7.0,7.0,292.37,Mobile Phone,Credit Card,Male,Others,Divorced,0,0.0203
+50643,10.0,1,9.0,2.0,3,4,4,0,15.0,1.0,1.0,1.0,141.07,Mobile Phone,UPI,Female,Laptop & Accessory,Single,0,0.0136
+50644,13.0,3,32.0,3.0,3,5,2,0,14.0,5.0,7.0,5.0,183.96,Mobile Phone,E wallet,Male,Laptop & Accessory,Divorced,0,0.0865
+50645,,1,6.0,3.0,4,3,2,0,13.0,1.0,1.0,3.0,120.07,Computer,Credit Card,Female,Mobile Phone,Married,0,0.08
+50646,19.0,1,6.0,2.0,3,2,10,0,,1.0,2.0,2.0,296.27,Mobile Phone,Credit Card,Male,Others,Married,0,0.0426
+50647,27.0,3,8.0,2.0,4,3,7,0,11.0,6.0,7.0,0.0,206.86,Mobile Phone,Debit Card,Female,Fashion,Divorced,0,0.0174
+50648,29.0,1,15.0,,3,3,3,0,19.0,0.0,1.0,3.0,129.42,Computer,Credit Card,Female,Mobile Phone,Divorced,0,0.0052
+50649,9.0,1,18.0,2.0,4,2,1,0,11.0,5.0,7.0,8.0,188.58,Mobile Phone,Credit Card,Female,Fashion,Single,0,0.079
+50650,28.0,1,8.0,2.0,4,5,8,0,15.0,,6.0,2.0,267.56,Computer,Credit Card,Male,Grocery,Single,0,0.0109
+50651,16.0,3,31.0,3.0,4,2,6,0,13.0,1.0,,0.0,234.0,Mobile Phone,Credit Card,Male,Fashion,Married,0,0.047
+50652,0.0,3,,2.0,3,2,2,1,14.0,0.0,1.0,2.0,123.22999999999999,Computer,E wallet,Female,Mobile Phone,Single,1,0.7147
+50653,,1,16.0,2.0,4,5,2,0,13.0,1.0,1.0,0.0,114.16,Mobile Phone,Debit Card,Female,Mobile Phone,Single,1,0.2142
+50654,19.0,1,14.0,3.0,4,5,9,1,23.0,1.0,1.0,7.0,146.15,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.1442
+50655,14.0,1,,2.0,3,3,10,1,12.0,1.0,2.0,7.0,124.61000000000001,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,1,0.1618
+50656,0.0,1,30.0,3.0,4,5,2,0,12.0,0.0,1.0,9.0,187.22,Computer,Cash on Delivery,Male,Fashion,Single,1,0.4326
+50657,0.0,1,6.0,2.0,4,5,2,0,16.0,0.0,1.0,3.0,139.55,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.2504
+50658,3.0,1,26.0,2.0,3,5,1,0,15.0,1.0,1.0,2.0,199.57,Mobile Phone,UPI,Male,Laptop & Accessory,Divorced,0,0.0157
+50659,14.0,1,13.0,2.0,1,3,2,0,13.0,1.0,1.0,8.0,133.76,Mobile Phone,Cash on Delivery,Female,Mobile Phone,Divorced,0,0.0186
+50660,11.0,1,23.0,3.0,4,3,1,0,18.0,0.0,1.0,9.0,188.23,Mobile Phone,Debit Card,Female,Fashion,Divorced,0,0.0258
+50661,13.0,1,26.0,3.0,3,2,5,0,20.0,4.0,11.0,1.0,203.22,Mobile Phone,Cash on Delivery,Male,Fashion,Divorced,0,0.0569
+50662,0.0,1,14.0,2.0,5,3,2,0,19.0,1.0,1.0,2.0,146.21,Computer,Debit Card,Male,Mobile Phone,Divorced,0,0.2711
+50663,28.0,1,8.0,3.0,3,4,4,0,18.0,1.0,1.0,,209.76,Computer,Debit Card,Male,Fashion,Divorced,0,0.0069
+50664,1.0,1,16.0,2.0,3,3,4,0,13.0,1.0,1.0,7.0,136.6,Mobile Phone,UPI,Female,Laptop & Accessory,Single,0,0.2293
+50665,7.0,2,6.0,3.0,4,5,10,0,14.0,2.0,3.0,6.0,204.82,Mobile Phone,Credit Card,Male,Fashion,Divorced,1,0.0581
+50666,6.0,1,11.0,2.0,4,2,5,0,15.0,0.0,1.0,2.0,171.19,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.0324
+50667,0.0,3,10.0,2.0,3,5,1,1,22.0,3.0,4.0,7.0,195.82,Mobile Phone,Cash on Delivery,Male,Fashion,Single,1,0.8043
+50668,0.0,1,35.0,2.0,4,3,2,0,22.0,3.0,3.0,8.0,145.08,Computer,Credit Card,Female,Laptop & Accessory,Single,1,0.1739
+50669,,1,21.0,2.0,3,3,2,0,16.0,2.0,2.0,2.0,122.07,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0602
+50670,7.0,1,9.0,2.0,3,2,1,0,17.0,1.0,1.0,4.0,177.56,Computer,Debit Card,Male,Laptop & Accessory,Single,0,0.0093
+50671,10.0,3,16.0,2.0,4,2,3,1,14.0,0.0,1.0,0.0,166.94,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0887
+50672,0.0,1,10.0,2.0,3,2,2,1,15.0,5.0,5.0,6.0,136.91,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Divorced,1,0.4821
+50673,0.0,1,,2.0,3,3,2,0,20.0,1.0,1.0,0.0,123.77000000000001,Mobile Phone,Credit Card,Male,Mobile Phone,Married,1,0.3508
+50674,,1,31.0,2.0,4,4,5,1,20.0,0.0,2.0,2.0,123.13,Mobile Phone,Credit Card,Male,Mobile Phone,Single,1,0.4955
+50675,15.0,1,8.0,2.0,3,5,1,0,17.0,,13.0,7.0,276.65,Mobile Phone,Credit Card,Male,Grocery,Divorced,0,0.022
+50676,0.0,1,,2.0,4,4,2,0,15.0,0.0,1.0,0.0,125.96000000000001,Computer,Credit Card,Male,Mobile Phone,Married,1,0.3929
+50677,13.0,3,6.0,2.0,3,3,4,1,14.0,0.0,1.0,0.0,147.28,Computer,UPI,Male,Laptop & Accessory,Single,1,0.0762
+50678,6.0,3,13.0,1.0,3,4,1,0,17.0,1.0,1.0,2.0,143.02,Computer,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0279
+50679,7.0,1,9.0,,4,2,4,0,17.0,1.0,1.0,0.0,129.79,Computer,Debit Card,Male,Mobile Phone,Divorced,0,0.0306
+50680,21.0,1,6.0,2.0,1,2,3,0,22.0,,2.0,1.0,268.85,Computer,Credit Card,Male,Grocery,Single,0,0.0065
+50681,18.0,3,15.0,3.0,4,3,2,0,13.0,0.0,4.0,12.0,155.93,Computer,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0205
+50682,25.0,1,13.0,2.0,3,4,8,0,19.0,3.0,4.0,0.0,204.45,Mobile Phone,Debit Card,Male,Fashion,Single,0,0.0085
+50683,11.0,3,16.0,3.0,4,3,1,1,14.0,2.0,2.0,7.0,187.4,Mobile Phone,E wallet,Male,Fashion,Married,0,0.2095
+50684,2.0,1,,3.0,3,2,5,0,22.0,0.0,1.0,7.0,125.13999999999999,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.0509
+50685,1.0,1,9.0,3.0,3,4,1,0,17.0,0.0,1.0,7.0,176.55,Mobile Phone,Credit Card,Female,Fashion,Married,0,0.3047
+50686,19.0,3,9.0,2.0,3,3,4,0,12.0,,4.0,9.0,274.65,Mobile Phone,E wallet,Male,Grocery,Divorced,0,0.0476
+50687,11.0,3,8.0,2.0,3,4,8,0,16.0,1.0,1.0,0.0,173.51,Mobile Phone,E wallet,Male,Fashion,Single,0,0.2224
+50688,16.0,1,33.0,2.0,3,5,9,0,11.0,0.0,1.0,1.0,208.2,Computer,Debit Card,Female,Fashion,Divorced,0,0.1476
+50689,2.0,1,8.0,2.0,3,2,8,0,11.0,7.0,11.0,,221.69,Computer,Debit Card,Male,Grocery,Married,1,0.0729
+50690,13.0,1,20.0,2.0,4,3,2,0,,4.0,4.0,9.0,296.26,Mobile Phone,Credit Card,Male,Others,Single,0,0.0285
+50691,,1,6.0,3.0,4,4,2,1,11.0,0.0,2.0,2.0,120.69999999999999,Mobile Phone,Cash on Delivery,Female,Mobile Phone,Single,0,0.4516
+50692,12.0,1,15.0,3.0,3,4,21,0,15.0,1.0,1.0,3.0,167.82,Computer,Debit Card,Male,Laptop & Accessory,Single,0,0.0461
+50693,9.0,1,24.0,3.0,3,2,3,0,20.0,1.0,1.0,9.0,177.79,Computer,Debit Card,Male,Laptop & Accessory,Single,0,0.013
+50694,4.0,3,26.0,,1,2,1,0,12.0,1.0,2.0,2.0,127.91,Computer,Debit Card,Male,Mobile Phone,Divorced,0,0.0445
+50695,1.0,1,8.0,3.0,4,4,1,0,17.0,0.0,1.0,4.0,132.01,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.2142
+50696,8.0,3,17.0,2.0,3,2,2,0,11.0,0.0,1.0,2.0,149.68,Computer,E wallet,Male,Laptop & Accessory,Married,0,0.0199
+50697,22.0,3,14.0,2.0,4,4,7,0,17.0,1.0,2.0,,231.2,Mobile Phone,Cash on Delivery,Male,Grocery,Divorced,0,0.0146
+50698,7.0,1,8.0,3.0,3,3,3,0,11.0,1.0,1.0,2.0,140.33,Computer,Debit Card,Male,Laptop & Accessory,Single,0,0.0198
+50699,2.0,1,16.0,3.0,3,4,1,0,14.0,1.0,1.0,1.0,132.91,Computer,Debit Card,Female,Mobile Phone,Married,0,0.1072
+50700,15.0,1,35.0,2.0,5,2,5,0,19.0,1.0,1.0,0.0,142.72,Mobile Phone,Credit Card,Male,Laptop & Accessory,Single,0,0.0545
+50701,2.0,1,14.0,3.0,4,2,2,1,13.0,0.0,1.0,2.0,150.56,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,0,0.0439
+50702,11.0,2,6.0,,1,3,2,0,13.0,1.0,5.0,0.0,128.44,Mobile Phone,UPI,Male,Mobile Phone,Divorced,0,0.0771
+50703,4.0,1,12.0,,4,3,2,1,14.0,1.0,1.0,2.0,127.03,Computer,Debit Card,Male,Mobile Phone,Married,0,0.1912
+50704,,1,14.0,3.0,3,3,2,0,12.0,0.0,1.0,0.0,119.03999999999999,Computer,Credit Card,Male,Mobile Phone,Single,1,0.1803
+50705,0.0,3,15.0,3.0,3,5,1,1,17.0,0.0,1.0,3.0,182.24,Mobile Phone,E wallet,Female,Laptop & Accessory,Single,1,0.5935
+50706,14.0,1,18.0,2.0,3,2,4,1,11.0,1.0,1.0,0.0,147.66,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.184
+50707,0.0,1,,3.0,3,3,2,0,12.0,2.0,2.0,2.0,126.1,Computer,Credit Card,Male,Mobile Phone,Divorced,1,0.3184
+50708,10.0,1,31.0,2.0,4,2,8,0,13.0,0.0,1.0,3.0,157.31,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.023
+50709,0.0,1,,2.0,4,3,2,0,13.0,2.0,2.0,2.0,125.38999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.2505
+50710,7.0,3,15.0,3.0,3,3,2,0,20.0,1.0,1.0,3.0,157.14,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0192
+50711,8.0,2,14.0,3.0,3,3,2,0,17.0,0.0,1.0,4.0,143.23,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Single,0,0.07
+50712,0.0,3,29.0,2.0,4,5,2,0,13.0,0.0,3.0,10.0,173.36,Mobile Phone,Debit Card,Female,Fashion,Divorced,1,0.3902
+50713,13.0,1,15.0,2.0,3,3,10,0,17.0,0.0,,13.0,234.99,Computer,Credit Card,Female,Fashion,Single,0,0.0588
+50714,5.0,3,18.0,2.0,3,5,1,1,12.0,7.0,,14.0,237.57999999999998,Computer,Debit Card,Male,Grocery,Single,1,0.1771
+50715,15.0,3,10.0,2.0,3,5,8,0,13.0,1.0,1.0,5.0,151.55,Mobile Phone,E wallet,Male,Laptop & Accessory,Single,0,0.0422
+50716,,1,6.0,2.0,4,3,7,0,12.0,1.0,1.0,7.0,122.58000000000001,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.0798
+50717,0.0,1,30.0,2.0,3,4,9,0,22.0,1.0,1.0,2.0,135.97,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.6385
+50718,0.0,1,,3.0,3,2,2,1,11.0,1.0,1.0,0.0,125.15,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,1,0.5531
+50719,0.0,1,9.0,2.0,1,2,2,0,22.0,1.0,1.0,7.0,144.2,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.0807
+50720,3.0,3,16.0,3.0,4,3,2,0,18.0,1.0,1.0,4.0,165.78,Mobile Phone,E wallet,Male,Laptop & Accessory,Divorced,0,0.0252
+50721,13.0,1,32.0,3.0,4,2,4,1,13.0,1.0,1.0,0.0,144.22,Computer,Credit Card,Female,Laptop & Accessory,Divorced,0,0.1464
+50722,8.0,1,8.0,2.0,4,4,3,0,18.0,6.0,6.0,4.0,202.74,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.0465
+50723,7.0,1,6.0,3.0,4,5,1,0,20.0,1.0,4.0,9.0,153.43,Computer,Credit Card,Male,Laptop & Accessory,Single,0,0.0211
+50724,8.0,1,,2.0,4,2,2,0,13.0,2.0,2.0,2.0,123.75999999999999,Computer,UPI,Male,Mobile Phone,Divorced,0,0.0434
+50725,6.0,3,15.0,2.0,5,3,9,0,13.0,1.0,1.0,3.0,153.46,Mobile Phone,E wallet,Female,Laptop & Accessory,Single,1,0.0458
+50726,5.0,3,8.0,,3,5,2,0,12.0,0.0,1.0,0.0,128.27,Computer,Debit Card,Female,Mobile Phone,Married,0,0.1361
+50727,29.0,1,10.0,3.0,3,5,5,0,,0.0,4.0,2.0,299.43,Mobile Phone,Cash on Delivery,Female,Others,Married,0,0.0057
+50728,2.0,1,12.0,,3,2,2,0,13.0,0.0,1.0,8.0,131.31,Mobile Phone,Credit Card,Female,Mobile Phone,Divorced,0,0.0195
+50729,0.0,1,,2.0,3,5,2,0,25.0,0.0,1.0,0.0,125.52000000000001,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.5059
+50730,18.0,1,13.0,2.0,3,3,5,1,19.0,1.0,1.0,2.0,144.77,Mobile Phone,Credit Card,Female,Mobile Phone,Divorced,0,0.0624
+50731,10.0,1,6.0,2.0,4,2,2,0,13.0,3.0,3.0,11.0,164.74,Mobile Phone,Debit Card,Female,Laptop & Accessory,Divorced,0,0.0061
+50732,0.0,1,9.0,,4,3,2,0,12.0,0.0,1.0,2.0,130.33,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.153
+50733,7.0,1,16.0,,3,3,2,1,11.0,1.0,1.0,2.0,129.36,Mobile Phone,Debit Card,Male,Mobile Phone,Single,1,0.1085
+50734,26.0,1,13.0,2.0,3,3,4,0,18.0,,4.0,7.0,286.06,Mobile Phone,Credit Card,Female,Others,Married,0,0.005
+50735,,1,21.0,3.0,5,2,1,1,18.0,1.0,1.0,3.0,121.68,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,0,0.2282
+50736,0.0,1,9.0,,4,2,1,1,11.0,0.0,1.0,0.0,128.53,Computer,Debit Card,Male,Mobile Phone,Divorced,1,0.7311
+50737,19.0,3,8.0,3.0,3,5,9,0,23.0,,15.0,9.0,270.48,Mobile Phone,E wallet,Female,Grocery,Divorced,0,0.1332
+50738,,1,23.0,3.0,5,3,3,0,13.0,1.0,1.0,0.0,122.9,Computer,Debit Card,Male,Mobile Phone,Single,0,0.3297
+50739,6.0,2,8.0,2.0,3,3,2,0,13.0,0.0,1.0,4.0,136.0,Mobile Phone,UPI,Male,Mobile Phone,Divorced,0,0.0266
+50740,,1,11.0,3.0,4,5,7,0,17.0,1.0,1.0,0.0,121.07,Computer,Debit Card,Male,Mobile Phone,Married,1,0.2586
+50741,3.0,3,35.0,3.0,3,5,9,0,19.0,1.0,1.0,3.0,141.15,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.1094
+50742,13.0,3,8.0,3.0,3,4,6,0,12.0,1.0,1.0,0.0,143.27,Computer,Credit Card,Male,Laptop & Accessory,Divorced,0,0.1152
+50743,23.0,1,8.0,1.0,3,5,3,0,22.0,,2.0,2.0,278.56,Computer,Credit Card,Female,Grocery,Divorced,0,0.0055
+50744,1.0,1,25.0,3.0,4,5,2,0,12.0,1.0,3.0,3.0,131.96,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.2853
+50745,19.0,1,21.0,2.0,3,4,6,0,11.0,,1.0,3.0,290.81,Mobile Phone,Debit Card,Male,Others,Divorced,0,0.055
+50746,8.0,3,23.0,3.0,3,5,4,1,15.0,1.0,1.0,7.0,189.66,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.1198
+50747,,1,23.0,3.0,3,4,2,0,13.0,0.0,1.0,0.0,122.1,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,1,0.172
+50748,6.0,3,31.0,2.0,3,3,2,0,12.0,0.0,1.0,1.0,145.39,Computer,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0833
+50749,9.0,1,12.0,,5,3,2,0,14.0,0.0,1.0,7.0,127.41,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0383
+50750,3.0,1,13.0,2.0,3,3,2,0,13.0,8.0,8.0,9.0,134.91,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0663
+50751,17.0,1,35.0,2.0,3,2,2,0,25.0,1.0,1.0,17.0,145.41,Mobile Phone,UPI,Male,Laptop & Accessory,Single,0,0.0128
+50752,0.0,3,27.0,,1,2,2,0,17.0,0.0,2.0,2.0,126.78,Mobile Phone,E wallet,Male,Mobile Phone,Single,0,0.3729
+50753,19.0,1,8.0,2.0,3,2,3,0,11.0,1.0,1.0,4.0,173.79,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Married,0,0.0139
+50754,15.0,2,8.0,3.0,1,5,8,0,16.0,0.0,1.0,3.0,162.72,Computer,Credit Card,Male,Laptop & Accessory,Divorced,0,0.0494
+50755,30.0,3,13.0,2.0,1,2,1,1,18.0,0.0,1.0,9.0,152.2,Mobile Phone,E wallet,Male,Laptop & Accessory,Married,0,0.0073
+50756,5.0,1,19.0,,4,4,2,0,20.0,0.0,2.0,2.0,127.43,Computer,UPI,Female,Mobile Phone,Divorced,0,0.0469
+50757,5.0,1,8.0,2.0,3,3,5,1,14.0,1.0,1.0,7.0,149.98,Computer,Debit Card,Female,Laptop & Accessory,Single,0,0.1535
+50758,9.0,1,6.0,3.0,5,5,3,1,21.0,5.0,7.0,7.0,202.52,Mobile Phone,Cash on Delivery,Female,Fashion,Married,0,0.1117
+50759,6.0,1,15.0,,3,2,1,0,13.0,1.0,4.0,10.0,127.81,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.029
+50760,13.0,3,16.0,2.0,4,4,8,0,12.0,1.0,1.0,3.0,168.52,Mobile Phone,Cash on Delivery,Female,Laptop & Accessory,Married,0,0.0831
+50761,0.0,3,16.0,2.0,3,2,1,0,14.0,0.0,1.0,1.0,149.5,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.284
+50762,3.0,1,6.0,3.0,3,4,1,1,21.0,1.0,5.0,7.0,135.79,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.1188
+50763,15.0,1,32.0,2.0,3,5,4,1,17.0,0.0,,0.0,231.91000000000003,Computer,Credit Card,Female,Fashion,Divorced,0,0.1961
+50764,8.0,3,14.0,3.0,4,2,5,1,11.0,2.0,4.0,12.0,203.77,Computer,E wallet,Female,Fashion,Divorced,0,0.1979
+50765,,1,20.0,2.0,3,5,2,1,14.0,2.0,6.0,8.0,122.35,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.4601
+50766,27.0,1,6.0,2.0,3,3,8,0,17.0,1.0,1.0,4.0,205.02,Computer,Debit Card,Female,Fashion,Married,0,0.0122
+50767,,1,8.0,3.0,1,2,2,0,13.0,6.0,7.0,7.0,120.11000000000001,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,0,0.0825
+50768,,1,16.0,3.0,4,4,2,1,25.0,1.0,1.0,0.0,118.59,Computer,Credit Card,Female,Mobile Phone,Single,1,0.6678
+50769,2.0,1,6.0,3.0,3,2,2,0,15.0,0.0,1.0,2.0,137.6,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.0207
+50770,27.0,1,9.0,2.0,3,2,4,0,14.0,,1.0,9.0,277.79,Mobile Phone,Debit Card,Male,Grocery,Divorced,0,0.0032
+50771,4.0,1,17.0,3.0,3,5,2,1,12.0,0.0,1.0,1.0,168.33,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,0,0.1934
+50772,4.0,1,30.0,3.0,4,5,2,0,19.0,0.0,1.0,8.0,168.12,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.024
+50773,30.0,3,9.0,2.0,4,2,6,0,17.0,0.0,1.0,5.0,151.71,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.005
+50774,16.0,1,9.0,3.0,5,2,4,0,,1.0,1.0,7.0,297.4,Mobile Phone,Debit Card,Male,Others,Divorced,0,0.0188
+50775,22.0,1,10.0,2.0,4,3,3,0,13.0,,1.0,0.0,287.11,Mobile Phone,Credit Card,Male,Others,Divorced,0,0.0076
+50776,9.0,1,9.0,2.0,3,4,2,0,12.0,1.0,1.0,7.0,136.92,Computer,Cash on Delivery,Male,Mobile Phone,Divorced,0,0.0569
+50777,21.0,1,,3.0,1,4,6,0,11.0,0.0,1.0,0.0,125.59,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Single,0,0.0904
+50778,0.0,1,,3.0,3,3,2,0,11.0,1.0,1.0,3.0,125.16999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.235
+50779,2.0,1,13.0,2.0,3,2,2,1,11.0,0.0,1.0,0.0,166.23,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.1065
+50780,21.0,1,6.0,3.0,4,2,7,0,12.0,,1.0,0.0,282.65,Mobile Phone,Debit Card,Male,Others,Single,0,0.0457
+50781,2.0,1,6.0,2.0,4,2,4,0,14.0,,1.0,7.0,261.24,Mobile Phone,Debit Card,Female,Grocery,Married,0,0.0233
+50782,7.0,1,,2.0,1,3,1,0,17.0,1.0,1.0,0.0,125.85,Mobile Phone,Cash on Delivery,Female,Mobile Phone,Divorced,0,0.094
+50783,17.0,3,11.0,2.0,3,4,8,0,11.0,,3.0,10.0,282.13,Mobile Phone,E wallet,Male,Others,Divorced,0,0.1681
+50784,6.0,3,16.0,2.0,1,3,1,1,14.0,1.0,1.0,8.0,183.8,Mobile Phone,E wallet,Male,Fashion,Married,0,0.1158
+50785,0.0,1,31.0,,1,2,2,1,12.0,1.0,1.0,1.0,129.94,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.7194
+50786,,1,6.0,2.0,3,3,2,0,22.0,0.0,1.0,1.0,112.22999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.2177
+50787,0.0,3,30.0,3.0,5,2,2,1,14.0,1.0,1.0,0.0,111.18,Computer,Debit Card,Male,Mobile Phone,Single,1,0.8815
+50788,0.0,1,10.0,,3,2,2,1,20.0,0.0,2.0,2.0,128.75,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.4484
+50789,8.0,3,8.0,3.0,5,4,3,1,16.0,,1.0,11.0,288.24,Mobile Phone,E wallet,Female,Others,Single,1,0.1211
+50790,28.0,1,14.0,2.0,4,4,2,1,15.0,3.0,,0.0,235.76999999999998,Computer,Credit Card,Male,Grocery,Married,0,0.0332
+50791,0.0,1,,2.0,4,3,2,0,20.0,2.0,2.0,2.0,126.25,Computer,Debit Card,Female,Mobile Phone,Single,1,0.1658
+50792,19.0,3,10.0,2.0,4,4,3,0,14.0,,1.0,8.0,287.89,Mobile Phone,E wallet,Female,Others,Divorced,0,0.038
+50793,7.0,3,8.0,2.0,3,5,1,1,12.0,1.0,1.0,2.0,145.38,Mobile Phone,E wallet,Female,Laptop & Accessory,Single,0,0.0931
+50794,24.0,3,15.0,2.0,3,4,5,1,,2.0,11.0,10.0,298.47,Computer,Debit Card,Male,Others,Married,0,0.0186
+50795,30.0,1,24.0,3.0,3,2,7,0,12.0,1.0,5.0,4.0,205.12,Mobile Phone,Credit Card,Male,Fashion,Single,0,0.0122
+50796,7.0,1,25.0,2.0,3,4,5,0,13.0,3.0,5.0,10.0,144.44,Computer,Credit Card,Female,Laptop & Accessory,Married,0,0.0446
+50797,,1,6.0,2.0,3,3,1,1,11.0,0.0,1.0,2.0,121.53999999999999,Computer,Credit Card,Male,Mobile Phone,Single,0,0.4022
+50798,17.0,1,10.0,3.0,1,5,2,0,14.0,,14.0,13.0,291.9,Mobile Phone,Debit Card,Male,Others,Married,0,0.0149
+50799,7.0,2,17.0,2.0,4,4,5,0,11.0,0.0,1.0,8.0,144.9,Computer,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0616
+50800,8.0,1,12.0,3.0,3,3,1,1,14.0,1.0,2.0,2.0,135.06,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.1026
+50801,15.0,1,,3.0,1,4,7,1,16.0,0.0,1.0,0.0,123.72,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.3216
+50802,16.0,3,10.0,2.0,4,2,4,0,14.0,10.0,15.0,17.0,202.31,Mobile Phone,E wallet,Female,Fashion,Single,0,0.151
+50803,9.0,1,8.0,2.0,3,4,10,1,11.0,4.0,5.0,12.0,154.1,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.2023
+50804,7.0,1,21.0,3.0,3,2,2,0,11.0,0.0,1.0,5.0,179.78,Mobile Phone,Credit Card,Female,Fashion,Divorced,1,0.0175
+50805,1.0,1,8.0,2.0,4,2,2,1,12.0,2.0,2.0,2.0,138.67,Computer,Debit Card,Male,Mobile Phone,Divorced,0,0.484
+50806,24.0,1,12.0,,4,3,1,0,14.0,7.0,7.0,7.0,128.38,Computer,Credit Card,Female,Mobile Phone,Single,0,0.0103
+50807,3.0,1,15.0,3.0,3,3,8,1,18.0,1.0,1.0,7.0,146.95,Computer,Credit Card,Female,Laptop & Accessory,Single,0,0.2208
+50808,0.0,1,13.0,2.0,3,3,4,1,13.0,1.0,7.0,7.0,133.39,Mobile Phone,Cash on Delivery,Female,Mobile Phone,Married,1,0.7597
+50809,,1,6.0,2.0,3,5,3,0,11.0,0.0,1.0,2.0,120.80000000000001,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Single,0,0.1421
+50810,,1,6.0,2.0,3,4,2,0,18.0,1.0,2.0,1.0,120.96000000000001,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.1427
+50811,5.0,3,14.0,2.0,1,2,2,0,15.0,0.0,1.0,8.0,162.09,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,0,0.0192
+50812,18.0,1,31.0,2.0,3,4,4,0,22.0,,1.0,0.0,280.61,Computer,Credit Card,Female,Others,Single,0,0.0682
+50813,12.0,1,19.0,3.0,4,4,7,1,13.0,,15.0,2.0,271.23,Mobile Phone,Credit Card,Female,Grocery,Married,0,0.3426
+50814,30.0,1,,2.0,3,3,2,0,12.0,2.0,2.0,2.0,123.72,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0107
+50815,0.0,1,13.0,3.0,3,3,2,0,18.0,1.0,1.0,1.0,148.83,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,1,0.1912
+50816,2.0,1,29.0,3.0,3,5,1,0,13.0,0.0,1.0,3.0,139.04,Mobile Phone,Credit Card,Male,Mobile Phone,Single,1,0.0467
+50817,3.0,1,12.0,2.0,4,2,1,0,12.0,5.0,6.0,7.0,146.27,Mobile Phone,Cash on Delivery,Female,Laptop & Accessory,Divorced,0,0.0265
+50818,9.0,1,16.0,3.0,3,3,4,0,12.0,0.0,1.0,7.0,170.94,Mobile Phone,Cash on Delivery,Female,Fashion,Divorced,0,0.0577
+50819,19.0,2,6.0,2.0,3,5,7,0,12.0,3.0,5.0,7.0,134.23,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.0732
+50820,1.0,1,6.0,2.0,5,2,1,0,11.0,7.0,7.0,5.0,166.74,Computer,Debit Card,Female,Laptop & Accessory,Divorced,0,0.36
+50821,23.0,1,34.0,2.0,3,5,5,1,11.0,,1.0,2.0,268.8,Mobile Phone,Debit Card,Female,Grocery,Divorced,0,0.0466
+50822,3.0,3,31.0,2.0,4,4,3,1,12.0,0.0,1.0,0.0,190.94,Mobile Phone,E wallet,Male,Fashion,Single,1,0.5286
+50823,15.0,3,11.0,3.0,3,4,10,1,19.0,5.0,7.0,7.0,184.46,Mobile Phone,Debit Card,Male,Fashion,Single,1,0.3235
+50824,3.0,1,23.0,3.0,3,5,2,1,23.0,0.0,1.0,,219.16000000000003,Mobile Phone,Credit Card,Female,Fashion,Divorced,0,0.1368
+50825,12.0,1,24.0,2.0,3,3,1,0,11.0,0.0,1.0,7.0,145.34,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0128
+50826,4.0,3,8.0,2.0,3,3,2,1,19.0,3.0,9.0,6.0,198.52,Computer,Debit Card,Female,Fashion,Married,0,0.2875
+50827,14.0,3,16.0,2.0,5,4,2,0,13.0,3.0,11.0,9.0,161.51,Computer,Credit Card,Male,Laptop & Accessory,Single,0,0.0651
+50828,,3,6.0,2.0,3,4,2,1,11.0,1.0,2.0,2.0,123.02000000000001,Computer,Debit Card,Female,Mobile Phone,Single,1,0.3444
+50829,7.0,1,,2.0,3,5,5,0,12.0,1.0,1.0,2.0,123.62,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,1,0.0666
+50830,15.0,1,8.0,2.0,3,3,1,1,13.0,,2.0,10.0,278.61,Computer,Debit Card,Male,Grocery,Divorced,0,0.0458
+50831,28.0,1,8.0,2.0,5,3,5,0,14.0,,9.0,11.0,291.87,Mobile Phone,Credit Card,Female,Others,Divorced,0,0.009
+50832,29.0,2,14.0,2.0,3,4,7,0,,1.0,7.0,7.0,297.17,Mobile Phone,Debit Card,Male,Others,Single,0,0.0132
+50833,13.0,1,22.0,3.0,3,3,10,0,16.0,1.0,1.0,0.0,135.44,Computer,Debit Card,Male,Mobile Phone,Married,0,0.1199
+50834,7.0,1,15.0,2.0,3,2,1,0,11.0,1.0,1.0,6.0,185.0,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.0351
+50835,13.0,1,8.0,3.0,3,2,2,0,13.0,3.0,8.0,8.0,146.61,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0096
+50836,14.0,3,6.0,3.0,3,5,1,0,17.0,0.0,1.0,7.0,141.03,Computer,E wallet,Female,Laptop & Accessory,Married,0,0.0253
+50837,8.0,1,10.0,2.0,3,3,2,1,11.0,1.0,1.0,1.0,142.49,Computer,Debit Card,Male,Laptop & Accessory,Single,0,0.1146
+50838,24.0,2,11.0,2.0,3,4,2,1,11.0,1.0,,10.0,240.26,Mobile Phone,Debit Card,Male,Grocery,Married,0,0.0154
+50839,11.0,3,8.0,2.0,3,5,4,0,15.0,0.0,1.0,7.0,168.93,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0286
+50840,7.0,3,21.0,3.0,3,5,2,0,12.0,1.0,9.0,6.0,161.25,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.068
+50841,0.0,1,25.0,3.0,3,2,4,0,11.0,1.0,1.0,2.0,136.69,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.3325
+50842,20.0,1,13.0,2.0,4,5,8,1,14.0,4.0,5.0,9.0,200.08,Mobile Phone,Credit Card,Female,Fashion,Divorced,1,0.1916
+50843,13.0,1,,2.0,3,4,4,0,22.0,1.0,1.0,3.0,123.87,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.0838
+50844,9.0,3,13.0,2.0,1,5,3,0,16.0,5.0,6.0,13.0,146.39,Computer,E wallet,Female,Laptop & Accessory,Divorced,0,0.0528
+50845,21.0,1,10.0,2.0,3,2,2,0,11.0,1.0,1.0,8.0,178.98,Mobile Phone,Debit Card,Male,Fashion,Single,0,0.0197
+50846,0.0,3,,3.0,1,2,9,0,14.0,1.0,1.0,0.0,125.34,Mobile Phone,Credit Card,Female,Mobile Phone,Divorced,0,0.7629
+50847,24.0,1,17.0,2.0,4,4,4,0,16.0,0.0,1.0,,231.42000000000002,Mobile Phone,Cash on Delivery,Female,Grocery,Single,0,0.0105
+50848,,1,6.0,3.0,3,2,2,0,15.0,1.0,1.0,0.0,116.11000000000001,Computer,Debit Card,Female,Mobile Phone,Single,0,0.1566
+50849,8.0,1,6.0,2.0,4,2,1,0,12.0,1.0,1.0,0.0,153.63,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0272
+50850,0.0,3,8.0,2.0,5,2,4,0,20.0,1.0,1.0,0.0,150.71,Computer,Debit Card,Male,Laptop & Accessory,Single,0,0.609
+50851,18.0,3,19.0,2.0,1,3,7,1,17.0,2.0,,8.0,236.95,Mobile Phone,E wallet,Male,Grocery,Single,1,0.1768
+50852,29.0,1,29.0,3.0,3,4,5,1,12.0,11.0,,9.0,234.01999999999998,Mobile Phone,Debit Card,Male,Grocery,Divorced,0,0.0351
+50853,,1,32.0,3.0,4,3,2,0,20.0,1.0,1.0,0.0,120.28999999999999,Computer,Cash on Delivery,Female,Mobile Phone,Married,0,0.536
+50854,13.0,1,8.0,2.0,1,3,6,0,20.0,5.0,11.0,8.0,163.77,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.0214
+50855,7.0,1,35.0,2.0,3,3,5,0,13.0,0.0,7.0,7.0,154.29,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,0,0.0564
+50856,0.0,3,8.0,,4,2,8,0,14.0,0.0,1.0,0.0,127.85,Computer,Debit Card,Female,Mobile Phone,Single,1,0.7105
+50857,0.0,3,24.0,3.0,3,3,1,1,18.0,3.0,3.0,2.0,146.14,Computer,E wallet,Female,Laptop & Accessory,Divorced,1,0.4449
+50858,11.0,1,,2.0,1,3,2,0,11.0,0.0,1.0,3.0,126.1,Computer,Debit Card,Male,Mobile Phone,Married,0,0.024
+50859,7.0,1,8.0,3.0,3,2,2,0,11.0,1.0,4.0,11.0,166.87,Mobile Phone,Cash on Delivery,Female,Laptop & Accessory,Single,0,0.0147
+50860,1.0,3,32.0,2.0,4,5,2,0,11.0,1.0,1.0,4.0,147.24,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.2562
+50861,0.0,1,28.0,3.0,3,3,2,1,15.0,3.0,6.0,7.0,161.79,Mobile Phone,Credit Card,Male,Laptop & Accessory,Divorced,1,0.3464
+50862,12.0,3,27.0,2.0,4,2,4,1,12.0,0.0,1.0,4.0,161.2,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0441
+50863,24.0,3,8.0,2.0,3,4,3,0,11.0,0.0,3.0,2.0,205.96,Computer,E wallet,Male,Fashion,Divorced,0,0.0082
+50864,14.0,1,28.0,3.0,3,2,4,1,14.0,0.0,3.0,3.0,154.67,Computer,Debit Card,Female,Laptop & Accessory,Married,0,0.0337
+50865,10.0,1,10.0,,3,3,8,1,15.0,1.0,1.0,3.0,129.96,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.1759
+50866,6.0,3,11.0,3.0,3,2,7,0,13.0,1.0,1.0,2.0,199.98,Computer,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0448
+50867,5.0,3,8.0,2.0,3,4,1,1,13.0,0.0,1.0,2.0,140.78,Mobile Phone,E wallet,Male,Laptop & Accessory,Divorced,0,0.081
+50868,12.0,1,31.0,3.0,3,3,4,0,21.0,0.0,1.0,5.0,209.2,Computer,Debit Card,Male,Fashion,Divorced,0,0.0424
+50869,0.0,3,24.0,3.0,1,3,3,0,11.0,0.0,1.0,2.0,162.32,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.154
+50870,25.0,1,34.0,2.0,1,3,3,1,11.0,0.0,,2.0,232.47000000000003,Computer,Credit Card,Female,Grocery,Divorced,0,0.0197
+50871,16.0,1,12.0,3.0,4,3,2,1,14.0,1.0,1.0,8.0,140.81,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.0275
+50872,0.0,3,16.0,3.0,4,2,2,1,11.0,2.0,4.0,4.0,157.69,Mobile Phone,E wallet,Female,Laptop & Accessory,Divorced,0,0.4019
+50873,0.0,1,,2.0,3,3,2,1,13.0,3.0,7.0,7.0,123.94,Mobile Phone,Debit Card,Female,Mobile Phone,Single,1,0.7815
+50874,0.0,1,8.0,2.0,4,2,1,0,12.0,0.0,1.0,1.0,139.04,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.2986
+50875,15.0,2,16.0,2.0,3,5,1,0,14.0,,1.0,9.0,267.99,Mobile Phone,UPI,Female,Grocery,Divorced,0,0.0312
+50876,25.0,1,14.0,,3,5,10,0,13.0,1.0,1.0,4.0,129.5,Mobile Phone,UPI,Female,Mobile Phone,Divorced,0,0.0117
+50877,10.0,1,17.0,3.0,3,3,5,0,18.0,0.0,1.0,2.0,136.29,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.0472
+50878,8.0,1,24.0,2.0,3,2,3,0,11.0,0.0,2.0,2.0,193.62,Computer,Debit Card,Male,Fashion,Single,0,0.0232
+50879,0.0,1,6.0,2.0,3,2,5,0,11.0,1.0,1.0,2.0,132.29,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Divorced,0,0.4568
+50880,0.0,1,13.0,3.0,1,5,1,0,12.0,1.0,1.0,7.0,135.78,Mobile Phone,UPI,Male,Mobile Phone,Single,0,0.1769
+50881,2.0,2,23.0,2.0,4,5,2,0,13.0,0.0,1.0,9.0,179.88,Mobile Phone,UPI,Male,Fashion,Single,0,0.0718
+50882,0.0,1,34.0,3.0,4,5,4,0,20.0,0.0,1.0,3.0,142.84,Computer,Debit Card,Male,Laptop & Accessory,Single,1,0.4687
+50883,0.0,1,20.0,2.0,3,2,1,1,12.0,2.0,7.0,7.0,175.53,Computer,UPI,Female,Fashion,Single,1,0.5538
+50884,27.0,1,6.0,2.0,3,2,7,0,19.0,,12.0,7.0,273.28,Mobile Phone,Credit Card,Female,Grocery,Single,0,0.0092
+50885,30.0,1,6.0,3.0,3,5,4,1,,1.0,1.0,5.0,297.01,Mobile Phone,Credit Card,Female,Others,Divorced,0,0.0188
+50886,28.0,1,6.0,2.0,1,2,3,0,13.0,1.0,,0.0,247.32,Mobile Phone,Credit Card,Male,Grocery,Married,0,0.0017
+50887,9.0,3,9.0,2.0,3,4,4,1,16.0,0.0,1.0,1.0,192.78,Mobile Phone,E wallet,Female,Laptop & Accessory,Single,0,0.2167
+50888,,3,6.0,2.0,5,3,2,0,12.0,1.0,1.0,0.0,113.59,Computer,Debit Card,Female,Mobile Phone,Single,1,0.3517
+50889,3.0,3,13.0,3.0,3,5,8,0,14.0,1.0,1.0,2.0,147.79,Mobile Phone,E wallet,Female,Laptop & Accessory,Married,0,0.1176
+50890,4.0,1,14.0,3.0,3,4,4,0,11.0,,1.0,0.0,264.22,Mobile Phone,Debit Card,Female,Grocery,Single,0,0.0802
+50891,7.0,1,6.0,,3,5,6,0,14.0,1.0,1.0,3.0,129.96,Computer,UPI,Male,Mobile Phone,Married,0,0.0601
+50892,,1,14.0,2.0,4,4,2,0,12.0,0.0,1.0,0.0,112.61000000000001,Mobile Phone,Debit Card,Female,Mobile Phone,Single,1,0.2328
+50893,,1,17.0,3.0,3,5,1,0,14.0,1.0,1.0,4.0,120.99000000000001,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.1463
+50894,9.0,1,10.0,2.0,4,2,2,0,16.0,1.0,1.0,8.0,158.1,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0076
+50895,9.0,3,22.0,3.0,4,5,5,0,13.0,1.0,1.0,2.0,156.47,Mobile Phone,E wallet,Female,Laptop & Accessory,Divorced,0,0.0929
+50896,20.0,1,6.0,3.0,3,2,8,0,12.0,1.0,1.0,2.0,134.2,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Divorced,0,0.0307
+50897,0.0,3,15.0,3.0,4,5,4,0,12.0,1.0,2.0,2.0,144.0,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,1,0.5979
+50898,10.0,1,11.0,2.0,1,3,1,0,14.0,1.0,1.0,3.0,135.0,Computer,Cash on Delivery,Male,Mobile Phone,Single,0,0.033
+50899,,1,6.0,2.0,3,5,3,0,22.0,1.0,1.0,0.0,120.66,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,0,0.2893
+50900,20.0,1,8.0,2.0,3,3,4,0,19.0,,5.0,6.0,271.69,Mobile Phone,Credit Card,Female,Grocery,Divorced,0,0.0272
+50901,0.0,3,10.0,2.0,3,3,2,1,12.0,1.0,1.0,3.0,141.62,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.3143
+50903,7.0,1,6.0,2.0,4,4,6,0,17.0,1.0,1.0,2.0,132.94,Mobile Phone,Debit Card,Female,Mobile Phone,Divorced,0,0.0659
+50904,,1,11.0,2.0,1,3,3,1,12.0,1.0,1.0,3.0,121.27000000000001,Mobile Phone,Credit Card,Male,Mobile Phone,Divorced,0,0.2301
+50905,13.0,1,15.0,2.0,3,3,4,0,11.0,1.0,1.0,7.0,139.75,Computer,UPI,Male,Laptop & Accessory,Married,0,0.0167
+50906,4.0,3,14.0,2.0,3,2,2,0,18.0,2.0,9.0,9.0,207.93,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.0662
+50907,9.0,3,15.0,2.0,3,1,5,0,11.0,0.0,4.0,3.0,200.96,Mobile Phone,E wallet,Male,Fashion,Married,1,0.0821
+50908,2.0,1,8.0,2.0,4,5,3,1,23.0,0.0,1.0,0.0,136.46,Computer,Debit Card,Female,Mobile Phone,Single,1,0.356
+50909,0.0,1,6.0,3.0,1,4,2,0,11.0,3.0,4.0,7.0,174.46,Computer,Debit Card,Female,Fashion,Single,1,0.1134
+50910,18.0,1,26.0,3.0,5,5,3,1,18.0,0.0,1.0,7.0,208.51,Mobile Phone,Credit Card,Male,Fashion,Married,0,0.0929
+50911,,2,14.0,3.0,1,4,10,0,18.0,0.0,1.0,2.0,121.09,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.1019
+50912,0.0,1,8.0,3.0,3,1,7,1,13.0,2.0,2.0,2.0,137.22,Computer,Debit Card,Male,Mobile Phone,Divorced,1,0.7148
+50913,18.0,1,35.0,2.0,3,1,5,1,18.0,1.0,1.0,2.0,193.8,Mobile Phone,Cash on Delivery,Male,Fashion,Divorced,0,0.0999
+50914,21.0,3,13.0,3.0,3,5,5,0,11.0,1.0,2.0,2.0,154.86,Mobile Phone,E wallet,Male,Laptop & Accessory,Married,0,0.0241
+50915,0.0,2,15.0,,3,3,2,0,15.0,1.0,2.0,2.0,127.41999999999999,Mobile Phone,Cash on Delivery,Female,Mobile Phone,Divorced,1,0.3
+50916,13.0,1,14.0,2.0,4,4,3,0,11.0,1.0,,8.0,237.57,Computer,Credit Card,Male,Fashion,Married,0,0.0354
+50917,1.0,3,11.0,2.0,3,5,1,0,18.0,1.0,1.0,3.0,184.63,Mobile Phone,Credit Card,Male,Laptop & Accessory,Single,0,0.1811
+50918,17.0,1,11.0,,4,3,4,0,14.0,0.0,1.0,3.0,131.62,Computer,Debit Card,Male,Mobile Phone,Single,0,0.0364
+50919,26.0,1,8.0,2.0,1,4,5,0,12.0,,8.0,8.0,265.98,Mobile Phone,Credit Card,Male,Grocery,Single,0,0.0031
+50920,22.0,1,11.0,3.0,3,3,3,0,14.0,0.0,1.0,2.0,166.51,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Divorced,0,0.0056
+50921,13.0,1,,3.0,3,3,3,0,14.0,0.0,1.0,2.0,123.44999999999999,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.0329
+50922,17.0,1,26.0,2.0,3,4,2,0,13.0,1.0,1.0,3.0,134.2,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.0281
+50923,6.0,3,13.0,2.0,3,5,1,0,14.0,0.0,1.0,3.0,143.73,Computer,Credit Card,Male,Laptop & Accessory,Divorced,0,0.0339
+50924,7.0,3,9.0,2.0,5,5,4,0,18.0,2.0,3.0,12.0,147.59,Mobile Phone,UPI,Male,Laptop & Accessory,Single,0,0.0535
+50925,3.0,3,22.0,3.0,3,3,9,0,15.0,0.0,2.0,2.0,153.01,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0787
+50926,15.0,1,15.0,3.0,3,1,2,0,13.0,4.0,5.0,8.0,136.73,Computer,Credit Card,Female,Mobile Phone,Single,0,0.0229
+50927,17.0,3,6.0,3.0,3,3,8,0,12.0,1.0,1.0,0.0,147.68,Computer,E wallet,Female,Laptop & Accessory,Divorced,0,0.101
+50928,,1,13.0,3.0,3,3,2,0,13.0,0.0,1.0,0.0,112.74000000000001,Computer,Cash on Delivery,Male,Mobile Phone,Married,0,0.5006
+50929,50.0,1,6.0,3.0,1,3,1,0,24.0,1.0,2.0,8.0,149.0,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0021
+50930,22.0,1,13.0,2.0,3,4,4,0,14.0,0.0,1.0,7.0,204.66,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.0056
+50931,7.0,1,21.0,3.0,3,5,8,0,14.0,,6.0,9.0,270.07,Computer,Credit Card,Male,Grocery,Married,0,0.0806
+50932,0.0,3,6.0,,3,3,4,0,15.0,1.0,1.0,2.0,129.09,Computer,Cash on Delivery,Male,Mobile Phone,Divorced,1,0.4538
+50933,0.0,3,19.0,2.0,3,4,6,0,11.0,0.0,1.0,0.0,157.65,Computer,Cash on Delivery,Female,Laptop & Accessory,Single,1,0.7736
+50934,0.0,3,30.0,2.0,4,4,1,1,23.0,2.0,10.0,10.0,145.99,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,1,0.6027
+50935,8.0,3,,3.0,3,3,2,0,13.0,1.0,1.0,0.0,124.03999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Divorced,0,0.222
+50936,0.0,1,15.0,2.0,3,5,3,1,11.0,0.0,1.0,0.0,131.72,Computer,Credit Card,Male,Mobile Phone,Single,1,0.8605
+50937,,3,19.0,3.0,3,4,2,0,13.0,0.0,1.0,0.0,120.33000000000001,Computer,Debit Card,Female,Mobile Phone,Divorced,0,0.5849
+50938,17.0,1,8.0,2.0,3,3,6,1,18.0,0.0,2.0,2.0,202.09,Computer,Credit Card,Male,Fashion,Single,0,0.1358
+50939,2.0,3,25.0,3.0,4,3,2,0,14.0,1.0,1.0,4.0,186.2,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0331
+50940,,2,6.0,2.0,3,3,1,0,21.0,0.0,1.0,3.0,120.63999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.1144
+50941,28.0,1,10.0,1.0,3,3,1,1,16.0,0.0,1.0,2.0,140.35,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.0081
+50942,6.0,1,10.0,2.0,4,4,9,0,11.0,0.0,1.0,2.0,138.38,Mobile Phone,Credit Card,Female,Mobile Phone,Divorced,0,0.0838
+50943,20.0,3,20.0,3.0,3,3,4,1,17.0,1.0,1.0,2.0,145.91,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0321
+50944,0.0,1,,2.0,4,5,8,0,11.0,0.0,1.0,0.0,125.61000000000001,Computer,Credit Card,Male,Mobile Phone,Single,1,0.8324
+50945,,1,6.0,3.0,4,3,2,0,14.0,0.0,1.0,0.0,115.63,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.3681
+50946,1.0,3,13.0,2.0,3,5,1,0,14.0,1.0,1.0,3.0,148.98,Computer,Debit Card,Male,Laptop & Accessory,Single,0,0.2092
+50947,22.0,1,9.0,2.0,4,5,5,0,25.0,1.0,1.0,2.0,147.89,Mobile Phone,Credit Card,Female,Laptop & Accessory,Divorced,0,0.0044
+50948,2.0,1,8.0,3.0,3,4,1,0,13.0,0.0,1.0,2.0,131.8,Computer,Debit Card,Female,Mobile Phone,Divorced,0,0.0492
+50949,1.0,1,35.0,3.0,5,4,2,0,14.0,1.0,1.0,7.0,165.49,Mobile Phone,Debit Card,Male,Laptop & Accessory,Divorced,0,0.2428
+50950,6.0,1,14.0,3.0,3,3,3,1,17.0,0.0,1.0,0.0,163.88,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.1474
+50951,5.0,1,16.0,0.0,3,1,3,0,25.0,0.0,1.0,,212.44,Mobile Phone,Credit Card,Male,Fashion,Single,0,0.0266
+50952,27.0,1,17.0,2.0,3,1,4,0,20.0,1.0,,12.0,260.32,Computer,Credit Card,Female,Grocery,Married,0,0.0038
+50953,0.0,1,,3.0,4,5,7,0,13.0,0.0,1.0,7.0,123.62,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Single,1,0.6051
+50954,17.0,1,34.0,2.0,3,5,4,0,13.0,,14.0,17.0,263.28,Mobile Phone,Debit Card,Male,Grocery,Divorced,0,0.0718
+50955,12.0,1,12.0,2.0,3,4,5,0,18.0,0.0,2.0,2.0,183.76,Mobile Phone,Debit Card,Female,Fashion,Single,0,0.0389
+50956,19.0,3,9.0,2.0,3,4,9,0,12.0,,5.0,1.0,266.06,Mobile Phone,Debit Card,Female,Grocery,Divorced,0,0.056
+50957,8.0,1,22.0,3.0,4,4,2,0,19.0,1.0,3.0,3.0,186.06,Mobile Phone,Debit Card,Female,Fashion,Single,0,0.027
+50958,,1,26.0,3.0,3,3,1,0,14.0,1.0,1.0,2.0,122.72,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0382
+50959,,1,15.0,2.0,3,5,4,0,14.0,1.0,1.0,0.0,120.18,Mobile Phone,Debit Card,Male,Mobile Phone,Single,1,0.5146
+50960,7.0,3,6.0,3.0,4,3,2,1,14.0,7.0,8.0,6.0,170.83,Mobile Phone,Cash on Delivery,Male,Fashion,Divorced,0,0.2031
+50961,0.0,1,9.0,2.0,3,3,2,0,12.0,6.0,7.0,7.0,140.84,Computer,Debit Card,Female,Mobile Phone,Single,1,0.3366
+50962,23.0,1,28.0,2.0,5,1,2,1,13.0,13.0,,9.0,244.11,Computer,Credit Card,Male,Grocery,Single,0,0.0194
+50963,,3,13.0,2.0,3,3,1,1,25.0,0.0,5.0,7.0,123.08000000000001,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Married,0,0.3895
+50964,15.0,1,8.0,3.0,4,4,5,0,14.0,1.0,1.0,0.0,148.41,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.0566
+50965,10.0,1,19.0,2.0,3,1,2,0,17.0,0.0,3.0,7.0,142.85,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.011
+50966,2.0,1,14.0,2.0,5,5,4,0,13.0,0.0,1.0,7.0,197.15,Mobile Phone,UPI,Female,Laptop & Accessory,Married,0,0.0614
+50967,6.0,1,31.0,2.0,4,4,2,0,13.0,0.0,1.0,2.0,143.2,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0203
+50968,,1,34.0,3.0,3,1,5,0,20.0,1.0,1.0,3.0,121.32,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Married,0,0.1006
+50969,15.0,1,8.0,2.0,3,1,3,1,14.0,12.0,13.0,9.0,201.24,Computer,Debit Card,Male,Fashion,Married,0,0.1991
+50970,13.0,3,15.0,2.0,3,5,1,0,12.0,2.0,7.0,1.0,154.73,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0597
+50971,6.0,1,34.0,3.0,3,3,2,1,12.0,1.0,5.0,7.0,152.07,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0983
+50972,13.0,2,12.0,2.0,3,1,2,1,21.0,,7.0,7.0,264.37,Mobile Phone,Credit Card,Male,Grocery,Single,0,0.0422
+50973,,1,27.0,2.0,4,5,1,0,14.0,0.0,1.0,0.0,122.96000000000001,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Married,0,0.4051
+50974,13.0,1,14.0,3.0,3,1,4,1,18.0,2.0,2.0,2.0,140.69,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0188
+50975,18.0,1,6.0,3.0,3,4,2,0,12.0,6.0,7.0,7.0,174.41,Mobile Phone,Cash on Delivery,Male,Fashion,Married,0,0.0509
+50976,8.0,3,,3.0,4,3,1,0,23.0,2.0,4.0,2.0,124.30000000000001,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.0543
+50977,5.0,1,11.0,3.0,4,4,4,0,12.0,1.0,2.0,5.0,158.78,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0203
+50978,9.0,3,,3.0,3,1,4,1,21.0,0.0,1.0,2.0,126.44,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.1439
+50979,21.0,3,22.0,3.0,3,3,9,0,14.0,1.0,7.0,7.0,164.39,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0706
+50980,2.0,1,,3.0,1,3,7,0,18.0,1.0,1.0,0.0,124.50999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.1926
+50981,6.0,3,14.0,2.0,3,5,3,0,13.0,2.0,2.0,2.0,163.92,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0412
+50982,0.0,3,6.0,3.0,4,5,2,0,11.0,3.0,6.0,7.0,197.14,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,1,0.176
+50983,11.0,2,16.0,3.0,3,3,4,0,11.0,0.0,1.0,2.0,160.77,Computer,UPI,Male,Laptop & Accessory,Married,0,0.0271
+50984,8.0,1,,3.0,4,5,2,0,19.0,0.0,1.0,2.0,124.5,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.0676
+50985,3.0,3,35.0,2.0,3,4,4,0,12.0,0.0,1.0,3.0,192.5,Mobile Phone,Cash on Delivery,Male,Fashion,Married,0,0.1138
+50986,,1,8.0,3.0,3,5,2,1,12.0,1.0,1.0,0.0,120.74000000000001,Mobile Phone,Debit Card,Female,Mobile Phone,Married,1,0.6557
+50987,16.0,1,8.0,3.0,4,1,1,0,16.0,1.0,1.0,9.0,201.69,Mobile Phone,Cash on Delivery,Female,Fashion,Married,1,0.0263
+50988,1.0,1,8.0,2.0,3,4,5,0,11.0,0.0,1.0,4.0,148.55,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,1,0.2682
+50989,5.0,1,6.0,3.0,3,5,5,0,14.0,1.0,1.0,2.0,140.87,Computer,Cash on Delivery,Male,Laptop & Accessory,Married,0,0.0709
+50990,21.0,1,,3.0,3,5,9,0,12.0,7.0,7.0,6.0,123.66999999999999,Mobile Phone,UPI,Female,Mobile Phone,Married,0,0.2678
+50991,7.0,1,13.0,,3,1,2,0,13.0,0.0,1.0,0.0,129.72,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.0476
+50992,28.0,3,32.0,2.0,4,1,2,0,,2.0,2.0,13.0,295.86,Mobile Phone,E wallet,Male,Others,Married,0,0.0064
+50993,7.0,1,6.0,2.0,3,1,10,0,17.0,1.0,2.0,1.0,154.84,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0308
+50994,,1,9.0,2.0,3,1,2,0,21.0,1.0,1.0,0.0,120.61000000000001,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.3133
+50995,11.0,3,20.0,3.0,3,4,1,0,11.0,5.0,7.0,7.0,199.24,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.057
+50996,11.0,3,22.0,2.0,3,4,3,0,12.0,0.0,1.0,2.0,141.98,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.0302
+50997,9.0,3,6.0,3.0,3,3,7,0,13.0,1.0,1.0,0.0,168.15,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.0728
+50998,2.0,1,9.0,2.0,3,5,2,1,18.0,0.0,1.0,5.0,147.23,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.1582
+50999,8.0,1,16.0,2.0,3,3,4,1,16.0,1.0,1.0,4.0,161.42,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.0713
+51000,12.0,3,12.0,2.0,1,3,3,0,11.0,4.0,7.0,6.0,182.37,Mobile Phone,Credit Card,Male,Fashion,Married,0,0.0704
+51001,2.0,1,8.0,2.0,3,1,2,0,19.0,0.0,1.0,3.0,188.53,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0129
+51002,23.0,3,5.0,2.0,3,3,5,1,,0.0,1.0,0.0,293.31,Mobile Phone,E wallet,Male,Others,Married,0,0.0235
+51003,,1,16.0,2.0,1,3,3,0,16.0,2.0,2.0,2.0,120.72999999999999,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Married,0,0.0643
+51004,9.0,1,12.0,3.0,1,5,4,1,13.0,1.0,1.0,2.0,155.62,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0623
+51005,15.0,1,15.0,3.0,4,1,9,0,,1.0,1.0,1.0,296.13,Mobile Phone,UPI,Male,Others,Single,0,0.0361
+51006,8.0,1,34.0,2.0,1,3,2,0,17.0,5.0,6.0,8.0,134.07,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0157
+51007,7.0,1,16.0,3.0,4,3,2,0,14.0,2.0,7.0,7.0,150.63,Computer,Cash on Delivery,Male,Laptop & Accessory,Married,0,0.0351
+51008,13.0,3,20.0,2.0,3,5,2,0,15.0,0.0,1.0,2.0,146.39,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0255
+51009,16.0,1,33.0,2.0,1,4,6,0,12.0,1.0,1.0,2.0,148.76,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Married,0,0.0475
+51010,8.0,1,13.0,,4,1,2,0,18.0,1.0,1.0,1.0,126.9,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.077
+51011,19.0,3,6.0,2.0,1,5,2,0,15.0,,1.0,12.0,275.67,Mobile Phone,Debit Card,Male,Grocery,Single,0,0.0378
+51012,0.0,1,,2.0,3,4,2,1,17.0,0.0,1.0,0.0,124.08000000000001,Mobile Phone,Credit Card,Male,Mobile Phone,Married,1,0.808
+51013,0.0,1,32.0,,4,3,2,1,14.0,0.0,1.0,3.0,128.14,Computer,UPI,Female,Mobile Phone,Married,0,0.772
+51014,23.0,1,26.0,2.0,3,3,3,1,15.0,3.0,12.0,,212.45,Computer,Credit Card,Male,Grocery,Married,0,0.0365
+51015,5.0,1,11.0,2.0,1,1,4,0,17.0,1.0,1.0,2.0,133.12,Mobile Phone,UPI,Female,Mobile Phone,Married,0,0.0115
+51016,17.0,1,13.0,2.0,3,1,1,1,14.0,,1.0,10.0,290.49,Mobile Phone,Credit Card,Female,Others,Married,0,0.0556
+51017,,1,13.0,2.0,4,4,2,0,12.0,0.0,1.0,1.0,121.41,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.1382
+51018,18.0,1,11.0,2.0,5,5,2,1,14.0,1.0,1.0,4.0,157.69,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.0415
+51019,18.0,3,32.0,2.0,4,5,2,0,15.0,0.0,4.0,5.0,143.85,Computer,E wallet,Male,Laptop & Accessory,Married,0,0.0345
+51020,4.0,3,8.0,2.0,3,5,8,0,13.0,0.0,1.0,3.0,153.32,Computer,UPI,Male,Laptop & Accessory,Single,0,0.0857
+51021,9.0,1,18.0,3.0,3,3,10,1,12.0,0.0,1.0,1.0,146.63,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.3344
+51022,7.0,1,16.0,2.0,1,1,2,0,13.0,5.0,7.0,2.0,147.24,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0277
+51023,22.0,1,31.0,2.0,3,5,2,0,14.0,0.0,1.0,4.0,132.11,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.0058
+51024,12.0,1,16.0,3.0,3,5,3,0,13.0,4.0,7.0,7.0,153.77,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0388
+51025,0.0,1,25.0,3.0,4,5,2,0,11.0,0.0,1.0,7.0,140.66,Mobile Phone,UPI,Male,Mobile Phone,Married,0,0.2938
+51026,8.0,1,24.0,2.0,1,5,2,0,11.0,0.0,1.0,10.0,152.08,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0135
+51027,1.0,1,33.0,2.0,5,5,1,0,21.0,1.0,1.0,0.0,0.0,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.3843
+51028,0.0,1,11.0,,3,1,2,0,18.0,1.0,2.0,2.0,131.17,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.1353
+51029,,3,9.0,3.0,3,1,2,1,12.0,0.0,1.0,0.0,115.69,Computer,Credit Card,Female,Mobile Phone,Single,1,0.4851
+51030,20.0,2,32.0,3.0,3,3,4,0,,1.0,1.0,0.0,296.58,Mobile Phone,Debit Card,Female,Others,Married,0,0.0609
+51031,12.0,1,9.0,,4,3,1,0,15.0,0.0,1.0,7.0,130.69,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0101
+51032,13.0,1,21.0,3.0,4,3,2,0,13.0,1.0,14.0,12.0,204.35,Mobile Phone,Debit Card,Female,Fashion,Married,0,0.0415
+51033,8.0,1,14.0,2.0,3,3,2,0,12.0,2.0,2.0,9.0,141.48,Computer,Debit Card,Female,Laptop & Accessory,Married,0,0.0202
+51034,10.0,1,25.0,2.0,3,3,4,0,17.0,0.0,1.0,2.0,157.68,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0121
+51035,12.0,1,10.0,2.0,3,3,1,0,13.0,3.0,3.0,8.0,150.42,Computer,Credit Card,Female,Laptop & Accessory,Single,0,0.0139
+51036,18.0,1,8.0,2.0,4,1,2,0,19.0,2.0,3.0,9.0,157.7,Mobile Phone,UPI,Female,Laptop & Accessory,Married,0,0.0085
+51037,11.0,1,8.0,2.0,4,3,4,1,19.0,1.0,1.0,2.0,177.56,Mobile Phone,Credit Card,Female,Fashion,Married,0,0.0588
+51038,0.0,3,16.0,2.0,4,5,10,0,17.0,4.0,6.0,0.0,203.06,Mobile Phone,Credit Card,Male,Fashion,Married,1,0.8859
+51039,10.0,1,16.0,3.0,3,4,2,0,11.0,1.0,7.0,7.0,139.36,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.0268
+51040,13.0,1,22.0,2.0,3,1,7,1,15.0,1.0,3.0,3.0,179.45,Mobile Phone,Debit Card,Female,Fashion,Single,0,0.1711
+51041,17.0,2,6.0,2.0,3,1,5,1,11.0,1.0,1.0,2.0,157.43,Computer,UPI,Male,Laptop & Accessory,Married,0,0.026
+51042,21.0,1,10.0,2.0,4,1,3,0,25.0,2.0,,2.0,252.01999999999998,Computer,Credit Card,Male,Grocery,Married,0,0.016
+51043,0.0,3,21.0,2.0,5,1,7,1,14.0,1.0,2.0,2.0,154.4,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,1,0.838
+51044,0.0,1,8.0,2.0,3,1,2,1,13.0,1.0,1.0,3.0,137.6,Computer,Cash on Delivery,Female,Mobile Phone,Single,0,0.5641
+51045,0.0,1,14.0,2.0,1,3,8,0,17.0,0.0,1.0,2.0,135.17,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.2155
+51046,0.0,1,,2.0,3,1,3,0,13.0,0.0,1.0,2.0,125.80000000000001,Computer,Credit Card,Male,Mobile Phone,Single,0,0.1577
+51047,,1,13.0,3.0,3,5,4,1,14.0,0.0,1.0,3.0,121.66,Mobile Phone,Debit Card,Male,Mobile Phone,Single,1,0.3034
+51048,2.0,3,16.0,2.0,4,3,10,0,11.0,1.0,1.0,4.0,158.69,Mobile Phone,Credit Card,Male,Laptop & Accessory,Single,0,0.0809
+51049,9.0,1,11.0,2.0,3,5,5,0,12.0,1.0,1.0,2.0,180.08,Mobile Phone,Debit Card,Female,Fashion,Married,0,0.0319
+51050,0.0,1,8.0,3.0,1,3,2,0,17.0,0.0,1.0,7.0,152.06,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0996
+51051,12.0,1,18.0,3.0,3,4,5,0,21.0,1.0,1.0,0.0,152.95,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0331
+51052,22.0,1,28.0,3.0,3,4,4,0,16.0,,1.0,2.0,264.13,Mobile Phone,UPI,Female,Grocery,Married,0,0.0069
+51053,23.0,1,23.0,2.0,4,5,6,0,15.0,1.0,,11.0,232.69,Mobile Phone,Debit Card,Female,Fashion,Married,0,0.013
+51054,0.0,3,8.0,,3,3,2,0,19.0,0.0,2.0,2.0,127.83000000000001,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.1881
+51055,7.0,1,9.0,3.0,3,4,2,0,12.0,7.0,7.0,9.0,154.33,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.045
+51056,,1,13.0,3.0,3,4,3,0,11.0,0.0,1.0,3.0,120.13,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.141
+51057,22.0,1,12.0,2.0,4,3,3,1,19.0,1.0,,12.0,239.66000000000003,Mobile Phone,Debit Card,Female,Grocery,Married,0,0.0162
+51058,9.0,1,6.0,2.0,4,3,1,0,15.0,1.0,1.0,2.0,143.74,Computer,Credit Card,Female,Laptop & Accessory,Married,0,0.0152
+51059,9.0,1,9.0,3.0,1,5,7,0,20.0,1.0,1.0,4.0,168.42,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0166
+51060,27.0,1,28.0,3.0,3,3,4,0,25.0,,4.0,7.0,274.26,Mobile Phone,Credit Card,Female,Grocery,Married,0,0.0066
+51061,16.0,1,21.0,3.0,4,3,2,0,24.0,,6.0,11.0,276.03,Mobile Phone,Debit Card,Male,Grocery,Married,0,0.0292
+51062,0.0,3,18.0,2.0,3,1,4,1,24.0,3.0,6.0,7.0,145.81,Computer,UPI,Male,Laptop & Accessory,Single,1,0.6794
+51063,11.0,1,6.0,2.0,3,1,8,0,15.0,2.0,2.0,9.0,147.35,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0296
+51064,2.0,3,11.0,2.0,4,4,2,1,13.0,0.0,1.0,9.0,141.87,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0914
+51065,6.0,3,8.0,3.0,3,1,2,0,14.0,1.0,1.0,4.0,155.05,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0171
+51066,5.0,1,8.0,2.0,3,4,1,0,13.0,0.0,1.0,6.0,154.7,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0175
+51067,4.0,3,11.0,3.0,3,1,2,0,11.0,0.0,1.0,2.0,154.76,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0201
+51068,22.0,1,,3.0,3,5,5,1,16.0,1.0,2.0,2.0,125.87,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.035
+51069,11.0,1,,2.0,4,4,2,0,22.0,1.0,3.0,3.0,124.4,Computer,Credit Card,Female,Mobile Phone,Single,0,0.0611
+51070,20.0,3,8.0,2.0,1,4,7,0,14.0,0.0,,2.0,259.72,Mobile Phone,Debit Card,Female,Grocery,Married,0,0.0475
+51071,22.0,1,6.0,2.0,3,3,5,0,14.0,1.0,,0.0,253.79000000000002,Mobile Phone,Debit Card,Male,Grocery,Single,0,0.0062
+51072,14.0,3,29.0,3.0,3,3,4,1,16.0,0.0,1.0,2.0,170.82,Mobile Phone,Debit Card,Male,Fashion,Single,0,0.1474
+51073,0.0,3,15.0,,3,5,2,0,11.0,0.0,1.0,2.0,127.28,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.4812
+51074,6.0,3,22.0,2.0,3,1,2,1,25.0,0.0,1.0,2.0,153.68,Computer,Debit Card,Female,Laptop & Accessory,Married,0,0.0663
+51075,9.0,1,32.0,3.0,3,3,7,0,14.0,1.0,1.0,2.0,153.47,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.031
+51076,17.0,2,6.0,2.0,3,1,5,1,18.0,2.0,2.0,2.0,131.95,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.1075
+51077,0.0,1,14.0,3.0,4,3,2,1,11.0,1.0,1.0,2.0,139.89,Mobile Phone,Credit Card,Male,Mobile Phone,Single,1,0.6102
+51078,11.0,1,10.0,2.0,3,3,8,0,19.0,0.0,1.0,0.0,133.06,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.0851
+51079,26.0,1,30.0,2.0,1,1,4,0,15.0,0.0,1.0,2.0,170.05,Mobile Phone,Credit Card,Male,Fashion,Married,0,0.0022
+51080,11.0,3,,3.0,3,3,3,1,11.0,4.0,7.0,7.0,126.55000000000001,Computer,Credit Card,Female,Mobile Phone,Married,1,0.2351
+51081,,1,8.0,3.0,3,4,2,0,12.0,1.0,1.0,0.0,113.93,Mobile Phone,Debit Card,Male,Mobile Phone,Single,1,0.2265
+51082,0.0,1,,3.0,3,1,2,0,20.0,5.0,5.0,7.0,125.69999999999999,Computer,Credit Card,Male,Mobile Phone,Single,0,0.3828
+51083,28.0,1,28.0,3.0,4,4,6,0,12.0,1.0,1.0,2.0,135.37,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Married,0,0.0107
+51084,7.0,1,11.0,2.0,4,1,2,0,14.0,4.0,4.0,13.0,139.86,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.011
+51085,30.0,1,6.0,3.0,5,1,4,0,20.0,0.0,1.0,0.0,208.82999999999998,Mobile Phone,Credit Card,Male,Fashion,Married,0,0.0055
+51086,,1,27.0,3.0,1,4,2,0,18.0,2.0,2.0,13.0,120.28,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.1376
+51087,10.0,3,6.0,2.0,5,1,2,0,14.0,0.0,1.0,3.0,195.25,Computer,Credit Card,Male,Laptop & Accessory,Married,0,0.02
+51088,7.0,1,25.0,,4,1,2,0,12.0,3.0,8.0,7.0,129.29,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.0335
+51089,,3,13.0,2.0,3,1,2,1,21.0,1.0,1.0,2.0,122.75,Mobile Phone,Debit Card,Male,Mobile Phone,Married,1,0.1981
+51090,17.0,1,8.0,3.0,1,1,2,1,19.0,6.0,6.0,7.0,178.79,Mobile Phone,Debit Card,Female,Fashion,Married,0,0.0402
+51091,8.0,1,8.0,3.0,4,1,1,1,14.0,1.0,1.0,4.0,149.3,Computer,Credit Card,Male,Mobile Phone,Single,0,0.072
+51092,16.0,3,8.0,3.0,3,1,2,1,17.0,0.0,8.0,8.0,178.47,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0604
+51093,0.0,1,15.0,3.0,1,3,2,0,16.0,0.0,1.0,4.0,144.01,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.157
+51094,14.0,3,12.0,2.0,3,3,2,0,12.0,6.0,8.0,7.0,192.41,Mobile Phone,E wallet,Male,Fashion,Single,0,0.0809
+51095,2.0,1,15.0,,3,3,10,0,17.0,1.0,1.0,2.0,129.74,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.0885
+51096,9.0,3,8.0,2.0,3,1,4,0,15.0,3.0,6.0,7.0,145.02,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.0117
+51097,18.0,1,6.0,3.0,4,3,4,0,23.0,3.0,14.0,4.0,207.48000000000002,Computer,Debit Card,Male,Fashion,Married,0,0.0392
+51098,,2,28.0,2.0,5,3,2,0,11.0,0.0,1.0,0.0,115.55000000000001,Mobile Phone,UPI,Male,Mobile Phone,Married,1,0.3513
+51099,10.0,3,15.0,2.0,5,3,8,0,11.0,1.0,14.0,,229.36,Computer,Debit Card,Male,Grocery,Married,1,0.1757
+51100,,1,23.0,3.0,5,3,2,0,15.0,0.0,1.0,2.0,123.05000000000001,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.1244
+51101,18.0,1,34.0,2.0,4,4,2,0,11.0,,8.0,6.0,267.04,Mobile Phone,Cash on Delivery,Female,Grocery,Single,0,0.0425
+51102,5.0,1,16.0,2.0,3,3,7,0,13.0,0.0,1.0,3.0,134.33,Computer,Debit Card,Male,Mobile Phone,Married,0,0.088
+51103,4.0,1,8.0,3.0,3,3,2,0,14.0,0.0,1.0,3.0,134.77,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0199
+51104,14.0,2,10.0,2.0,5,4,7,0,19.0,0.0,1.0,2.0,164.3,Computer,UPI,Male,Laptop & Accessory,Married,0,0.0711
+51105,13.0,1,14.0,3.0,3,5,3,1,16.0,0.0,1.0,0.0,165.16,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0788
+51107,19.0,1,19.0,2.0,3,4,7,0,14.0,1.0,1.0,9.0,155.62,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0398
+51108,8.0,1,33.0,2.0,3,3,3,0,16.0,0.0,1.0,7.0,168.83,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0257
+51109,3.0,1,22.0,,3,1,2,0,12.0,0.0,1.0,8.0,128.62,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0226
+51110,20.0,3,8.0,2.0,3,4,8,0,11.0,0.0,1.0,0.0,149.78,Computer,E wallet,Male,Laptop & Accessory,Married,0,0.051
+51111,19.0,3,8.0,3.0,3,1,5,1,12.0,0.0,1.0,3.0,203.68,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.1382
+51112,0.0,3,19.0,3.0,4,5,6,1,13.0,2.0,2.0,2.0,161.34,Mobile Phone,E wallet,Male,Laptop & Accessory,Married,1,0.8536
+51113,0.0,3,6.0,2.0,5,4,7,0,15.0,0.0,1.0,0.0,167.35,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,1,0.6325
+51114,0.0,1,10.0,2.0,3,4,2,0,13.0,1.0,1.0,2.0,132.95,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.1548
+51115,4.0,1,30.0,1.0,3,1,3,0,20.0,1.0,1.0,4.0,152.38,Computer,Cash on Delivery,Female,Laptop & Accessory,Single,0,0.0284
+51116,12.0,1,6.0,3.0,3,1,2,1,15.0,3.0,5.0,8.0,164.72,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0249
+51117,5.0,3,25.0,3.0,5,3,4,0,13.0,1.0,1.0,2.0,196.1,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.1119
+51118,13.0,3,13.0,2.0,3,4,2,0,,1.0,12.0,8.0,298.33,Mobile Phone,Credit Card,Male,Others,Single,0,0.08
+51119,18.0,2,10.0,2.0,5,3,5,0,21.0,1.0,1.0,3.0,197.56,Mobile Phone,Debit Card,Female,Fashion,Married,0,0.0476
+51120,3.0,1,8.0,3.0,4,5,1,0,16.0,0.0,1.0,7.0,149.68,Computer,Cash on Delivery,Female,Mobile Phone,Single,0,0.0713
+51121,,2,16.0,2.0,3,1,1,0,14.0,1.0,2.0,1.0,121.44999999999999,Computer,Credit Card,Male,Mobile Phone,Married,0,0.2152
+51122,,2,14.0,3.0,4,1,7,0,11.0,1.0,1.0,2.0,121.80000000000001,Computer,UPI,Female,Mobile Phone,Married,1,0.1259
+51123,4.0,3,11.0,2.0,3,3,2,0,19.0,0.0,1.0,2.0,183.46,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Married,0,0.0361
+51124,0.0,1,14.0,3.0,3,1,2,0,11.0,1.0,1.0,4.0,134.45,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.1429
+51125,0.0,3,15.0,,5,4,2,0,13.0,1.0,2.0,2.0,127.6,Mobile Phone,E wallet,Female,Mobile Phone,Single,1,0.5196
+51126,2.0,1,6.0,3.0,1,3,9,1,12.0,0.0,1.0,2.0,162.94,Computer,Debit Card,Male,Laptop & Accessory,Single,0,0.1474
+51127,3.0,3,21.0,3.0,4,5,3,0,11.0,0.0,1.0,7.0,171.4,Mobile Phone,E wallet,Male,Fashion,Married,0,0.1875
+51128,7.0,1,8.0,,1,1,1,1,14.0,0.0,1.0,2.0,129.32,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.0398
+51129,6.0,3,8.0,3.0,3,4,9,0,15.0,0.0,1.0,7.0,151.47,Computer,E wallet,Female,Laptop & Accessory,Single,0,0.0933
+51130,22.0,3,17.0,3.0,3,1,4,0,12.0,0.0,1.0,4.0,145.07,Mobile Phone,E wallet,Female,Laptop & Accessory,Single,0,0.0044
+51131,0.0,3,22.0,3.0,3,5,3,1,20.0,0.0,1.0,0.0,185.64,Mobile Phone,Debit Card,Female,Fashion,Single,1,0.8114
+51132,11.0,1,,3.0,4,4,5,0,14.0,0.0,1.0,5.0,124.68,Computer,Credit Card,Female,Mobile Phone,Married,0,0.0339
+51133,0.0,3,22.0,3.0,3,3,3,0,13.0,1.0,1.0,0.0,181.61,Mobile Phone,E wallet,Male,Fashion,Married,1,0.5773
+51134,,1,10.0,3.0,4,5,2,0,13.0,0.0,1.0,0.0,121.09,Mobile Phone,Cash on Delivery,Female,Mobile Phone,Married,0,0.2859
+51135,0.0,1,22.0,2.0,1,3,4,0,16.0,1.0,1.0,7.0,152.94,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.1495
+51136,5.0,1,11.0,,3,4,3,0,14.0,1.0,1.0,7.0,127.18,Computer,Cash on Delivery,Male,Mobile Phone,Single,0,0.0644
+51137,11.0,1,24.0,2.0,5,1,4,1,16.0,0.0,1.0,0.0,158.11,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0648
+51138,6.0,1,,2.0,4,3,10,1,16.0,1.0,1.0,0.0,124.37,Computer,Cash on Delivery,Male,Mobile Phone,Married,1,0.654
+51139,15.0,1,18.0,,3,4,9,0,22.0,1.0,1.0,4.0,127.66,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.0574
+51140,28.0,1,8.0,2.0,4,5,9,0,12.0,,1.0,0.0,290.38,Mobile Phone,Credit Card,Male,Others,Married,0,0.0117
+51141,6.0,1,10.0,,3,4,6,0,15.0,0.0,1.0,7.0,130.55,Computer,Cash on Delivery,Male,Laptop & Accessory,Married,0,0.0772
+51142,,1,15.0,3.0,3,5,2,0,20.0,1.0,1.0,4.0,122.88999999999999,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.1271
+51143,7.0,3,16.0,2.0,3,3,2,1,14.0,1.0,1.0,7.0,140.01,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0889
+51144,26.0,1,6.0,2.0,4,3,5,1,20.0,0.0,1.0,,229.64999999999998,Computer,Credit Card,Female,Grocery,Married,0,0.0152
+51145,16.0,2,8.0,3.0,3,1,1,0,13.0,0.0,1.0,8.0,135.39,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.028
+51146,7.0,3,9.0,2.0,5,1,6,0,12.0,1.0,2.0,2.0,160.29,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.0404
+51147,0.0,3,13.0,,3,4,2,0,13.0,1.0,1.0,0.0,126.78999999999999,Mobile Phone,E wallet,Male,Mobile Phone,Single,1,0.638
+51148,11.0,1,12.0,2.0,4,3,2,0,11.0,0.0,1.0,4.0,137.02,Mobile Phone,UPI,Female,Mobile Phone,Married,0,0.022
+51149,0.0,1,,3.0,3,5,2,1,17.0,0.0,1.0,0.0,123.97999999999999,Mobile Phone,Credit Card,Female,Mobile Phone,Married,1,0.7785
+51150,4.0,3,35.0,3.0,4,1,2,0,14.0,2.0,5.0,7.0,154.68,Mobile Phone,E wallet,Female,Laptop & Accessory,Married,0,0.0376
+51151,24.0,1,9.0,2.0,3,3,3,0,11.0,2.0,2.0,,231.16000000000003,Mobile Phone,Cash on Delivery,Female,Fashion,Married,0,0.0068
+51152,10.0,3,15.0,2.0,4,4,2,0,14.0,0.0,1.0,3.0,141.89,Mobile Phone,E wallet,Male,Laptop & Accessory,Married,0,0.0297
+51153,19.0,1,8.0,2.0,3,1,8,1,,1.0,2.0,2.0,293.28,Mobile Phone,Credit Card,Male,Others,Married,0,0.0578
+51154,9.0,1,16.0,2.0,3,5,8,1,13.0,1.0,5.0,7.0,183.21,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.2875
+51155,7.0,1,,2.0,3,4,2,1,12.0,1.0,2.0,3.0,123.41999999999999,Computer,Credit Card,Male,Mobile Phone,Married,1,0.2271
+51156,10.0,2,14.0,2.0,3,4,3,0,13.0,4.0,4.0,7.0,140.71,Mobile Phone,UPI,Male,Laptop & Accessory,Married,0,0.028
+51157,0.0,3,33.0,2.0,3,1,2,1,18.0,0.0,7.0,7.0,158.13,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,1,0.4569
+51158,6.0,1,14.0,,1,5,7,0,19.0,6.0,7.0,6.0,131.43,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0576
+51159,,1,6.0,2.0,3,1,2,0,11.0,0.0,1.0,3.0,120.44,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.1191
+51160,12.0,1,16.0,3.0,3,3,8,0,21.0,2.0,,2.0,234.64,Mobile Phone,Credit Card,Male,Fashion,Single,0,0.0407
+51161,19.0,3,32.0,3.0,4,4,9,0,15.0,2.0,2.0,2.0,179.91,Computer,Debit Card,Male,Laptop & Accessory,Single,0,0.063
+51162,13.0,1,8.0,2.0,3,5,5,0,17.0,1.0,1.0,2.0,133.77,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.0276
+51163,15.0,1,19.0,3.0,1,5,6,0,18.0,1.0,1.0,0.0,155.38,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0338
+51164,8.0,1,8.0,2.0,3,1,3,0,14.0,0.0,1.0,7.0,157.62,Computer,Credit Card,Male,Laptop & Accessory,Married,0,0.0093
+51165,11.0,2,,3.0,3,4,6,0,13.0,3.0,3.0,8.0,125.91999999999999,Computer,UPI,Male,Mobile Phone,Married,0,0.0821
+51166,0.0,1,15.0,3.0,3,5,5,0,17.0,0.0,1.0,7.0,153.46,Computer,Debit Card,Male,Laptop & Accessory,Married,1,0.4101
+51167,0.0,1,16.0,2.0,3,5,2,0,15.0,0.0,1.0,8.0,142.13,Mobile Phone,Credit Card,Male,Laptop & Accessory,Single,1,0.1653
+51168,12.0,3,26.0,2.0,3,1,3,0,18.0,1.0,2.0,2.0,141.27,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0244
+51169,16.0,1,,2.0,3,3,5,0,13.0,0.0,1.0,2.0,124.38,Computer,Debit Card,Male,Mobile Phone,Single,0,0.0804
+51170,14.0,1,11.0,2.0,1,4,4,0,12.0,1.0,1.0,2.0,168.7,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0132
+51171,14.0,3,10.0,2.0,3,3,1,1,13.0,0.0,13.0,5.0,204.47,Mobile Phone,E wallet,Female,Fashion,Married,0,0.2174
+51172,3.0,1,16.0,3.0,3,3,10,0,14.0,0.0,1.0,2.0,196.67,Mobile Phone,Credit Card,Female,Fashion,Single,0,0.0581
+51173,,2,26.0,3.0,3,4,1,1,11.0,0.0,1.0,4.0,121.47999999999999,Mobile Phone,Credit Card,Female,Mobile Phone,Married,1,0.4498
+51174,9.0,1,27.0,3.0,3,4,5,0,22.0,1.0,3.0,7.0,189.26,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,1,0.0318
+51175,13.0,1,6.0,2.0,3,1,5,0,17.0,0.0,1.0,3.0,165.13,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0159
+51176,7.0,3,14.0,3.0,1,3,2,0,21.0,0.0,4.0,8.0,167.99,Mobile Phone,Cash on Delivery,Male,Laptop & Accessory,Married,0,0.0313
+51177,30.0,3,8.0,2.0,3,4,5,0,22.0,10.0,14.0,14.0,0.0,Computer,Credit Card,Male,Grocery,Married,0,0.0343
+51178,8.0,1,29.0,,5,3,1,0,16.0,1.0,1.0,3.0,127.05000000000001,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.0511
+51179,20.0,1,10.0,3.0,4,4,9,1,12.0,2.0,14.0,10.0,203.33,Mobile Phone,Debit Card,Female,Fashion,Married,0,0.2159
+51180,13.0,1,18.0,2.0,3,5,3,0,12.0,7.0,7.0,7.0,144.48,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0574
+51181,27.0,1,13.0,3.0,3,1,5,0,15.0,1.0,1.0,7.0,168.54,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.0043
+51182,4.0,3,13.0,3.0,3,5,3,0,14.0,2.0,2.0,2.0,196.37,Computer,E wallet,Female,Fashion,Married,0,0.1482
+51183,1.0,1,6.0,3.0,3,5,2,0,25.0,1.0,1.0,2.0,135.91,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.216
+51184,11.0,3,8.0,3.0,5,1,3,1,20.0,0.0,1.0,3.0,154.05,Mobile Phone,E wallet,Female,Laptop & Accessory,Married,0,0.0357
+51185,0.0,3,16.0,2.0,3,1,2,0,13.0,0.0,1.0,2.0,146.84,Mobile Phone,Credit Card,Male,Laptop & Accessory,Single,0,0.1116
+51186,30.0,1,21.0,2.0,3,3,3,1,14.0,1.0,,2.0,257.87,Computer,Debit Card,Male,Grocery,Married,0,0.0182
+51187,,1,20.0,2.0,3,3,2,0,16.0,1.0,1.0,0.0,115.13999999999999,Computer,Credit Card,Female,Mobile Phone,Single,0,0.3536
+51188,0.0,2,24.0,,1,5,1,0,17.0,1.0,1.0,0.0,129.56,Mobile Phone,UPI,Male,Mobile Phone,Married,1,0.3868
+51189,0.0,2,,2.0,4,5,5,1,15.0,1.0,2.0,0.0,123.35,Mobile Phone,UPI,Male,Mobile Phone,Married,1,0.9355
+51190,18.0,3,8.0,3.0,3,3,5,0,22.0,3.0,5.0,7.0,151.54,Computer,Debit Card,Female,Laptop & Accessory,Married,0,0.04
+51191,9.0,1,8.0,3.0,3,4,5,1,22.0,0.0,1.0,0.0,169.62,Mobile Phone,UPI,Female,Laptop & Accessory,Married,0,0.1644
+51192,16.0,3,8.0,3.0,3,1,2,0,20.0,5.0,7.0,7.0,156.75,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.02
+51193,0.0,1,,2.0,3,1,1,1,14.0,1.0,1.0,2.0,123.78999999999999,Computer,Debit Card,Female,Mobile Phone,Single,0,0.5601
+51194,2.0,1,26.0,2.0,3,1,2,0,13.0,1.0,3.0,10.0,138.12,Computer,Credit Card,Male,Mobile Phone,Married,0,0.0249
+51195,5.0,3,16.0,3.0,3,1,9,0,13.0,1.0,1.0,0.0,146.48,Computer,E wallet,Male,Laptop & Accessory,Single,0,0.1208
+51196,15.0,1,16.0,,3,3,4,0,22.0,1.0,3.0,3.0,129.36,Computer,Cash on Delivery,Male,Mobile Phone,Married,0,0.0333
+51197,,1,15.0,3.0,3,3,5,0,12.0,1.0,2.0,0.0,121.05000000000001,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.2643
+51198,19.0,1,8.0,2.0,3,1,4,0,14.0,1.0,4.0,7.0,185.78,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.0365
+51199,1.0,2,6.0,,3,1,2,0,15.0,0.0,2.0,2.0,127.06,Computer,Debit Card,Male,Mobile Phone,Married,0,0.2169
+51200,2.0,1,35.0,3.0,5,3,9,0,17.0,1.0,1.0,6.0,163.84,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0817
+51201,15.0,1,14.0,2.0,3,3,5,0,13.0,1.0,1.0,0.0,139.68,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.0731
+51202,0.0,3,8.0,2.0,4,4,8,1,12.0,2.0,2.0,2.0,199.07,Mobile Phone,E wallet,Male,Laptop & Accessory,Single,1,0.7823
+51203,19.0,3,9.0,2.0,1,5,3,0,12.0,1.0,,8.0,232.25,Mobile Phone,Cash on Delivery,Female,Grocery,Married,0,0.0216
+51204,0.0,3,29.0,2.0,4,3,2,0,21.0,4.0,5.0,8.0,135.4,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.5295
+51205,2.0,2,12.0,,4,4,2,0,11.0,1.0,1.0,0.0,128.04,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.1009
+51206,16.0,1,12.0,2.0,4,3,8,0,,3.0,6.0,14.0,293.92,Mobile Phone,Credit Card,Female,Others,Married,0,0.0492
+51207,21.0,1,16.0,3.0,4,4,5,0,,3.0,12.0,9.0,296.65,Mobile Phone,Debit Card,Male,Others,Married,0,0.0572
+51208,0.0,1,,3.0,4,1,2,1,24.0,1.0,1.0,0.0,124.38999999999999,Computer,Debit Card,Male,Mobile Phone,Single,1,0.769
+51209,9.0,3,16.0,3.0,3,4,6,0,21.0,0.0,1.0,7.0,173.14,Mobile Phone,Debit Card,Female,Fashion,Married,1,0.0591
+51210,0.0,1,21.0,3.0,4,5,1,0,19.0,7.0,7.0,3.0,147.74,Computer,Debit Card,Female,Mobile Phone,Married,0,0.5912
+51211,12.0,1,25.0,2.0,3,1,9,0,14.0,1.0,2.0,2.0,139.02,Mobile Phone,UPI,Male,Laptop & Accessory,Married,0,0.0191
+51212,28.0,1,8.0,,4,1,9,0,20.0,0.0,1.0,4.0,126.62,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Married,0,0.0076
+51213,1.0,3,9.0,,3,4,2,0,19.0,1.0,1.0,0.0,128.56,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.4517
+51214,0.0,3,15.0,2.0,3,1,2,0,13.0,0.0,1.0,0.0,110.81,Mobile Phone,Credit Card,Male,Mobile Phone,Single,1,0.456
+51215,0.0,1,,3.0,3,4,2,1,23.0,1.0,1.0,0.0,124.72,Mobile Phone,Debit Card,Male,Mobile Phone,Single,1,0.8272
+51216,9.0,3,16.0,3.0,4,3,2,1,13.0,1.0,1.0,7.0,156.73,Mobile Phone,Cash on Delivery,Female,Laptop & Accessory,Married,0,0.0539
+51217,4.0,1,26.0,2.0,3,3,2,0,11.0,0.0,1.0,2.0,141.97,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0234
+51218,7.0,3,10.0,3.0,3,1,3,1,13.0,0.0,1.0,0.0,197.13,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.2014
+51219,,1,13.0,2.0,3,5,4,0,14.0,0.0,1.0,2.0,120.62,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.147
+51220,10.0,1,13.0,3.0,3,5,6,1,22.0,0.0,1.0,4.0,142.84,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0944
+51221,8.0,1,22.0,2.0,4,4,1,1,11.0,1.0,1.0,2.0,147.88,Mobile Phone,UPI,Female,Laptop & Accessory,Married,0,0.062
+51222,18.0,1,31.0,3.0,4,1,1,0,13.0,0.0,3.0,8.0,159.06,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.014
+51223,9.0,2,8.0,3.0,4,1,2,0,21.0,1.0,1.0,8.0,138.86,Computer,UPI,Male,Laptop & Accessory,Single,0,0.0116
+51224,13.0,1,6.0,3.0,3,5,3,0,11.0,,11.0,16.0,268.23,Mobile Phone,Debit Card,Male,Grocery,Married,0,0.0226
+51225,0.0,1,6.0,,4,3,2,1,13.0,0.0,1.0,0.0,129.33,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.8133
+51226,0.0,3,8.0,2.0,1,3,1,0,14.0,0.0,1.0,7.0,165.0,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.133
+51227,21.0,1,28.0,2.0,3,1,4,0,11.0,,4.0,7.0,271.74,Computer,Credit Card,Female,Grocery,Married,0,0.0146
+51228,17.0,1,6.0,3.0,1,5,3,0,15.0,2.0,2.0,2.0,150.33,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0062
+51229,,1,22.0,2.0,5,5,2,1,23.0,3.0,3.0,0.0,123.07,Computer,Cash on Delivery,Male,Mobile Phone,Married,1,0.6799
+51230,19.0,1,,3.0,3,1,2,0,16.0,0.0,1.0,0.0,125.87,Mobile Phone,Debit Card,Male,Mobile Phone,Single,1,0.0093
+51231,9.0,3,23.0,2.0,4,4,3,0,16.0,1.0,1.0,3.0,155.07,Mobile Phone,E wallet,Male,Laptop & Accessory,Married,0,0.0563
+51232,14.0,3,14.0,2.0,3,4,6,0,21.0,1.0,1.0,4.0,143.93,Mobile Phone,E wallet,Female,Laptop & Accessory,Married,0,0.0513
+51233,15.0,1,12.0,2.0,3,5,10,0,13.0,3.0,,7.0,233.48000000000002,Mobile Phone,Credit Card,Male,Fashion,Married,0,0.0599
+51234,4.0,3,16.0,2.0,3,1,3,1,11.0,0.0,1.0,4.0,165.83,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.0486
+51235,7.0,3,9.0,3.0,4,1,4,1,12.0,0.0,1.0,1.0,181.03,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.1298
+51236,4.0,1,10.0,3.0,1,3,9,0,12.0,2.0,2.0,2.0,139.78,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.0437
+51237,0.0,1,,3.0,1,1,1,0,18.0,2.0,7.0,7.0,125.44,Computer,UPI,Male,Mobile Phone,Married,0,0.2049
+51238,18.0,1,6.0,2.0,3,3,5,0,12.0,1.0,1.0,3.0,153.99,Computer,Credit Card,Male,Laptop & Accessory,Single,0,0.0258
+51239,6.0,3,16.0,2.0,3,3,2,0,14.0,0.0,1.0,9.0,154.87,Mobile Phone,E wallet,Male,Laptop & Accessory,Single,0,0.0288
+51240,1.0,3,6.0,2.0,4,1,2,1,12.0,0.0,1.0,7.0,168.34,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.342
+51241,0.0,3,30.0,2.0,1,5,2,0,17.0,1.0,1.0,0.0,110.91,Computer,Cash on Delivery,Male,Mobile Phone,Single,1,0.7156
+51242,12.0,3,27.0,2.0,5,3,7,0,19.0,0.0,1.0,2.0,157.36,Computer,Debit Card,Female,Laptop & Accessory,Married,0,0.0648
+51243,,1,8.0,2.0,3,4,2,0,11.0,1.0,1.0,2.0,122.25999999999999,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Married,0,0.12
+51244,7.0,1,28.0,2.0,4,1,2,1,15.0,3.0,6.0,11.0,157.47,Computer,UPI,Male,Laptop & Accessory,Married,0,0.0557
+51245,0.0,3,19.0,2.0,3,3,4,1,11.0,2.0,2.0,2.0,198.54,Mobile Phone,E wallet,Female,Laptop & Accessory,Single,1,0.6619
+51246,20.0,1,20.0,3.0,3,4,9,0,18.0,0.0,1.0,7.0,154.67,Computer,Cash on Delivery,Male,Laptop & Accessory,Married,0,0.0659
+51247,29.0,3,17.0,2.0,4,5,5,0,16.0,0.0,1.0,0.0,153.8,Mobile Phone,E wallet,Female,Laptop & Accessory,Married,0,0.0142
+51248,12.0,1,15.0,2.0,3,5,2,0,25.0,4.0,7.0,9.0,151.51,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0142
+51249,,1,14.0,2.0,4,4,2,1,16.0,1.0,1.0,7.0,121.33000000000001,Computer,Credit Card,Female,Laptop & Accessory,Married,0,0.189
+51250,30.0,3,27.0,3.0,3,1,5,1,13.0,,1.0,0.0,278.75,Mobile Phone,Debit Card,Female,Grocery,Married,0,0.0314
+51251,0.0,1,,2.0,1,3,4,1,14.0,0.0,1.0,3.0,124.32,Computer,Debit Card,Female,Mobile Phone,Single,1,0.6389
+51252,11.0,1,15.0,3.0,3,1,3,0,19.0,1.0,1.0,3.0,147.71,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.021
+51253,22.0,1,8.0,2.0,3,1,4,0,15.0,,4.0,3.0,291.61,Computer,Debit Card,Male,Others,Married,0,0.005
+51254,15.0,3,18.0,3.0,3,1,4,1,12.0,0.0,1.0,0.0,150.87,Mobile Phone,E wallet,Male,Laptop & Accessory,Married,0,0.1238
+51255,0.0,2,28.0,,4,4,2,0,12.0,1.0,1.0,0.0,128.63,Computer,UPI,Female,Mobile Phone,Married,1,0.616
+51256,8.0,3,24.0,3.0,3,5,1,0,16.0,0.0,1.0,4.0,0.0,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0798
+51257,,1,22.0,2.0,3,3,2,0,14.0,0.0,1.0,4.0,121.44,Computer,Credit Card,Male,Mobile Phone,Single,0,0.0779
+51258,4.0,1,9.0,,3,5,2,1,13.0,0.0,2.0,3.0,130.65,Computer,Credit Card,Male,Mobile Phone,Married,0,0.23
+51259,9.0,1,15.0,,1,4,2,0,22.0,1.0,1.0,2.0,128.1,Computer,Debit Card,Male,Mobile Phone,Married,0,0.0228
+51260,7.0,3,6.0,2.0,3,1,2,0,21.0,1.0,2.0,1.0,198.88,Mobile Phone,E wallet,Male,Fashion,Single,0,0.0725
+51261,7.0,3,19.0,2.0,3,3,2,0,18.0,1.0,1.0,1.0,186.28,Mobile Phone,Credit Card,Male,Fashion,Married,0,0.0981
+51262,0.0,1,6.0,,3,5,1,0,13.0,3.0,7.0,6.0,128.67,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.3627
+51263,2.0,1,6.0,2.0,3,5,1,0,12.0,1.0,1.0,2.0,153.73,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0188
+51264,5.0,1,21.0,2.0,3,1,6,0,18.0,0.0,1.0,2.0,166.67,Computer,Credit Card,Female,Laptop & Accessory,Married,0,0.0369
+51265,4.0,1,6.0,2.0,5,5,2,0,21.0,1.0,8.0,7.0,150.03,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0305
+51266,0.0,1,,2.0,4,1,6,0,12.0,0.0,1.0,3.0,123.66999999999999,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Married,1,0.4004
+51267,11.0,3,6.0,,4,5,5,0,14.0,0.0,1.0,0.0,128.58,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.1231
+51268,8.0,3,13.0,2.0,3,1,2,1,11.0,1.0,1.0,9.0,152.04,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0426
+51269,0.0,3,15.0,2.0,3,1,2,0,14.0,0.0,1.0,7.0,141.05,Mobile Phone,E wallet,Male,Laptop & Accessory,Single,0,0.1683
+51270,5.0,1,11.0,2.0,4,1,9,0,24.0,0.0,1.0,0.0,196.79,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.075
+51271,0.0,3,32.0,3.0,3,1,2,1,11.0,0.0,1.0,8.0,156.17,Computer,E wallet,Male,Laptop & Accessory,Married,1,0.4011
+51272,16.0,3,30.0,3.0,3,5,7,1,13.0,2.0,2.0,2.0,204.48,Mobile Phone,Debit Card,Male,Fashion,Single,1,0.1596
+51273,27.0,1,15.0,,3,3,4,0,11.0,0.0,2.0,3.0,128.97,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0038
+51274,6.0,1,13.0,2.0,3,3,2,0,20.0,2.0,2.0,8.0,159.68,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0194
+51275,16.0,1,17.0,1.0,3,3,2,0,17.0,1.0,1.0,9.0,175.1,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.0215
+51276,11.0,2,6.0,,3,4,1,1,11.0,1.0,1.0,2.0,129.91,Computer,UPI,Male,Mobile Phone,Married,0,0.1425
+51277,28.0,2,32.0,3.0,1,4,5,1,,1.0,1.0,4.0,296.36,Mobile Phone,UPI,Male,Others,Married,0,0.0255
+51278,4.0,1,8.0,2.0,5,1,2,1,11.0,1.0,1.0,0.0,111.28999999999999,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.4953
+51279,12.0,3,21.0,3.0,3,5,1,0,12.0,4.0,,10.0,233.41000000000003,Mobile Phone,E wallet,Male,Grocery,Single,0,0.1035
+51280,15.0,1,29.0,2.0,4,3,2,0,12.0,2.0,3.0,7.0,143.32,Computer,Debit Card,Male,Laptop & Accessory,Single,0,0.0245
+51281,4.0,1,16.0,2.0,3,3,5,0,20.0,3.0,4.0,,210.31,Computer,Credit Card,Female,Fashion,Married,0,0.0661
+51282,27.0,1,16.0,3.0,3,5,7,1,19.0,0.0,1.0,4.0,144.4,Mobile Phone,Credit Card,Female,Laptop & Accessory,Single,0,0.022
+51283,0.0,1,6.0,2.0,4,3,2,0,12.0,1.0,1.0,2.0,146.17,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.1134
+51284,0.0,1,,3.0,3,1,2,0,13.0,1.0,1.0,4.0,126.47,Mobile Phone,UPI,Male,Mobile Phone,Single,0,0.1483
+51285,13.0,1,17.0,3.0,3,3,2,0,11.0,2.0,9.0,4.0,163.23,Computer,Cash on Delivery,Female,Laptop & Accessory,Married,0,0.0397
+51286,13.0,3,8.0,3.0,3,4,4,0,14.0,1.0,5.0,10.0,156.77,Mobile Phone,E wallet,Female,Laptop & Accessory,Married,0,0.0178
+51287,,2,8.0,2.0,3,4,5,0,14.0,0.0,1.0,2.0,121.87,Mobile Phone,UPI,Female,Mobile Phone,Married,0,0.1148
+51288,3.0,1,6.0,3.0,3,4,2,0,13.0,0.0,1.0,7.0,137.48,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.0444
+51289,0.0,1,8.0,2.0,3,3,7,1,19.0,0.0,1.0,2.0,139.77,Mobile Phone,UPI,Male,Mobile Phone,Married,0,0.8139
+51290,20.0,1,31.0,2.0,3,3,3,0,23.0,1.0,12.0,11.0,186.33,Mobile Phone,Credit Card,Male,Fashion,Single,0,0.0494
+51291,,1,6.0,2.0,4,3,2,0,12.0,0.0,1.0,0.0,120.08000000000001,Computer,Credit Card,Male,Mobile Phone,Married,0,0.3524
+51292,11.0,3,6.0,2.0,3,4,1,0,15.0,4.0,5.0,8.0,144.4,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.025
+51293,4.0,3,8.0,,3,3,1,0,19.0,1.0,1.0,2.0,130.67,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0401
+51294,11.0,1,12.0,3.0,4,3,3,0,11.0,2.0,7.0,7.0,153.21,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0162
+51295,15.0,1,24.0,2.0,3,5,7,1,17.0,0.0,1.0,2.0,154.1,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.091
+51296,14.0,1,6.0,,3,1,4,0,22.0,0.0,1.0,0.0,127.82,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0621
+51297,20.0,1,6.0,3.0,3,4,1,0,18.0,0.0,5.0,,219.57,Computer,Credit Card,Female,Fashion,Married,0,0.0274
+51298,8.0,1,17.0,2.0,3,3,8,1,11.0,0.0,2.0,2.0,126.6,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.2645
+51299,0.0,1,6.0,3.0,3,3,1,0,12.0,0.0,1.0,2.0,133.75,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.1661
+51300,8.0,1,15.0,2.0,3,3,2,0,19.0,0.0,1.0,8.0,150.98,Mobile Phone,Credit Card,Male,Laptop & Accessory,Single,0,0.0155
+51301,6.0,1,21.0,3.0,3,1,1,1,13.0,5.0,8.0,1.0,12.0,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.277
+51302,5.0,1,35.0,,4,4,2,0,13.0,3.0,4.0,1.0,128.37,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.0892
+51303,13.0,1,,2.0,3,1,9,0,19.0,0.0,1.0,0.0,124.06,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.1346
+51304,,3,6.0,3.0,4,4,1,0,14.0,0.0,2.0,2.0,122.69,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.1237
+51305,12.0,1,30.0,2.0,3,1,8,0,13.0,1.0,1.0,7.0,141.08,Mobile Phone,Debit Card,Male,Laptop & Accessory,Single,0,0.0222
+51306,11.0,1,16.0,2.0,5,3,4,0,12.0,1.0,,11.0,232.06,Mobile Phone,Credit Card,Female,Fashion,Married,0,0.0268
+51307,5.0,3,6.0,2.0,3,1,2,0,19.0,3.0,5.0,7.0,204.22,Mobile Phone,E wallet,Female,Fashion,Married,0,0.0525
+51308,10.0,1,16.0,2.0,1,1,2,1,25.0,0.0,,8.0,237.44,Mobile Phone,Debit Card,Female,Fashion,Married,0,0.0284
+51309,0.0,3,14.0,2.0,3,3,1,1,22.0,1.0,1.0,4.0,149.07,Mobile Phone,UPI,Female,Laptop & Accessory,Married,0,0.4907
+51310,25.0,3,126.0,2.0,3,1,3,0,15.0,1.0,1.0,0.0,134.82,Computer,Debit Card,Male,Mobile Phone,Married,0,0.0166
+51311,17.0,1,,2.0,3,1,7,1,12.0,0.0,1.0,2.0,124.36000000000001,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.2792
+51312,0.0,3,,2.0,3,5,2,1,11.0,1.0,1.0,2.0,123.80000000000001,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.833
+51313,12.0,1,15.0,2.0,3,1,3,0,,0.0,1.0,3.0,294.31,Computer,Debit Card,Male,Others,Single,0,0.0201
+51314,,3,15.0,2.0,3,5,2,0,19.0,1.0,1.0,0.0,117.9,Computer,E wallet,Male,Mobile Phone,Married,1,0.455
+51315,9.0,3,9.0,3.0,4,1,1,0,19.0,3.0,3.0,4.0,176.44,Mobile Phone,Credit Card,Female,Fashion,Married,0,0.0477
+51316,9.0,1,10.0,3.0,3,4,8,0,13.0,1.0,1.0,2.0,151.31,Computer,Debit Card,Female,Laptop & Accessory,Married,0,0.025
+51317,29.0,1,6.0,2.0,3,3,2,0,21.0,0.0,1.0,9.0,163.06,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.004
+51318,0.0,1,6.0,2.0,3,1,10,1,14.0,2.0,2.0,2.0,147.87,Mobile Phone,Credit Card,Male,Mobile Phone,Married,1,0.7901
+51319,15.0,1,8.0,2.0,3,3,6,0,11.0,,4.0,14.0,288.8,Mobile Phone,Debit Card,Male,Others,Married,0,0.0323
+51320,19.0,1,,3.0,3,3,9,0,11.0,6.0,9.0,8.0,123.38999999999999,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Married,1,0.1726
+51321,14.0,1,34.0,2.0,4,4,1,0,23.0,1.0,,10.0,235.7,Mobile Phone,Debit Card,Female,Grocery,Married,0,0.0318
+51322,7.0,3,34.0,3.0,4,3,2,0,21.0,1.0,1.0,7.0,167.12,Mobile Phone,E wallet,Female,Laptop & Accessory,Married,0,0.0369
+51323,9.0,3,21.0,2.0,5,1,2,0,24.0,4.0,11.0,11.0,154.06,Computer,E wallet,Male,Laptop & Accessory,Married,0,0.0709
+51324,14.0,3,9.0,2.0,4,4,3,0,11.0,0.0,1.0,4.0,189.38,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0255
+51325,5.0,1,,3.0,3,5,2,0,14.0,1.0,1.0,2.0,124.38999999999999,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Single,0,0.0567
+51326,8.0,2,32.0,2.0,3,1,2,1,16.0,1.0,1.0,7.0,188.37,Mobile Phone,Debit Card,Female,Fashion,Single,0,0.1964
+51327,11.0,3,16.0,3.0,3,1,2,0,11.0,0.0,1.0,9.0,153.43,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0192
+51328,13.0,3,6.0,3.0,3,3,8,0,12.0,1.0,1.0,1.0,167.28,Computer,Debit Card,Male,Laptop & Accessory,Married,1,0.0791
+51329,9.0,3,17.0,3.0,4,1,5,0,13.0,1.0,1.0,0.0,166.52,Mobile Phone,E wallet,Female,Laptop & Accessory,Married,0,0.038
+51330,18.0,3,26.0,2.0,3,3,9,0,15.0,1.0,1.0,1.0,148.5,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.091
+51331,13.0,1,8.0,,4,3,3,0,14.0,0.0,2.0,2.0,128.09,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.0207
+51332,8.0,1,24.0,3.0,3,3,2,1,14.0,1.0,1.0,2.0,156.89,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0595
+51333,,1,8.0,3.0,3,3,3,0,14.0,1.0,1.0,2.0,120.00999999999999,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.0762
+51334,8.0,1,6.0,,5,1,2,0,12.0,0.0,1.0,1.0,129.77,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.0726
+51335,2.0,1,19.0,2.0,4,4,5,1,13.0,1.0,1.0,3.0,140.25,Mobile Phone,UPI,Male,Laptop & Accessory,Married,0,0.1514
+51336,2.0,1,34.0,3.0,4,5,2,0,14.0,0.0,1.0,4.0,137.85,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.0638
+51337,13.0,3,34.0,2.0,4,5,5,1,13.0,0.0,2.0,0.0,208.54000000000002,Mobile Phone,E wallet,Male,Fashion,Married,1,0.4136
+51338,12.0,3,30.0,2.0,4,1,1,0,11.0,1.0,9.0,,220.31,Mobile Phone,E wallet,Female,Grocery,Married,0,0.1281
+51339,4.0,1,11.0,3.0,3,5,1,0,19.0,0.0,1.0,7.0,199.36,Computer,Credit Card,Male,Laptop & Accessory,Single,0,0.0347
+51340,0.0,3,11.0,,4,3,1,0,18.0,0.0,1.0,0.0,129.66,Mobile Phone,UPI,Female,Mobile Phone,Single,0,0.4948
+51341,9.0,1,,2.0,1,1,5,0,17.0,0.0,1.0,3.0,125.71000000000001,Computer,Credit Card,Male,Laptop & Accessory,Married,0,0.0101
+51342,12.0,1,12.0,2.0,4,5,5,0,15.0,1.0,1.0,7.0,199.91,Mobile Phone,Credit Card,Male,Fashion,Married,0,0.0317
+51343,0.0,1,10.0,2.0,1,4,2,1,20.0,1.0,1.0,3.0,161.42,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.2018
+51344,22.0,3,8.0,3.0,4,4,3,0,14.0,1.0,1.0,8.0,153.9,Computer,Credit Card,Male,Laptop & Accessory,Married,0,0.0042
+51345,7.0,1,14.0,2.0,1,3,3,0,12.0,0.0,1.0,2.0,144.04,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0087
+51347,22.0,1,14.0,3.0,4,4,2,0,23.0,0.0,1.0,7.0,151.3,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0054
+51349,6.0,1,9.0,,3,3,2,1,11.0,2.0,3.0,0.0,129.09,Computer,Debit Card,Female,Mobile Phone,Married,0,0.2714
+51350,0.0,1,8.0,2.0,3,4,10,0,12.0,1.0,2.0,2.0,134.68,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.5215
+51351,5.0,1,8.0,,3,1,1,0,13.0,1.0,3.0,6.0,130.68,Computer,Debit Card,Male,Mobile Phone,Single,0,0.0203
+51352,30.0,1,9.0,,1,5,5,1,20.0,0.0,1.0,0.0,126.69999999999999,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.0254
+51353,3.0,1,30.0,,3,3,2,0,22.0,1.0,1.0,0.0,126.93,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0907
+51354,11.0,1,29.0,2.0,4,3,1,0,21.0,1.0,1.0,8.0,195.26,Computer,Debit Card,Male,Fashion,Single,0,0.0453
+51355,9.0,1,33.0,3.0,3,3,7,0,13.0,0.0,7.0,7.0,152.37,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0448
+51356,8.0,1,,2.0,1,4,1,0,13.0,1.0,1.0,3.0,124.25999999999999,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.018
+51357,2.0,1,21.0,2.0,4,3,1,1,12.0,1.0,1.0,8.0,141.93,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.0762
+51358,4.0,1,32.0,,3,3,2,0,17.0,3.0,4.0,3.0,129.11,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0438
+51359,7.0,1,25.0,3.0,3,1,1,0,11.0,0.0,1.0,2.0,126.61000000000001,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.0214
+51361,2.0,1,27.0,2.0,1,5,2,0,11.0,6.0,8.0,8.0,199.8,Mobile Phone,Debit Card,Female,Fashion,Married,0,0.0789
+51362,5.0,1,11.0,3.0,1,4,1,1,12.0,1.0,1.0,5.0,132.98,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0643
+51363,0.0,1,22.0,,1,1,2,1,13.0,0.0,1.0,0.0,129.35,Computer,Credit Card,Male,Mobile Phone,Married,0,0.5453
+51364,26.0,3,8.0,3.0,4,1,3,0,16.0,0.0,,7.0,254.26999999999998,Mobile Phone,Debit Card,Female,Grocery,Married,0,0.0044
+51365,11.0,1,8.0,2.0,3,1,6,1,11.0,0.0,1.0,2.0,139.44,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.1254
+51366,0.0,1,17.0,3.0,1,3,1,0,18.0,0.0,1.0,3.0,140.11,Computer,UPI,Female,Laptop & Accessory,Married,0,0.0801
+51368,7.0,1,13.0,2.0,3,4,1,0,11.0,0.0,2.0,,219.94,Mobile Phone,Debit Card,Female,Fashion,Single,0,0.0298
+51369,,1,21.0,3.0,3,1,2,0,14.0,1.0,1.0,0.0,112.32,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.1335
+51371,26.0,1,11.0,2.0,3,3,5,0,11.0,,4.0,8.0,290.94,Mobile Phone,UPI,Female,Others,Married,0,0.0053
+51373,15.0,3,14.0,2.0,3,4,1,0,11.0,2.0,4.0,2.0,168.25,Mobile Phone,E wallet,Male,Laptop & Accessory,Married,0,0.0351
+51374,17.0,1,13.0,2.0,4,1,4,0,14.0,0.0,5.0,17.0,202.48,Mobile Phone,Credit Card,Female,Fashion,Married,0,0.0225
+51375,19.0,3,8.0,2.0,3,5,4,0,12.0,,2.0,1.0,289.47,Mobile Phone,E wallet,Female,Others,Single,0,0.0574
+51376,6.0,1,,3.0,3,1,5,0,11.0,0.0,1.0,0.0,124.96000000000001,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.096
+51377,17.0,1,16.0,2.0,3,1,3,1,13.0,0.0,1.0,3.0,164.65,Mobile Phone,UPI,Male,Laptop & Accessory,Married,0,0.0341
+51378,,1,15.0,2.0,4,3,2,0,13.0,0.0,1.0,8.0,122.06,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.0921
+51381,16.0,1,,3.0,1,3,2,0,12.0,1.0,1.0,4.0,126.44999999999999,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.0223
+51383,,3,8.0,3.0,3,1,2,0,13.0,2.0,2.0,2.0,120.13999999999999,Mobile Phone,E wallet,Female,Mobile Phone,Married,0,0.2832
+51384,9.0,1,11.0,2.0,4,5,10,1,14.0,1.0,1.0,0.0,134.19,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.6519
+51385,6.0,3,6.0,2.0,1,5,3,0,19.0,0.0,1.0,3.0,153.76,Computer,Debit Card,Female,Laptop & Accessory,Married,0,0.025
+51386,,1,10.0,3.0,3,1,2,0,12.0,1.0,1.0,0.0,119.50999999999999,Mobile Phone,UPI,Male,Mobile Phone,Married,0,0.1542
+51387,0.0,1,,2.0,3,5,2,0,13.0,1.0,1.0,0.0,123.41,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.5509
+51389,0.0,3,14.0,2.0,3,3,2,0,15.0,1.0,1.0,7.0,187.26,Computer,Debit Card,Male,Fashion,Single,0,0.5249
+51390,3.0,1,6.0,2.0,3,1,2,0,23.0,1.0,3.0,7.0,140.11,Computer,Credit Card,Female,Laptop & Accessory,Single,0,0.0123
+51392,7.0,3,29.0,3.0,3,3,1,0,20.0,0.0,8.0,7.0,145.68,Computer,E wallet,Male,Laptop & Accessory,Single,0,0.0545
+51393,10.0,1,25.0,,3,4,5,0,21.0,0.0,1.0,0.0,130.22,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.043
+51394,19.0,3,11.0,3.0,3,1,5,1,21.0,1.0,1.0,8.0,157.72,Computer,E wallet,Male,Laptop & Accessory,Single,0,0.0332
+51395,,1,14.0,2.0,1,1,2,0,19.0,1.0,1.0,1.0,122.69,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0775
+51398,17.0,3,6.0,3.0,3,5,6,1,21.0,1.0,1.0,3.0,154.54,Mobile Phone,E wallet,Female,Laptop & Accessory,Married,0,0.0874
+51399,8.0,1,17.0,3.0,4,5,3,1,13.0,1.0,2.0,3.0,198.84,Computer,Credit Card,Male,Fashion,Married,0,0.1633
+51400,0.0,3,29.0,2.0,4,1,8,1,19.0,0.0,1.0,0.0,141.57,Mobile Phone,E wallet,Female,Laptop & Accessory,Married,0,0.9264
+51401,6.0,1,29.0,3.0,3,1,2,1,12.0,3.0,,12.0,234.57999999999998,Computer,Debit Card,Female,Fashion,Single,0,0.0734
+51402,8.0,3,5.0,3.0,3,5,2,0,22.0,0.0,1.0,8.0,190.69,Computer,Debit Card,Male,Fashion,Married,0,0.065
+51403,8.0,1,29.0,1.0,3,5,4,1,15.0,0.0,2.0,2.0,140.14,Mobile Phone,Credit Card,Female,Mobile Phone,Married,0,0.2065
+51404,4.0,1,13.0,2.0,3,1,4,0,22.0,0.0,1.0,7.0,159.15,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0155
+51405,10.0,1,6.0,2.0,4,3,2,0,18.0,0.0,1.0,7.0,159.93,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.01
+51406,5.0,1,6.0,2.0,3,1,2,1,22.0,5.0,7.0,8.0,161.62,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0857
+51407,11.0,1,,2.0,3,1,2,0,11.0,6.0,9.0,9.0,124.06,Computer,Debit Card,Female,Laptop & Accessory,Single,0,0.0533
+51408,23.0,1,13.0,2.0,4,3,6,1,12.0,,13.0,8.0,287.4,Mobile Phone,Credit Card,Female,Others,Married,0,0.0303
+51409,30.0,3,31.0,4.0,3,5,8,0,11.0,6.0,7.0,9.0,176.37,Mobile Phone,Debit Card,Female,Fashion,Single,0,0.0273
+51410,9.0,1,14.0,2.0,3,3,2,0,13.0,7.0,12.0,8.0,200.96,Mobile Phone,Cash on Delivery,Female,Fashion,Married,0,0.0916
+51411,28.0,1,14.0,2.0,3,3,3,1,14.0,1.0,,2.0,247.56,Mobile Phone,Credit Card,Female,Grocery,Married,0,0.0143
+51412,9.0,1,17.0,3.0,4,4,2,0,13.0,1.0,1.0,3.0,164.99,Computer,Debit Card,Male,Laptop & Accessory,Single,0,0.0215
+51413,18.0,1,13.0,2.0,3,5,3,0,17.0,0.0,1.0,0.0,197.24,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.0214
+51414,,1,6.0,3.0,3,5,5,0,13.0,0.0,1.0,2.0,121.94,Computer,Credit Card,Male,Mobile Phone,Married,0,0.1606
+51416,30.0,3,6.0,2.0,4,3,8,0,11.0,1.0,1.0,3.0,154.73,Computer,Debit Card,Female,Laptop & Accessory,Single,0,0.0077
+51417,2.0,1,8.0,,3,4,1,0,23.0,1.0,1.0,4.0,127.03,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.0376
+51418,4.0,1,,2.0,3,4,2,0,17.0,1.0,1.0,0.0,125.00999999999999,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.1334
+51419,5.0,1,6.0,3.0,3,4,2,0,17.0,1.0,1.0,9.0,162.2,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0149
+51420,9.0,1,12.0,,1,1,4,0,12.0,0.0,1.0,0.0,130.38,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.0346
+51421,4.0,1,14.0,3.0,3,1,2,0,23.0,1.0,1.0,8.0,144.24,Mobile Phone,Debit Card,Female,Laptop & Accessory,Single,0,0.0098
+51422,8.0,3,6.0,2.0,4,5,1,0,14.0,1.0,2.0,8.0,143.12,Mobile Phone,E wallet,Male,Laptop & Accessory,Single,0,0.0263
+51423,18.0,1,12.0,2.0,3,5,5,1,14.0,1.0,,0.0,232.45,Mobile Phone,UPI,Male,Fashion,Married,0,0.1886
+51424,10.0,1,13.0,1.0,3,3,5,0,13.0,0.0,,2.0,236.64,Mobile Phone,Credit Card,Male,Fashion,Single,0,0.0325
+51425,19.0,2,11.0,3.0,3,4,2,1,22.0,1.0,1.0,2.0,150.21,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0484
+51426,3.0,1,6.0,2.0,4,1,2,1,12.0,1.0,3.0,0.0,151.26,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0528
+51427,8.0,1,6.0,,4,3,2,0,18.0,1.0,1.0,4.0,128.59,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.0259
+51428,28.0,3,6.0,3.0,3,1,4,0,14.0,0.0,1.0,0.0,202.39,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.008
+51429,11.0,1,12.0,3.0,5,1,8,1,12.0,0.0,1.0,9.0,153.29,Computer,Credit Card,Female,Laptop & Accessory,Married,0,0.0735
+51430,7.0,1,6.0,3.0,3,4,2,0,15.0,1.0,1.0,3.0,143.25,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0185
+51431,29.0,1,13.0,2.0,5,1,5,0,11.0,0.0,1.0,2.0,172.6,Mobile Phone,Debit Card,Male,Fashion,Single,0,0.0127
+51432,0.0,3,,3.0,3,5,4,0,13.0,1.0,1.0,0.0,123.22,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Married,0,0.8667
+51433,,1,15.0,3.0,3,1,4,0,23.0,1.0,1.0,3.0,120.75,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.081
+51434,3.0,1,8.0,4.0,4,1,2,0,19.0,3.0,10.0,8.0,141.52,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.0253
+51436,13.0,1,6.0,3.0,4,4,2,0,22.0,5.0,,11.0,235.02999999999997,Computer,Debit Card,Male,Grocery,Married,0,0.0247
+51437,24.0,3,27.0,3.0,3,1,1,1,22.0,0.0,1.0,0.0,154.41,Mobile Phone,E wallet,Male,Laptop & Accessory,Single,0,0.0119
+51438,3.0,3,10.0,3.0,4,4,2,1,12.0,2.0,2.0,7.0,152.09,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.0815
+51439,19.0,1,6.0,2.0,4,5,3,1,13.0,4.0,9.0,5.0,206.73000000000002,Computer,Credit Card,Male,Fashion,Married,0,0.1128
+51440,5.0,3,12.0,2.0,3,3,2,0,16.0,5.0,5.0,7.0,150.1,Mobile Phone,Credit Card,Male,Laptop & Accessory,Single,0,0.0279
+51441,27.0,1,8.0,2.0,3,3,10,0,12.0,0.0,,3.0,235.49,Mobile Phone,Cash on Delivery,Female,Fashion,Married,0,0.0109
+51442,0.0,3,9.0,2.0,3,3,1,0,21.0,0.0,1.0,2.0,149.99,Mobile Phone,UPI,Female,Laptop & Accessory,Married,0,0.136
+51443,1.0,3,10.0,2.0,3,3,2,0,15.0,0.0,1.0,4.0,142.21,Computer,Credit Card,Male,Laptop & Accessory,Married,0,0.1317
+51444,30.0,3,16.0,2.0,3,3,1,0,13.0,0.0,,8.0,238.72000000000003,Mobile Phone,Credit Card,Male,Grocery,Single,0,0.0051
+51445,,1,29.0,3.0,3,4,5,0,12.0,0.0,1.0,2.0,120.41999999999999,Computer,Credit Card,Male,Laptop & Accessory,Married,0,0.1388
+51447,5.0,1,6.0,,3,5,2,0,13.0,0.0,1.0,0.0,129.56,Mobile Phone,Debit Card,Male,Mobile Phone,Single,0,0.1191
+51449,7.0,1,12.0,2.0,3,3,2,0,14.0,0.0,2.0,10.0,148.09,Mobile Phone,UPI,Female,Laptop & Accessory,Single,0,0.0132
+51450,10.0,1,8.0,3.0,4,1,6,0,14.0,1.0,1.0,0.0,151.63,Computer,Debit Card,Male,Laptop & Accessory,Married,0,0.0408
+51451,30.0,2,8.0,2.0,4,1,10,0,21.0,,2.0,2.0,288.44,Computer,UPI,Female,Others,Married,0,0.0039
+51452,23.0,1,6.0,3.0,3,4,4,1,19.0,,1.0,7.0,281.72,Computer,Debit Card,Female,Others,Married,0,0.009
+51454,0.0,1,13.0,,4,1,2,0,11.0,0.0,2.0,1.0,128.89,Mobile Phone,Credit Card,Male,Mobile Phone,Married,0,0.2629
+51455,0.0,1,21.0,,3,1,2,0,15.0,1.0,1.0,0.0,128.71,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.3059
+51456,24.0,1,6.0,1.0,4,5,4,0,20.0,4.0,12.0,8.0,174.84,Computer,Credit Card,Female,Fashion,Single,0,0.0081
+51458,27.0,2,32.0,1.0,1,1,3,1,12.0,,4.0,4.0,273.28,Computer,UPI,Female,Grocery,Single,0,0.0073
+51459,0.0,1,24.0,,3,3,1,0,12.0,0.0,1.0,2.0,127.74000000000001,Mobile Phone,Debit Card,Male,Mobile Phone,Married,0,0.1802
+51460,7.0,1,12.0,2.0,4,4,7,0,15.0,1.0,1.0,0.0,145.05,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0795
+51461,10.0,3,9.0,2.0,3,1,3,0,12.0,0.0,1.0,3.0,174.28,Mobile Phone,Debit Card,Male,Fashion,Single,0,0.0534
+51462,7.0,1,11.0,2.0,4,5,3,0,12.0,2.0,5.0,,216.31,Mobile Phone,Credit Card,Female,Fashion,Single,0,0.0436
+51463,9.0,3,17.0,3.0,3,1,1,0,14.0,0.0,2.0,8.0,197.38,Computer,Cash on Delivery,Female,Fashion,Married,0,0.0423
+51464,9.0,1,9.0,,3,1,6,0,22.0,0.0,1.0,0.0,128.35,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.077
+51465,16.0,3,32.0,3.0,3,1,2,1,12.0,,4.0,12.0,269.59,Computer,Debit Card,Male,Grocery,Married,0,0.1181
+51466,3.0,1,,3.0,5,3,2,0,25.0,0.0,1.0,9.0,126.13,Computer,Debit Card,Male,Mobile Phone,Married,0,0.0475
+51467,6.0,3,28.0,3.0,3,4,1,0,13.0,0.0,1.0,7.0,161.46,Computer,E wallet,Male,Laptop & Accessory,Married,0,0.0462
+51469,24.0,1,12.0,2.0,3,3,8,0,,8.0,15.0,15.0,295.37,Mobile Phone,Debit Card,Male,Others,Single,0,0.0502
+51471,0.0,1,,2.0,4,4,2,0,19.0,2.0,4.0,3.0,123.68,Mobile Phone,UPI,Female,Mobile Phone,Married,0,0.3724
+51474,0.0,1,,3.0,3,1,1,0,14.0,2.0,2.0,1.0,125.22999999999999,Mobile Phone,Cash on Delivery,Male,Mobile Phone,Married,0,0.4163
+51475,22.0,1,26.0,3.0,3,5,2,0,14.0,5.0,5.0,11.0,165.67,Mobile Phone,Credit Card,Female,Laptop & Accessory,Married,0,0.0047
+51476,16.0,1,34.0,3.0,1,3,5,0,12.0,0.0,1.0,2.0,147.39,Computer,Credit Card,Female,Mobile Phone,Single,0,0.0223
+51477,23.0,3,18.0,3.0,3,1,5,0,11.0,1.0,2.0,1.0,192.08,Computer,E wallet,Female,Fashion,Single,0,0.0137
+51479,14.0,3,15.0,3.0,3,3,4,1,13.0,0.0,1.0,7.0,181.89,Mobile Phone,Debit Card,Male,Fashion,Married,0,0.1358
+51480,0.0,2,31.0,,3,3,2,0,23.0,2.0,5.0,7.0,129.42,Mobile Phone,Debit Card,Female,Mobile Phone,Married,0,0.2632
+51481,9.0,1,12.0,2.0,3,4,7,0,20.0,0.0,1.0,1.0,149.41,Mobile Phone,Credit Card,Male,Laptop & Accessory,Married,0,0.0307
+51483,12.0,3,10.0,2.0,4,3,5,0,14.0,5.0,5.0,9.0,159.02,Mobile Phone,Debit Card,Female,Laptop & Accessory,Married,0,0.0332
+51484,0.0,3,34.0,2.0,4,3,3,0,18.0,1.0,2.0,2.0,186.39,Mobile Phone,Debit Card,Male,Laptop & Accessory,Married,0,0.2183
+51485,3.0,2,15.0,2.0,3,1,1,1,19.0,4.0,4.0,7.0,163.47,Mobile Phone,UPI,Male,Laptop & Accessory,Married,0,0.0596
+51487,18.0,1,35.0,2.0,3,1,6,0,13.0,1.0,1.0,3.0,134.52,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.0282
+51488,11.0,1,9.0,2.0,3,3,4,1,20.0,2.0,2.0,2.0,143.17,Mobile Phone,Cash on Delivery,Female,Laptop & Accessory,Single,0,0.0357
+51489,3.0,1,,3.0,3,3,2,0,14.0,1.0,1.0,4.0,126.32,Mobile Phone,Debit Card,Female,Mobile Phone,Single,0,0.0422
+51490,5.0,3,15.0,2.0,5,1,1,0,17.0,0.0,1.0,7.0,146.68,Computer,Credit Card,Male,Laptop & Accessory,Married,0,0.031
+51491,3.0,1,11.0,2.0,3,5,6,0,14.0,0.0,2.0,30.0,132.04,Mobile Phone,Cash on Delivery,Female,Mobile Phone,Married,0,0.069
+51492,3.0,1,8.0,,4,1,1,0,13.0,0.0,1.0,2.0,127.19999999999999,Mobile Phone,Credit Card,Male,Mobile Phone,Single,0,0.0215
+51493,14.0,1,16.0,3.0,4,5,5,0,13.0,,7.0,7.0,271.81,Computer,Debit Card,Male,Grocery,Married,0,0.0434
+51495,,1,9.0,3.0,3,4,2,0,14.0,1.0,1.0,0.0,114.83000000000001,Mobile Phone,Credit Card,Female,Mobile Phone,Single,0,0.3138
+51496,13.0,1,32.0,2.0,3,4,2,0,11.0,0.0,2.0,13.0,156.05,Computer,Credit Card,Female,Laptop & Accessory,Married,0,0.0229

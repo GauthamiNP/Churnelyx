@@ -1,0 +1,12 @@
+{% macro pct(x, places=0) %}{{ ("%." ~ places ~ "f")|format(x * 100) }}%{% endmacro %}
+{% macro badge(band) %}<span class="badge {{ band }}">{{ band }}</span>{% endmacro %}
+{% macro rates(items, top=0.6) %}
+<div class="bars">
+  {% for i in items %}
+  <span>{{ i.label }}</span>
+  <div class="track" title="{{ i.label }}: {{ pct(i.rate, 1) }} of {{ i.customers }} customers left"><div class="fill{% if i.few %} faded{% endif %}" style="width:{{ [i.rate / top * 100, 100]|min }}%"></div></div>
+  <span><b>{{ pct(i.rate) }}</b> <span class="n">of {{ i.customers }}{% if i.few %}, too few to trust{% endif %}</span></span>
+  {% endfor %}
+</div>
+{% endmacro %}
+{% macro show(v) %}{% if v is none or v != v %}Unknown{% elif v is string %}{{ v }}{% else %}{{ "%g"|format(v) }}{% endif %}{% endmacro %}

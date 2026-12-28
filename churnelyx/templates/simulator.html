@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Retention Simulator{% endblock %}
+{% block main %}
+<h1>Retention Simulator</h1>
+<p class="sub">What would a retention offer have earned? This replays a campaign on past customers whose outcome is known. The starting figures are examples, because the dataset has no revenue. Use your own.</p>
+
+<div class="grid two">
+  <section class="card"><h2>Your campaign</h2>
+    {% for id, label, low, high, step in [("offer_cost", "Cost of one offer", 0, 100, 1), ("customer_value", "Value of keeping a customer", 10, 1000, 10), ("success_rate", "Chance the offer works", 0.05, 1, 0.05)] %}
+    <label class="slider"><div><span>{{ label }}</span><output id="{{ id }}_out"></output></div>
+      <input type="range" id="{{ id }}" min="{{ low }}" max="{{ high }}" step="{{ step }}" value="{{ defaults[id] }}"></label>
+    {% endfor %}
+    <p class="note">Contact a customer when risk &times; chance it works &times; value is at least the cost.</p>
+  </section>
+  <section class="card" aria-live="polite"><h2>Result</h2>
+    <div class="risk" id="profit">&nbsp;</div><div>expected profit when Churnelyx picks who to contact</div>
+    <p id="summary"></p>
+    <table><thead><tr><th>Who gets the offer</th><th class="num">Expected profit</th></tr></thead>
+      <tbody><tr class="pick"><td>Customers Churnelyx picks</td><td class="num" id="p_model"></td></tr>
+      <tr><td>Everyone who complained</td><td class="num" id="p_complained"></td></tr>
+      <tr><td>Everyone</td><td class="num" id="p_everyone"></td></tr>
+      <tr><td>Nobody</td><td class="num">0</td></tr></tbody></table>
+  </section>
+</div>
+<section class="card"><h2>Profit by number of customers contacted, riskiest first</h2>
+  <svg id="curve" viewBox="0 0 900 300" role="img" aria-label="Expected profit against customers contacted"></svg>
+  <div id="hover" class="note">Move over the chart to read a point.</div>
+</section>
+<p class="note">Amounts are in whatever currency you enter. The offer is assumed to cost the same for everyone and to work equally well on all leaving customers. Test that on a random group first.</p>
+<script src="{{ url_for('static', filename='simulator.js') }}"></script>
+{% endblock %}

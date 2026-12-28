@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}Model Insights{% endblock %}
+{% set best = deployed.models[m.winner] %}
+{% set w = m.personal.with_personal.profiles %}{% set o = m.personal.without_personal.profiles %}
+{% block main %}
+<h1>Model Insights</h1>
+<p class="sub">How the models compare, how far to trust them, and why the usual way of testing them on this dataset is misleading.</p>
+
+<section class="card" style="margin-bottom:18px"><h2>Model comparison, per customer</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Model</th><th class="num">Avg. precision (cross-val.)</th><th class="num">Avg. precision (test)</th><th class="num">ROC AUC (test)</th><th class="num">Precision (test)</th><th class="num">Recall (test)</th><th class="num">F1 (test)</th></tr></thead>
+    <tbody>{% for name, r in deployed.models.items() %}<tr{% if name == m.winner %} class="pick"{% endif %}><td>{{ name }}{% if name == m.winner %} (in use){% endif %}</td>
+      {% for v in [r.cv.family.avg_precision, r.test.family.avg_precision, r.test.family.roc_auc, r.test.family.precision, r.test.family.recall, r.test.family.f1] %}<td class="num">{{ "%.2f"|format(v) }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="note">The model in use was picked by cross-validation, not by the test. The test set has only {{ m.test_customers }} customers, and the models are too close there to call a clear winner. Average precision for random guessing would be {{ "%.2f"|format(m.churn_rate) }}.</p>
+</section>
+
+<div class="grid two">
+  <section class="card"><h2>Copied customers inflate scores</h2>
+    <div class="legend"><span><i class="orange"></i>Random split, copies leak</span><span><i></i>Split by customer</span></div>
+    <div class="bars">{% for name, r in m.leakage.items() %}
+      <span>{{ name|replace(" (default settings)", ", default") }}</span>
+      <div class="pair"><div class="track" title="Random split: F1 {{ '%.2f'|format(r.leaky_f1) }}"><div class="fill orange" style="width:{{ r.leaky_f1 * 100 }}%"></div></div><div class="track" title="Split by customer: F1 {{ '%.2f'|format(r.cv_f1) }}"><div class="fill" style="width:{{ r.cv_f1 * 100 }}%"></div></div></div>
+      <b>{{ "%.2f"|format(r.leaky_f1) }} / {{ "%.2f"|format(r.cv_f1) }}</b>{% endfor %}</div>
+    <p class="note">F1 score, all fields included. The file's {{ "{:,}".format(m.rows) }} records come from about {{ "{:,}".format(m.customers) }} customers. A random split tests models on people they have already seen.</p>
+  </section>
+  <section class="card"><h2>Are the risks accurate?</h2>
+    <div class="scroll"><table style="margin-top:8px"><thead><tr><th>Predicted risk</th><th class="num">Customers</th><th class="num">Average prediction</th><th class="num">Really left</th></tr></thead>
+      <tbody>{% for b in m.calibration %}<tr><td>{{ b.band }}</td><td class="num">{{ b.customers|int }}</td><td class="num">{{ ui.pct(b.predicted) }}</td><td class="num">{{ ui.pct(b.actual) }}</td></tr>{% endfor %}</tbody></table></div>
+    <p class="note">The last two columns should be close, and they mostly are.</p>
+  </section>
+</div>
+
+<div class="grid two">
+  <section class="card"><h2>What the model relies on most</h2>
+    <div class="bars">{% for f, v in (m.importance.items()|list)[:8] %}<span>{{ labels[f] }}</span><div class="track" title="{{ labels[f] }}: {{ '%.3f'|format(v) }}"><div class="fill" style="width:{{ [v / (m.importance.values()|list)[0] * 100, 0]|max }}%"></div></div><b>{{ "%.2f"|format(v) }}</b>{% endfor %}</div>
+    <p class="note">How much average precision drops on the test customers when a field is shuffled. It shows what the model uses, not what causes churn.</p>
+  </section>
+  <section class="card"><h2>Per customer or per record?</h2>
+    <div class="scroll"><table style="margin-top:8px"><thead><tr><th>{{ m.winner }}</th><th class="num">Per customer</th><th class="num">Per record</th></tr></thead>
+      <tbody>{% for set, title in [("cv", "cross-val."), ("test", "test")] %}{% for k, n in [("avg_precision", "Avg. precision"), ("roc_auc", "ROC AUC"), ("f1", "F1")] %}<tr><td>{{ n }} ({{ title }})</td><td class="num">{{ "%.2f"|format(best[set].family[k]) }}</td><td class="num">{{ "%.2f"|format(best[set].record[k]) }}</td></tr>{% endfor %}{% endfor %}</tbody></table></div>
+    <p class="note">Per record, a customer copied four times counts four times. Per customer, each counts once, with the average risk over their copies.</p>
+  </section>
+</div>
+
+<section class="card"><h2>With and without gender and marital status</h2>
+  <p style="max-width:85ch">The model in use <strong>{{ "leaves out" if m.deployed == "without_personal" else "includes" }}</strong> {{ names|join(" and ")|lower }}. Leaving them out lowers average precision from {{ "%.3f"|format(w.avg_precision) }} to {{ "%.3f"|format(o.avg_precision) }}. The 95% range for that loss is {{ "%.3f"|format(m.personal.gap_interval[0]) }} to {{ "%.3f"|format(m.personal.gap_interval[1]) }}, so it is small but probably real.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Group</th><th class="num">Customers</th><th class="num">Really left</th><th class="num">False alarms, with</th><th class="num">False alarms, without</th><th class="num">Leavers found, with</th><th class="num">Leavers found, without</th></tr></thead>
+    <tbody>{% for a in m.personal.with_personal.groups %}{% set b = m.personal.without_personal.groups[loop.index0] %}<tr><td>{{ a.group }}: {{ a.value }}</td><td class="num">{{ a.customers }}</td><td class="num">{{ ui.pct(a.churn_rate) }}</td><td class="num">{{ ui.pct(a.false_alarms) }}</td><td class="num">{{ ui.pct(b.false_alarms) }}</td><td class="num">{{ ui.pct(a.leavers_found) }}</td><td class="num">{{ ui.pct(b.leavers_found) }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="note">A false alarm is contacting someone who would have stayed. Leaving the fields out does not guarantee equal treatment, because other fields can stand in for them.</p>
+</section>
+<p class="note">Copies are found by a rule built for this one file. It is strong evidence, not proof that every original customer has been identified.</p>
+{% endblock %}
