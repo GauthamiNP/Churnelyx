@@ -3,6 +3,9 @@
 Predicts which customers are about to leave, explains why, and works out who is worth
 contacting. It has a seven-page dashboard, a retention simulator and a REST API.
 
+**[Try the live demo](https://churnelyx.onrender.com)**. If nobody has opened it recently, the
+first page takes about a minute to load.
+
 It started from Allan Ouko's tutorial
 [Customer Churn Prediction Using Machine Learning](https://medium.com/@allanouko17/customer-churn-prediction-using-machine-learning-ddf4cd7c9fd4)
 and uses the same dataset. It tests the models differently, for the reason below.
