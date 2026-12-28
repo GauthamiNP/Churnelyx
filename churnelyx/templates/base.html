@@ -13,6 +13,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Churnelyx predicts which customers are about to leave, explains why, and works out who is worth contacting.">
 <title>{% block title %}{% endblock %} | Churnelyx</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
@@ -26,6 +27,8 @@
     {% endfor %}
   </nav>
 </header>
-<main>{% block main %}{% endblock %}</main>
+<main>{% block main %}{% endblock %}
+<footer class="note">This demo uses public sample data. Data: <a href="https://www.kaggle.com/datasets/ankitverma2010/ecommerce-customer-churn-analysis-and-prediction">E Commerce Dataset</a> by Ankit Verma, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, cleaned and scored by Churnelyx. Non-commercial use only. <a href="https://github.com/GauthamiNP/Churnelyx">Source code</a></footer>
+</main>
 </body>
 </html>

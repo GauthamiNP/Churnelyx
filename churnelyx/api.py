@@ -1,4 +1,4 @@
-"""REST API, served under /api. It has no login: keep it on your own computer."""
+"""REST API, served under /api. It has no login: add one before using real customer data."""
 import pandas as pd
 from flask import Blueprint, jsonify, request
 from werkzeug.exceptions import HTTPException

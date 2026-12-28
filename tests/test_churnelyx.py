@@ -116,6 +116,7 @@ def details():
 def test_pages_load(client, path):
     page = client.get(path)
     assert page.status_code == 200 and b"Churnelyx" in page.data
+    assert b"Ankit Verma" in page.data  # the data's license requires credit
 
 
 def test_predictor_page(client, details):

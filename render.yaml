@@ -1,0 +1,13 @@
+# Hosting setup for Render (https://render.com). See "Put it online" in the README.
+services:
+  - type: web
+    name: churnelyx
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-web.txt
+    startCommand: gunicorn --preload --workers 1 --threads 4 --timeout 120 churnelyx.app:app
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5

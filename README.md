@@ -28,6 +28,14 @@ python -m churnelyx.predict customers.csv scored.csv   # score a file
 python -m pytest                                       # run the tests
 ```
 
+## Put it online
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/GauthamiNP/Churnelyx)
+
+`render.yaml` holds the setup for a free [Render](https://render.com) web service. The free
+plan sleeps after 15 minutes without visitors, so the first visit after that takes about a
+minute. `requirements-web.txt` lists only what the web app needs.
+
 ## Pages
 
 | Page | What it shows |
@@ -124,7 +132,8 @@ curl -X POST http://127.0.0.1:5000/api/predict -H "Content-Type: application/jso
 ```
 
 Field names keep the dataset's own spelling. Send `null` for a number you don't know. The
-API has no login, so keep it on your own computer.
+API has no login. That is fine for the public sample data, but add one before using real
+customer data.
 
 ## Limits
 

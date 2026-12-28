@@ -15,7 +15,7 @@
   </ul></section>
   <section class="card"><h2>Future scope</h2><ul class="plan">
     <li><strong>Database.</strong> Store customers and past predictions instead of reading a file.</li>
-    <li><strong>AWS deployment.</strong> Put it online. It needs a login and a production web server first.</li>
+    <li><strong>AWS deployment.</strong> Move from demo hosting to AWS, with a login, before using real customer data.</li>
     <li><strong>Data with dates and revenue.</strong> This would allow real monthly trends and money at risk.</li>
     <li><strong>A real offer test.</strong> Compare a contacted group with a random group left alone.</li>
     <li><strong>Data you can use commercially.</strong> The current dataset is licensed for non-commercial use only.</li>
@@ -23,6 +23,6 @@
 </div>
 <section class="card"><h2>REST API</h2>
   <div class="scroll"><table><tbody>{% for path, what in endpoints.items() %}<tr><td><code>{{ path }}</code></td><td style="white-space:normal">{{ what }}</td></tr>{% endfor %}</tbody></table></div>
-  <p class="note">The API has no login. Keep it on your own computer until one is added.</p>
+  <p class="note">The API has no login. That is fine for this public sample data. Add one before loading real customers.</p>
 </section>
 {% endblock %}

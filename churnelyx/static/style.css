@@ -63,6 +63,7 @@ dl { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); ga
 .slider { margin-top:18px; } .slider div { display:flex; justify-content:space-between; font-size:15px; color:var(--ink); } .slider output { font-weight:700; }
 #curve { width:100%; height:auto; display:block; margin-top:10px; } #curve text { font-size:12px; fill:var(--muted); }
 #hover { min-height:22px; font-size:14px; }
+footer { border-top:1px solid var(--line); margin-top:32px !important; padding-top:14px; }
 .plan li { margin:7px 0; } .plan { padding-left:20px; margin:10px 0 0; } code { background:var(--track); padding:1px 6px; border-radius:4px; font-size:13px; }
 
 @media (max-width:980px) { .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); } .three,.two { grid-template-columns:minmax(0,1fr); } }
